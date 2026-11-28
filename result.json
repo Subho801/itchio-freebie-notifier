@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-11-28T13:26:37.667Z",
-  "pages_scraped": 173,
-  "total_found": 267,
+  "scraped_at": "2026-11-28T21:09:25.070Z",
+  "pages_scraped": 176,
+  "total_found": 279,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5462139",
+      "title": "Acorn Garden - Beta",
+      "url": "https://soko-pixel-studio.itch.io/acorn-garden-beta",
+      "author": "SoKo Pixel Studio",
+      "author_url": "https://soko-pixel-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTI2NDE2LnBuZw==/315x250%23c/11K23q.png",
+      "genre": "Simulation",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/227034/acorn-garden-beta",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
     {
       "id": "5460720",
       "title": "Dohyo - Road to Taizan",
@@ -45,6 +58,19 @@
       "expires_raw": "2026-12-20T13:00:00Z"
     },
     {
+      "id": "5351344",
+      "title": "Ward 13",
+      "url": "https://quietfrost-games-studio.itch.io/ward-13",
+      "author": "Quietfrost Games",
+      "author_url": "https://quietfrost-games-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNzUyMDc5LnBuZw==/315x250%23c/hBrKJ9.png",
+      "genre": "Survival",
+      "blurb": "Ethan Cole went into the Heilstätten Sanatorium to find his missing friend. His camera sees it before he does.",
+      "sale_url": "https://itch.io/s/225873/creator-day-black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
       "id": "5453316",
       "title": "Guildmaster Beginnings",
       "url": "https://twistymeat.itch.io/guildmaster-beginnings",
@@ -56,19 +82,6 @@
       "sale_url": "https://itch.io/s/225357/creator-day-black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
-    },
-    {
-      "id": "5444982",
-      "title": "The 66th Depth",
-      "url": "https://tazek.itch.io/the-66th-depth",
-      "author": "Tazek",
-      "author_url": "https://tazek.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyODIwNzYxLnBuZw==/315x250%23c/iSYHkY.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/225406/creator-day-black-friday-2026",
-      "expires": "2026-11-28T18:00:00.000Z",
-      "expires_raw": "2026-11-28T18:00:00Z"
     },
     {
       "id": "5444473",
@@ -649,9 +662,22 @@
       "author": "Zenixra",
       "author_url": "https://zenixra.itch.io/",
       "image": "https://img.itch.zone/aW1nLzMyMDc3ODg0LnBuZw==/315x250%23c/jZdYfD.png",
-      "genre": "Simulation",
-      "blurb": "Night-shift elevator horror. Listen at the doors, check every card, never light up while it breathes.",
+      "genre": null,
+      "blurb": "Night-shift elevator horror. Every door opens somewhere else. Check the name. Hiding works once.",
       "sale_url": "https://itch.io/s/225865/creator-day-black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "5224737",
+      "title": "NULLSLEEP",
+      "url": "https://obsessionsoul.itch.io/nullsleep",
+      "author": "obsession",
+      "author_url": "https://obsessionsoul.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMzQwODcwLnBuZw==/315x250%23c/8ZJ87m.png",
+      "genre": "Adventure",
+      "blurb": "wander through 11 strange dreams, explore mysterious places, and find your way to the final awakening.",
+      "sale_url": "https://itch.io/s/226900/black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
     },
@@ -667,19 +693,6 @@
       "sale_url": "https://itch.io/s/215227/dummy-er-halloween-sale-2026",
       "expires": "2026-11-04T18:00:00.000Z",
       "expires_raw": "2026-11-04T18:00:00Z"
-    },
-    {
-      "id": "5207496",
-      "title": "Dino World",
-      "url": "https://chrisipice.itch.io/pixel-dino-island",
-      "author": "Chrisipice",
-      "author_url": "https://chrisipice.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMjAwMjE1LnBuZw==/315x250%23c/CFYXO4.png",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/217842/weinachts-sale",
-      "expires": "2026-12-02T05:30:00.000Z",
-      "expires_raw": "2026-12-02T05:30:00Z"
     },
     {
       "id": "5206087",
@@ -1293,6 +1306,19 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
+      "id": "4940051",
+      "title": "NERVE",
+      "url": "https://obsessionsoul.itch.io/nerve",
+      "author": "obsession",
+      "author_url": "https://obsessionsoul.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NTUwMTAwLmpwZw==/315x250%23c/bsVome.jpg",
+      "genre": "Shooter",
+      "blurb": "Fast retro FPS. Survive 3 timed rounds, build combos, hit headshots, and beat your high score. Made in 1 day.",
+      "sale_url": "https://itch.io/s/226882/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
       "id": "4933534",
       "title": "Beyond Leskov",
       "url": "https://s0per-neko7.itch.io/beyond-leskov",
@@ -1304,6 +1330,19 @@
       "sale_url": "https://itch.io/s/226027/creator-day-black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "4910183",
+      "title": "Grandfather's Story",
+      "url": "https://giuliopazzo.itch.io/grandfatherstory",
+      "author": "GiulioPazzo",
+      "author_url": "https://giuliopazzo.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NTQ5MzUxLnBuZw==/315x250%23c/hV4Po9.png",
+      "genre": "Adventure",
+      "blurb": "Grandfather's Story Horror Game",
+      "sale_url": "https://itch.io/s/215857/grandfathers-sory-first-version-sale",
+      "expires": "2026-11-30T11:29:00.000Z",
+      "expires_raw": "2026-11-30T11:29:00Z"
     },
     {
       "id": "4569171",
@@ -1471,6 +1510,19 @@
       "genre": "Survival",
       "blurb": "Rogue Lite Horror",
       "sale_url": "https://itch.io/s/223192/creator-day-black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "4707656",
+      "title": "Final Route",
+      "url": "https://obsessionsoul.itch.io/final-route",
+      "author": "obsession",
+      "author_url": "https://obsessionsoul.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4MDUzMDE2LnBuZw==/315x250%23c/2fbJZ6.png",
+      "genre": "Adventure",
+      "blurb": "A short game about an engineer forced to work the night shift in a terrible neighborhood",
+      "sale_url": "https://itch.io/s/226899/black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
     },
@@ -3438,6 +3490,19 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
+      "id": "180136",
+      "title": "Swarm Saucers",
+      "url": "https://maximilian.itch.io/swarm-saucers",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTgwMTM2Lzg1NjAyOC5wbmc=/315x250%23c/l2RRjg.png",
+      "genre": "Adventure",
+      "blurb": "Goat Aliens vs. Cheese Man",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
       "id": "98511",
       "title": "Tunnel Flyer",
       "url": "https://thewgreen.itch.io/tunnel-flyer",
@@ -3447,6 +3512,97 @@
       "genre": "Action",
       "blurb": "Fly your trusty aeroplane down tunnels dodging obstacles and shooting enemies.",
       "sale_url": "https://itch.io/s/218820/creator-day-black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "98254",
+      "title": "Chaotic Ascent",
+      "url": "https://maximilian.itch.io/chaotic-ascent",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjgyMDguZ2lm/315x250%23c/QebYiT.gif",
+      "genre": "Platformer",
+      "blurb": "Climb ever higher, but don't get crushed, trapped, or zapped!",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "97047",
+      "title": "Zombie Apocalypse",
+      "url": "https://maximilian.itch.io/zombie-apocalypse",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjgyNTYuZ2lm/315x250%23c/yLZUEm.gif",
+      "genre": "Shooter",
+      "blurb": "Survive, or die trying.",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "93428",
+      "title": "Side Shooter",
+      "url": "https://maximilian.itch.io/side-shooter",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMDQ2NDcucG5n/315x250%23c/g2zXA3.png",
+      "genre": "Shooter",
+      "blurb": "Fight off 4 phases of alien invaders, heroic earth defender!",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "85876",
+      "title": "Inertia",
+      "url": "https://maximilian.itch.io/inertia",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvODU4NzYvNDA0Njk5LnBuZw==/315x250%23c/098fR6.png",
+      "genre": "Puzzle",
+      "blurb": "I feel so helpless and free . . .",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "85723",
+      "title": "Giant Stomp",
+      "url": "https://maximilian.itch.io/giant-stomp",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzQ1ODA1MzcuanBn/315x250%23c/B8KYxi.jpg",
+      "genre": "Action",
+      "blurb": "Save the environment from the humans!",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "85697",
+      "title": "Hungry Hippo in the Water",
+      "url": "https://maximilian.itch.io/hungry-hippo-in-the-water",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjgxNjMuZ2lm/315x250%23c/8N7DWt.gif",
+      "genre": "Action",
+      "blurb": "This hippo is very hungry.",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "85664",
+      "title": "The Flight of Silent Bob",
+      "url": "https://maximilian.itch.io/the-flight-of-silent-bob",
+      "author": "max levine stuff",
+      "author_url": "https://maximilian.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjgxNDEuZ2lm/315x250%23c/NKYAdw.gif",
+      "genre": "Platformer",
+      "blurb": "Chill with a Chinese dragon on his infinite flight.",
+      "sale_url": "https://itch.io/s/227037/black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
     },

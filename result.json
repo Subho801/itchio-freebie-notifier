@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-11-30T00:47:51.921Z",
-  "pages_scraped": 183,
-  "total_found": 294,
+  "scraped_at": "2026-11-30T09:04:41.161Z",
+  "pages_scraped": 181,
+  "total_found": 289,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -188,19 +188,6 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
-      "id": "5436106",
-      "title": "island [update  v1.10]",
-      "url": "https://shin-games.itch.io/island",
-      "author": "Surprise  games",
-      "author_url": "https://shin-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNzYyNTUzLnBuZw==/315x250%23c/UQ1GQv.png",
-      "genre": "Survival",
-      "blurb": "fun!!!",
-      "sale_url": "https://itch.io/s/227520/island",
-      "expires": "2026-12-02T03:00:00.000Z",
-      "expires_raw": "2026-12-02T03:00:00Z"
-    },
-    {
       "id": "5429871",
       "title": "Rulebound",
       "url": "https://garagemonke.itch.io/rulebound",
@@ -225,6 +212,19 @@
       "sale_url": "https://itch.io/s/224358/creator-day-black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "5424929",
+      "title": "THE MIDWAY CIRCUS",
+      "url": "https://tape33.itch.io/the-midway-circus",
+      "author": "Tape33",
+      "author_url": "https://tape33.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNjg0ODI1LmpwZw==/315x250%23c/vF5HAK.jpg",
+      "genre": "Survival",
+      "blurb": "Observe every booth, clown, and shadow. Walk forward if normal—turn back if anything feels wrong. Escape Stage 9.",
+      "sale_url": "https://itch.io/s/224576/black-friday-carnival-sale",
+      "expires": "2026-11-30T16:48:00.000Z",
+      "expires_raw": "2026-11-30T16:48:00Z"
     },
     {
       "id": "5424659",
@@ -599,9 +599,9 @@
       "image": "https://img.itch.zone/aW1nLzMxODIxODk4LnBuZw==/315x250%23c/ipLPZ0.png",
       "genre": "Simulation",
       "blurb": "A cozy fantasy guild management RPG where you recruit adventurers, manage parties, and build your guild's reputation.",
-      "sale_url": "https://itch.io/s/153767/lumimoth-itchio-sale",
-      "expires": "2026-11-27T18:29:00.000Z",
-      "expires_raw": "2026-11-27T18:29:00Z"
+      "sale_url": "https://itch.io/s/227879/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
       "id": "5284632",
@@ -846,9 +846,9 @@
       "image": "https://img.itch.zone/aW1nLzMxMTI4MDExLnBuZw==/315x250%23c/sWuC1Y.png",
       "genre": "Adventure",
       "blurb": "Survive a cursed circus twisted by childhood memories.",
-      "sale_url": "https://itch.io/s/216250/flash-sale",
-      "expires": "2026-11-30T04:08:00.000Z",
-      "expires_raw": "2026-11-30T04:08:00Z"
+      "sale_url": "https://itch.io/s/227885/steam-launch-sale",
+      "expires": "2026-12-11T18:00:00.000Z",
+      "expires_raw": "2026-12-11T18:00:00Z"
     },
     {
       "id": "5094265",
@@ -1109,58 +1109,6 @@
       "sale_url": "https://itch.io/s/216193/discount-discounts",
       "expires": "2026-11-30T20:07:00.000Z",
       "expires_raw": "2026-11-30T20:07:00Z"
-    },
-    {
-      "id": "5095136",
-      "title": "Hong Kong Police: The investigation",
-      "url": "https://hn-empresa-de-jogos.itch.io/hong-kong-police-the-investigacion",
-      "author": "Hn empresa de jogos",
-      "author_url": "https://hn-empresa-de-jogos.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNTAyNDk4LmpwZw==/315x250%23c/F8Hg8t.jpg",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/225619/black-friday-hn-2026",
-      "expires": "2026-11-30T03:23:00.000Z",
-      "expires_raw": "2026-11-30T03:23:00Z"
-    },
-    {
-      "id": "5091153",
-      "title": "Country life simulator-ultimate",
-      "url": "https://hn-empresa-de-jogos.itch.io/country-life-simulator-ultimate",
-      "author": "Hn empresa de jogos",
-      "author_url": "https://hn-empresa-de-jogos.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNDc3NDQ0LmpwZw==/315x250%23c/NXe7%2B2.jpg",
-      "genre": "Simulation",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/225619/black-friday-hn-2026",
-      "expires": "2026-11-30T03:23:00.000Z",
-      "expires_raw": "2026-11-30T03:23:00Z"
-    },
-    {
-      "id": "5091146",
-      "title": "Country Life Simulator-deluxe",
-      "url": "https://hn-empresa-de-jogos.itch.io/country-life-simulator-deluxe",
-      "author": "Hn empresa de jogos",
-      "author_url": "https://hn-empresa-de-jogos.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNDc3MzcwLmpwZw==/315x250%23c/Whe6kH.jpg",
-      "genre": "Simulation",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/225619/black-friday-hn-2026",
-      "expires": "2026-11-30T03:23:00.000Z",
-      "expires_raw": "2026-11-30T03:23:00Z"
-    },
-    {
-      "id": "5091087",
-      "title": "Country life simulator",
-      "url": "https://hn-empresa-de-jogos.itch.io/country-life-simulator",
-      "author": "Hn empresa de jogos",
-      "author_url": "https://hn-empresa-de-jogos.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNDc2OTQ4LmpwZw==/315x250%23c/yY7ICH.jpg",
-      "genre": "Simulation",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/225619/black-friday-hn-2026",
-      "expires": "2026-11-30T03:23:00.000Z",
-      "expires_raw": "2026-11-30T03:23:00Z"
     },
     {
       "id": "4955735",
@@ -1800,19 +1748,6 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
-      "id": "4680992",
-      "title": "Rotate 2: Early Access",
-      "url": "https://kodanjf1313.itch.io/rotate-2-e",
-      "author": "Kodanjf1313",
-      "author_url": "https://kodanjf1313.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3ODk1Nzg4LnBuZw==/315x250%23c/Rn7uOd.png",
-      "genre": null,
-      "blurb": "November",
-      "sale_url": "https://itch.io/s/216776/rotate-2",
-      "expires": "2026-11-30T04:01:00.000Z",
-      "expires_raw": "2026-11-30T04:01:00Z"
-    },
-    {
       "id": "4673812",
       "title": "Garden Bugs TD",
       "url": "https://mando37.itch.io/garden-bugs",
@@ -2214,6 +2149,19 @@
       "sale_url": "https://itch.io/s/226764/creator-day-black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "4184028",
+      "title": "Rogeria Escape",
+      "url": "https://xanderx555.itch.io/rogeria-escape",
+      "author": "ROGER (Xander-X)",
+      "author_url": "https://xanderx555.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI0OTQxMDU3LnBuZw==/315x250%23c/qFweXj.png",
+      "genre": "Shooter",
+      "blurb": "FPS , Sci-fi.",
+      "sale_url": "https://itch.io/s/227826/rogeria-escape",
+      "expires": "2026-12-15T00:54:00.000Z",
+      "expires_raw": "2026-12-15T00:54:00Z"
     },
     {
       "id": "3738075",
@@ -2627,9 +2575,9 @@
       "image": "https://img.itch.zone/aW1nLzE5ODgwODU3LmdpZg==/315x250%23c/TRv94H.gif",
       "genre": "Adventure",
       "blurb": "Phantomware is a psycho-thriller where a mysterious virus traps you in a digital nightmare that bleeds into reality.",
-      "sale_url": "https://itch.io/s/153767/lumimoth-itchio-sale",
-      "expires": "2026-11-27T18:29:00.000Z",
-      "expires_raw": "2026-11-27T18:29:00Z"
+      "sale_url": "https://itch.io/s/227879/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
       "id": "3683740",
@@ -3334,19 +3282,6 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
-      "id": "1576559",
-      "title": "Boots Quest DX",
-      "url": "https://discountrealms.itch.io/boots-quest-dx",
-      "author": "Discount Realms",
-      "author_url": "https://discountrealms.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEwNjAyNTk3LnBuZw==/315x250%23c/GuCrfz.png",
-      "genre": "Adventure",
-      "blurb": "An offbeat adventure about finding the best boots in the world",
-      "sale_url": "https://itch.io/s/224292/boots-quest-3rd-anniverstravaganza",
-      "expires": "2026-11-30T05:00:00.000Z",
-      "expires_raw": "2026-11-30T05:00:00Z"
-    },
-    {
       "id": "1554738",
       "title": "Leave a Light",
       "url": "https://noah-dundas-games.itch.io/leave-a-light",
@@ -3602,9 +3537,9 @@
       "image": "https://img.itch.zone/aW1nLzY5MDk3NjQuZ2lm/315x250%23c/q%2F8kS%2F.gif",
       "genre": "Role Playing",
       "blurb": "A detective with no case receives a mysterious job offer — and faces choices that will change everything.",
-      "sale_url": "https://itch.io/s/153767/lumimoth-itchio-sale",
-      "expires": "2026-11-27T18:29:00.000Z",
-      "expires_raw": "2026-11-27T18:29:00Z"
+      "sale_url": "https://itch.io/s/227879/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
       "id": "260997",
@@ -3615,9 +3550,9 @@
       "image": "https://img.itch.zone/aW1nLzE0MDQzMjMzLmdpZg==/315x250%23c/I%2F0cyO.gif",
       "genre": "Role Playing",
       "blurb": "Explore Project Infinity's fantasy realm, unmasking Princess Anna's peril concealed by unsuspecting parents.",
-      "sale_url": "https://itch.io/s/153767/lumimoth-itchio-sale",
-      "expires": "2026-11-27T18:29:00.000Z",
-      "expires_raw": "2026-11-27T18:29:00Z"
+      "sale_url": "https://itch.io/s/227879/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
       "id": "223069",

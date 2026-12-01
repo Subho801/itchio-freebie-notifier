@@ -1,14 +1,27 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-11-30T22:24:51.021Z",
-  "pages_scraped": 180,
-  "total_found": 277,
+  "scraped_at": "2026-12-01T11:03:01.771Z",
+  "pages_scraped": 182,
+  "total_found": 287,
   "stopped_reason": "last_page_reached",
   "games": [
     {
+      "id": "5489456",
+      "title": "Five nights at neon byte",
+      "url": "https://2dgamesstudio.itch.io/five-nights-at-neon-bytes",
+      "author": "2D game studio",
+      "author_url": "https://2dgamesstudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMTAyNjg2LnBuZw==/315x250%23c/ipozff.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/228347/five-nights-at-neon-bytes",
+      "expires": "2026-12-03T03:27:00.000Z",
+      "expires_raw": "2026-12-03T03:27:00Z"
+    },
+    {
       "id": "5455915",
       "title": "Arcane Vanguard",
-      "url": "https://ih-games.itch.io/arcane-vanguard-demo",
+      "url": "https://ih-games.itch.io/arcane-vanguard",
       "author": "IH_Games",
       "author_url": "https://ih-games.itch.io/",
       "image": "https://img.itch.zone/aW1nLzMzMDE3MzkxLnBuZw==/315x250%23c/pdQCXv.png",
@@ -123,6 +136,19 @@
       "expires_raw": "2026-12-20T13:00:00Z"
     },
     {
+      "id": "5455175",
+      "title": "TakeItOrDie",
+      "url": "https://kevjackson.itch.io/takeitordie",
+      "author": "kevjackson",
+      "author_url": "https://kevjackson.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyODc4NzUyLnBuZw==/315x250%23c/w3T07C.png",
+      "genre": "Survival",
+      "blurb": "Rogue Like",
+      "sale_url": "https://itch.io/s/225510/happy-holidays",
+      "expires": "2026-12-30T23:33:00.000Z",
+      "expires_raw": "2026-12-30T23:33:00Z"
+    },
+    {
       "id": "5351344",
       "title": "Ward 13",
       "url": "https://quietfrost-games-studio.itch.io/ward-13",
@@ -210,6 +236,19 @@
       "genre": "Puzzle",
       "blurb": "A puzzle where browser windows are your flashlight. Only what they light up exists.",
       "sale_url": "https://itch.io/s/224358/creator-day-black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "5422239",
+      "title": "WitShellsArena",
+      "url": "https://syedsulaiman.itch.io/witshellsarena",
+      "author": "WitShells",
+      "author_url": "https://syedsulaiman.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNjY3MDAxLnBuZw==/315x250%23c/eJe0HQ.png",
+      "genre": null,
+      "blurb": "1v1 competitive skill base car combat",
+      "sale_url": "https://itch.io/s/228360/black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
     },
@@ -303,6 +342,19 @@
       "sale_url": "https://itch.io/s/227602/re-lits-sale",
       "expires": "2026-12-02T15:00:00.000Z",
       "expires_raw": "2026-12-02T15:00:00Z"
+    },
+    {
+      "id": "5383717",
+      "title": "Hellabyte",
+      "url": "https://braindeadgames.itch.io/hellabyte",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNzY2OTA2LnBuZw==/315x250%23c/X0jJom.png",
+      "genre": "Adventure",
+      "blurb": "Will you fix the glitch, or will you become a permanent part of the system?",
+      "sale_url": "https://itch.io/s/220452/creator-day-black-friday-2026-continued",
+      "expires": "2026-12-04T18:00:00.000Z",
+      "expires_raw": "2026-12-04T18:00:00Z"
     },
     {
       "id": "5337265",
@@ -420,6 +472,19 @@
       "sale_url": "https://itch.io/s/223702/creator-day-black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "5331912",
+      "title": "Feeling Tanky",
+      "url": "https://braindeadgames.itch.io/feeling-tanky",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDQ5NDAwLnBuZw==/315x250%23c/ByfFj9.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/220452/creator-day-black-friday-2026-continued",
+      "expires": "2026-12-04T18:00:00.000Z",
+      "expires_raw": "2026-12-04T18:00:00Z"
     },
     {
       "id": "5321088",
@@ -565,6 +630,19 @@
       "expires_raw": "2027-10-30T23:53:00Z"
     },
     {
+      "id": "5265723",
+      "title": "WARD 09: The Last Patient",
+      "url": "https://heropro16.itch.io/ward-09-the-last-patient",
+      "author": "Heropro16",
+      "author_url": "https://heropro16.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNjY0MTMwLnBuZw==/315x250%23c/iuOtzr.png",
+      "genre": "Survival",
+      "blurb": "Explore an abandoned hospital, solve its puzzles, and escape the patient who never left.",
+      "sale_url": "https://itch.io/s/217064/ward-09-the-last-patient-is-free-for-a-limited-time",
+      "expires": "2026-11-15T10:52:00.000Z",
+      "expires_raw": "2026-11-15T10:52:00Z"
+    },
+    {
       "id": "5263487",
       "title": "Baba",
       "url": "https://light-inspiration-studio.itch.io/baba",
@@ -628,6 +706,19 @@
       "sale_url": "https://itch.io/s/226900/black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "5223668",
+      "title": "SubjectZERO",
+      "url": "https://braindeadgames.itch.io/subjectzero",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDM2MDExLmpwZw==/315x250%23c/TZZuw8.jpg",
+      "genre": "Survival",
+      "blurb": "Psychological Horror",
+      "sale_url": "https://itch.io/s/220452/creator-day-black-friday-2026-continued",
+      "expires": "2026-12-04T18:00:00.000Z",
+      "expires_raw": "2026-12-04T18:00:00Z"
     },
     {
       "id": "5199289",
@@ -1111,17 +1202,17 @@
       "expires_raw": "2026-11-06T23:42:00Z"
     },
     {
-      "id": "4985877",
-      "title": "FURRYMOJI",
-      "url": "https://mssso.itch.io/furrymoji",
-      "author": "M$O",
-      "author_url": "https://mssso.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5ODQ2OTU3LmpwZw==/315x250%23c/hVkQ3Q.jpg",
-      "genre": "Simulation",
-      "blurb": "A tiny furry virtual pet with real-time consequences. Feed it. Care for it. Don't forget it.",
-      "sale_url": "https://itch.io/s/222032/furrymoji-thanksgiving-celebration-100-off",
-      "expires": "2026-12-01T07:59:00.000Z",
-      "expires_raw": "2026-12-01T07:59:00Z"
+      "id": "4956215",
+      "title": "Legend of Kiara Dragon revival",
+      "url": "https://liyn-lyran.itch.io/legend-of-kiara-dragon-revival",
+      "author": "Lyran",
+      "author_url": "https://liyn-lyran.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMDQyNzcwLmpwZw==/315x250%23c/Cb4%2BZv.jpg",
+      "genre": "Role Playing",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/216269/100-off-all-itchio-game-fx-for-3-months",
+      "expires": "2026-12-31T05:12:00.000Z",
+      "expires_raw": "2026-12-31T05:12:00Z"
     },
     {
       "id": "4908171",
@@ -1644,19 +1735,6 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
-      "id": "2565179",
-      "title": "Evergreen Meadows",
-      "url": "https://dreamdev1.itch.io/evergreen-meadows",
-      "author": "DREAMDEV",
-      "author_url": "https://dreamdev1.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMDg0ODc1LnBuZw==/315x250%23c/kPI%2FPw.png",
-      "genre": "Survival",
-      "blurb": "A pixel art top down survival game",
-      "sale_url": "https://itch.io/s/223390/evergreen-meadows-sale",
-      "expires": "2026-11-29T23:00:00.000Z",
-      "expires_raw": "2026-11-29T23:00:00Z"
-    },
-    {
       "id": "4331854",
       "title": "MiniColonyAdventures – Build, Expand & Survive",
       "url": "https://gamebuegar.itch.io/colonyadventure",
@@ -1670,17 +1748,17 @@
       "expires_raw": "2026-12-30T17:50:00Z"
     },
     {
-      "id": "4580621",
-      "title": "No One Inside",
-      "url": "https://phoenixszone.itch.io/no-one-inside",
-      "author": "PHOENIX'sZone",
-      "author_url": "https://phoenixszone.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MTUxMzE5LnBuZw==/315x250%23c/8ZWVAS.png",
-      "genre": "Survival",
-      "blurb": "No One Inside",
-      "sale_url": "https://itch.io/s/196473/no-one-inside",
-      "expires": "2026-12-01T00:29:00.000Z",
-      "expires_raw": "2026-12-01T00:29:00Z"
+      "id": "3991375",
+      "title": "Night Clerk",
+      "url": "https://grantrimi.itch.io/night-clerk",
+      "author": "GrantRimi",
+      "author_url": "https://grantrimi.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNzQ1MDA5LnBuZw==/315x250%23c/l5X3mP.png",
+      "genre": "Adventure",
+      "blurb": "You're hired.",
+      "sale_url": "https://itch.io/s/223392/donate-to-support-the-release-of-night-clerk-unit-yard",
+      "expires": "2026-12-31T06:00:00.000Z",
+      "expires_raw": "2026-12-31T06:00:00Z"
     },
     {
       "id": "4565310",
@@ -1917,6 +1995,19 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
+      "id": "4341410",
+      "title": "Desanctify",
+      "url": "https://dreamillustration.itch.io/desanctify",
+      "author": "Dream Illustration",
+      "author_url": "https://dreamillustration.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NTg5MjQwLnBuZw==/315x250%23c/64QMyj.png",
+      "genre": "Adventure",
+      "blurb": "One night at the old cemetery.",
+      "sale_url": "https://itch.io/s/181780/free",
+      "expires": "2026-12-31T03:59:00.000Z",
+      "expires_raw": "2026-12-31T03:59:00Z"
+    },
+    {
       "id": "4347058",
       "title": "Labbit:  Escape Protocol",
       "url": "https://artlanea-games.itch.io/labbit-escape-protocol",
@@ -1926,6 +2017,19 @@
       "genre": "Platformer",
       "blurb": "Use your skills and genetically modified carrots to escape from the laboratory.",
       "sale_url": "https://itch.io/s/226194/creator-day-black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "4343025",
+      "title": "CUBETY.P2",
+      "url": "https://adeeb-08.itch.io/cubetyp2",
+      "author": "Adeeb-08",
+      "author_url": "https://adeeb-08.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI1OTMwMjEwLnBuZw==/315x250%23c/jMOaZO.png",
+      "genre": "Platformer",
+      "blurb": "Fun Nice game",
+      "sale_url": "https://itch.io/s/228346/black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
     },
@@ -2567,6 +2671,19 @@
       "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
+      "id": "3432916",
+      "title": "Fragment",
+      "url": "https://snailspace.itch.io/fragment",
+      "author": "Snail’s Pace",
+      "author_url": "https://snailspace.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIwNDgyODEzLnBuZw==/315x250%23c/vCDi9z.png",
+      "genre": "Role Playing",
+      "blurb": "A game about healing a creative heart.",
+      "sale_url": "https://itch.io/s/225480/fragment-free-campaign-2026",
+      "expires": "2026-12-31T08:00:00.000Z",
+      "expires_raw": "2026-12-31T08:00:00Z"
+    },
+    {
       "id": "3412541",
       "title": "Anime Action RPG — Project: Sky Down",
       "url": "https://xxrhodesxx.itch.io/project-sky-down",
@@ -2840,19 +2957,6 @@
       "expires_raw": "2026-11-06T20:40:00Z"
     },
     {
-      "id": "2836988",
-      "title": "Victorian Deathbed Simulator",
-      "url": "https://jerawizard.itch.io/victorian-deathbed-simulator",
-      "author": "JeraWizard",
-      "author_url": "https://jerawizard.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE2OTUxNDE5LnBuZw==/315x250%23c/graFMV.png",
-      "genre": "Visual Novel",
-      "blurb": "Who will inherit your Enormous Fortune, once you pass from this mortal coil?",
-      "sale_url": "https://itch.io/s/222009/creator-day-black-friday-2026",
-      "expires": "2026-12-01T04:59:00.000Z",
-      "expires_raw": "2026-12-01T04:59:00Z"
-    },
-    {
       "id": "2822655",
       "title": "Bob the Killer",
       "url": "https://sanersstudio.itch.io/bobthekiller-classic",
@@ -2996,6 +3100,19 @@
       "expires_raw": "2026-12-30T21:30:00Z"
     },
     {
+      "id": "2586368",
+      "title": "Blackness",
+      "url": "https://robertdolega.itch.io/blackness",
+      "author": "Robert Dolega",
+      "author_url": "https://robertdolega.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI1OTg3NTkwLnBuZw==/315x250%23c/c2pKZZ.png",
+      "genre": "Platformer",
+      "blurb": "Use your great power to fight wild creatures in the darkest of worlds.",
+      "sale_url": "https://itch.io/s/228453/black-friday-2026",
+      "expires": "2026-12-02T18:00:00.000Z",
+      "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
       "id": "2577979",
       "title": "Beanman",
       "url": "https://archimedean-gaming.itch.io/beanman",
@@ -3033,6 +3150,19 @@
       "sale_url": "https://itch.io/s/221044/creator-day-black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "2563320",
+      "title": "Color Brothers",
+      "url": "https://muneersbehat.itch.io/color-brothers1",
+      "author": "MuneerSbehat",
+      "author_url": "https://muneersbehat.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE1MjUzOTMyLnBuZw==/315x250%23c/gmXQEu.png",
+      "genre": "Adventure",
+      "blurb": "Six brothers and one sister. sister Dodo was kidnapped by CLOUD enemy. try to save her.",
+      "sale_url": "https://itch.io/s/168207/black-friday-creator-day-2025",
+      "expires": "2026-12-31T06:00:00.000Z",
+      "expires_raw": "2026-12-31T06:00:00Z"
     },
     {
       "id": "2449577",
@@ -3100,19 +3230,6 @@
       "expires_raw": "2026-12-02T13:47:00Z"
     },
     {
-      "id": "2293242",
-      "title": "Octane100",
-      "url": "https://murchikstudio.itch.io/octane100",
-      "author": "murchikstudio",
-      "author_url": "https://murchikstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI0OTM5MTM4LnBuZw==/315x250%23c/JLgP7i.png",
-      "genre": "Adventure",
-      "blurb": "Roguelite",
-      "sale_url": "https://itch.io/s/215825/prerelease-demo-sale",
-      "expires": "2026-12-01T08:49:00.000Z",
-      "expires_raw": "2026-12-01T08:49:00Z"
-    },
-    {
       "id": "2255063",
       "title": "Throw Cubes",
       "url": "https://bloodalibi.itch.io/throwcubes",
@@ -3137,6 +3254,19 @@
       "sale_url": "https://itch.io/s/221429/creator-day-black-friday-2026",
       "expires": "2026-12-02T18:00:00.000Z",
       "expires_raw": "2026-12-02T18:00:00Z"
+    },
+    {
+      "id": "1955177",
+      "title": "Floor unknown",
+      "url": "https://thehandcrafter.itch.io/floor-unknown",
+      "author": "TheHandCrafter",
+      "author_url": "https://thehandcrafter.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNjgyMjQyLnBuZw==/315x250%23c/um3cro.png",
+      "genre": "Puzzle",
+      "blurb": "Explore. Puzzle. Horror.",
+      "sale_url": "https://itch.io/s/199226/floors-for-free-",
+      "expires": "2026-11-29T23:00:00.000Z",
+      "expires_raw": "2026-11-29T23:00:00Z"
     },
     {
       "id": "2124994",

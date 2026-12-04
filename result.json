@@ -1,10 +1,36 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-03T10:52:24.611Z",
+  "scraped_at": "2026-12-04T07:17:28.308Z",
   "pages_scraped": 40,
-  "total_found": 134,
+  "total_found": 137,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5511194",
+      "title": "Wizcaria Deadlocker",
+      "url": "https://mgdreamstudio.itch.io/wizcaria-deadlocker",
+      "author": "MGDREAMSTUDIO",
+      "author_url": "https://mgdreamstudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMjQ3NDU0LnBuZw==/315x250%23c/oeR44M.png",
+      "genre": "Action",
+      "blurb": "Wake up in a locked dungeon. Find the keys, cut through the monsters, open the sandy door.",
+      "sale_url": "https://itch.io/s/229418/k-kampanyas-snrl-sre-cretsiz",
+      "expires": "2026-12-31T20:59:00.000Z",
+      "expires_raw": "2026-12-31T20:59:00Z"
+    },
+    {
+      "id": "5494342",
+      "title": "Blank Relish 2",
+      "url": "https://keyrif.itch.io/blankrelish2",
+      "author": "Keyrif",
+      "author_url": "https://keyrif.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMjI5Nzk5LnBuZw==/315x250%23c/5IWm4V.png",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/229404/blank-relish-2",
+      "expires": "2026-12-25T22:32:00.000Z",
+      "expires_raw": "2026-12-25T22:32:00Z"
+    },
     {
       "id": "5487581",
       "title": "Hit The Bullseye",
@@ -30,19 +56,6 @@
       "sale_url": "https://itch.io/s/228347/five-nights-at-neon-bytes",
       "expires": "2026-12-03T03:27:00.000Z",
       "expires_raw": "2026-12-03T03:27:00Z"
-    },
-    {
-      "id": "5484162",
-      "title": "The Last Stop",
-      "url": "https://realone2050.itch.io/the-last-stop",
-      "author": "real one",
-      "author_url": "https://realone2050.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMDY3ODI0LnBuZw==/315x250%23c/4eGQ4D.png",
-      "genre": "Simulation",
-      "blurb": "You get off the same bus every night. Something always follows you home.",
-      "sale_url": "https://itch.io/s/222035/free-for-a-week",
-      "expires": "2026-12-09T16:46:00.000Z",
-      "expires_raw": "2026-12-09T16:46:00Z"
     },
     {
       "id": "5469667",
@@ -92,9 +105,9 @@
       "image": "https://img.itch.zone/aW1nLzMyOTE2MTcyLnBuZw==/315x250%23c/jr4%2FIO.png",
       "genre": "Sports",
       "blurb": "Fifteen days. One ring. Every bout is a fight to stay on your feet.",
-      "sale_url": "https://itch.io/s/226297/sumo-sale",
-      "expires": "2026-12-04T17:57:00.000Z",
-      "expires_raw": "2026-12-04T17:57:00Z"
+      "sale_url": "https://itch.io/s/229388/free-week-sale",
+      "expires": "2026-12-06T07:00:00.000Z",
+      "expires_raw": "2026-12-06T07:00:00Z"
     },
     {
       "id": "5145615",
@@ -160,6 +173,19 @@
       "sale_url": "https://itch.io/s/223568/rulebound",
       "expires": "2026-12-31T17:00:00.000Z",
       "expires_raw": "2026-12-31T17:00:00Z"
+    },
+    {
+      "id": "5405704",
+      "title": "Late Night Maze",
+      "url": "https://tauriziegames.itch.io/late-night-maze",
+      "author": "Taurizie Games",
+      "author_url": "https://tauriziegames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNzQ0Nzc4LnBuZw==/315x250%23c/kv9wbH.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/229342/late-night-maze-full-public-release",
+      "expires": "2026-12-05T04:00:00.000Z",
+      "expires_raw": "2026-12-05T04:00:00Z"
     },
     {
       "id": "5416313",
@@ -235,9 +261,9 @@
       "image": "https://img.itch.zone/aW1nLzMyNzY2OTA2LnBuZw==/315x250%23c/X0jJom.png",
       "genre": "Adventure",
       "blurb": "Will you fix the glitch, or will you become a permanent part of the system?",
-      "sale_url": "https://itch.io/s/220452/creator-day-black-friday-2026-continued",
-      "expires": "2026-12-04T18:00:00.000Z",
-      "expires_raw": "2026-12-04T18:00:00Z"
+      "sale_url": "https://itch.io/s/229388/free-week-sale",
+      "expires": "2026-12-06T07:00:00.000Z",
+      "expires_raw": "2026-12-06T07:00:00Z"
     },
     {
       "id": "5337265",
@@ -287,9 +313,9 @@
       "image": "https://img.itch.zone/aW1nLzMyMDQ5NDAwLnBuZw==/315x250%23c/ByfFj9.png",
       "genre": "Action",
       "blurb": null,
-      "sale_url": "https://itch.io/s/220452/creator-day-black-friday-2026-continued",
-      "expires": "2026-12-04T18:00:00.000Z",
-      "expires_raw": "2026-12-04T18:00:00Z"
+      "sale_url": "https://itch.io/s/229388/free-week-sale",
+      "expires": "2026-12-06T07:00:00.000Z",
+      "expires_raw": "2026-12-06T07:00:00Z"
     },
     {
       "id": "5316682",
@@ -456,9 +482,9 @@
       "image": "https://img.itch.zone/aW1nLzMyMDM2MDExLmpwZw==/315x250%23c/TZZuw8.jpg",
       "genre": "Survival",
       "blurb": "Psychological Horror",
-      "sale_url": "https://itch.io/s/220452/creator-day-black-friday-2026-continued",
-      "expires": "2026-12-04T18:00:00.000Z",
-      "expires_raw": "2026-12-04T18:00:00Z"
+      "sale_url": "https://itch.io/s/229388/free-week-sale",
+      "expires": "2026-12-06T07:00:00.000Z",
+      "expires_raw": "2026-12-06T07:00:00Z"
     },
     {
       "id": "5205595",
@@ -537,6 +563,19 @@
       "sale_url": "https://itch.io/s/216172/the-last-delivery",
       "expires": "2027-01-01T17:17:00.000Z",
       "expires_raw": "2027-01-01T17:17:00Z"
+    },
+    {
+      "id": "5140696",
+      "title": "Kaizoku Online",
+      "url": "https://huenx.itch.io/kaizokuonline",
+      "author": "huenx",
+      "author_url": "https://huenx.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTM3MTc4LnBuZw==/315x250%23c/pEV6jZ.png",
+      "genre": "Role Playing",
+      "blurb": "Open-world 2D pixel-art pirate action MMORPG. Explore 7 East Blue islands, 19 fighting styles, Devil Fruits & crews.",
+      "sale_url": "https://itch.io/s/229460/one-piece-mmorpg-game",
+      "expires": "2026-12-26T22:00:00.000Z",
+      "expires_raw": "2026-12-26T22:00:00Z"
     },
     {
       "id": "5120104",
@@ -690,7 +729,7 @@
       "image": "https://img.itch.zone/aW1nLzMxMDQyNzcwLmpwZw==/315x250%23c/Cb4%2BZv.jpg",
       "genre": "Role Playing",
       "blurb": null,
-      "sale_url": "https://itch.io/s/216269/100-off-all-itchio-game-fx-for-3-months",
+      "sale_url": "https://itch.io/s/216269/68-off-all-itchio-game-fx-for-3-months",
       "expires": "2026-12-31T05:12:00.000Z",
       "expires_raw": "2026-12-31T05:12:00Z"
     },

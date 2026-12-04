@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-04T07:17:28.308Z",
-  "pages_scraped": 40,
-  "total_found": 137,
+  "scraped_at": "2026-12-04T16:02:07.293Z",
+  "pages_scraped": 43,
+  "total_found": 136,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5515102",
+      "title": "TEDDY",
+      "url": "https://ji10-games.itch.io/teddy",
+      "author": "Ji+10 Studios",
+      "author_url": "https://ji10-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMjczOTI0LmdpZg==/315x250%23c/iQ%2BuOU.gif",
+      "genre": "Adventure",
+      "blurb": "Throw a birthday party for a teddy bear. Don't look away when it grows up.",
+      "sale_url": "https://itch.io/s/229610/teddy-on-sale",
+      "expires": "2026-12-15T07:51:00.000Z",
+      "expires_raw": "2026-12-15T07:51:00Z"
+    },
     {
       "id": "5511194",
       "title": "Wizcaria Deadlocker",
@@ -30,19 +43,6 @@
       "sale_url": "https://itch.io/s/229404/blank-relish-2",
       "expires": "2026-12-25T22:32:00.000Z",
       "expires_raw": "2026-12-25T22:32:00Z"
-    },
-    {
-      "id": "5487581",
-      "title": "Hit The Bullseye",
-      "url": "https://rinschneider.itch.io/hit-the-bullseye",
-      "author": "RinSchneider",
-      "author_url": "https://rinschneider.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMTEzNDQ2LnBuZw==/315x250%23c/Bu0cOD.png",
-      "genre": "Survival",
-      "blurb": "Five rounds Five darts. Achieve the target or die trying.",
-      "sale_url": "https://itch.io/s/229001/release-offer",
-      "expires": "2026-12-20T18:00:00.000Z",
-      "expires_raw": "2026-12-20T18:00:00Z"
     },
     {
       "id": "5489456",
@@ -435,19 +435,6 @@
       "expires_raw": "2026-11-15T10:52:00Z"
     },
     {
-      "id": "5263487",
-      "title": "Baba",
-      "url": "https://light-inspiration-studio.itch.io/baba",
-      "author": "Light Inspiration Studio",
-      "author_url": "https://light-inspiration-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNTcwODcwLnBuZw==/315x250%23c/ZAye2s.png",
-      "genre": "Survival",
-      "blurb": "Hide-and-Seek",
-      "sale_url": "https://itch.io/s/226387/1-week-sale",
-      "expires": "2026-12-04T12:00:00.000Z",
-      "expires_raw": "2026-12-04T12:00:00Z"
-    },
-    {
       "id": "4947041",
       "title": "Until Midnight Pastry Shop",
       "url": "https://quickedges.itch.io/until-midnight-pastry-shop",
@@ -511,19 +498,6 @@
       "sale_url": "https://itch.io/s/227885/steam-launch-sale",
       "expires": "2026-12-11T18:00:00.000Z",
       "expires_raw": "2026-12-11T18:00:00Z"
-    },
-    {
-      "id": "5094265",
-      "title": "Trox The Reversal (Demo)",
-      "url": "https://troj4nblazing.itch.io/trox-the-reversal",
-      "author": "Vinil",
-      "author_url": "https://troj4nblazing.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMjk2Njk3LmdpZg==/315x250%23c/GHpJK%2F.gif",
-      "genre": "Survival",
-      "blurb": "When survival comes at the cost of humanity.",
-      "sale_url": "https://itch.io/s/214252/flash-sale",
-      "expires": "2026-11-07T13:30:00.000Z",
-      "expires_raw": "2026-11-07T13:30:00Z"
     },
     {
       "id": "5163894",
@@ -667,19 +641,6 @@
       "sale_url": "https://itch.io/s/201083/100-off",
       "expires": "2026-12-14T18:50:00.000Z",
       "expires_raw": "2026-12-14T18:50:00Z"
-    },
-    {
-      "id": "4972695",
-      "title": "Levov School",
-      "url": "https://light-inspiration-studio.itch.io/levov-school",
-      "author": "Light Inspiration Studio",
-      "author_url": "https://light-inspiration-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5NzYyNjUzLnBuZw==/315x250%23c/%2FglPFL.png",
-      "genre": "Survival",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/226387/1-week-sale",
-      "expires": "2026-12-04T12:00:00.000Z",
-      "expires_raw": "2026-12-04T12:00:00Z"
     },
     {
       "id": "4927425",
@@ -1189,6 +1150,19 @@
       "expires_raw": "2026-12-28T11:38:00Z"
     },
     {
+      "id": "3858283",
+      "title": "Very Realistic Game Dev Simulator",
+      "url": "https://worsteventgames.itch.io/very-realistic-game-dev-simulator",
+      "author": "Worst Event Games",
+      "author_url": "https://worsteventgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIzMDIwMDUwLnBuZw==/315x250%23c/%2BObOOm.png",
+      "genre": "Simulation",
+      "blurb": "I’d better start working on the game. I’ve run out of cigarettes again.",
+      "sale_url": "https://itch.io/s/229700/dog-ate-fund-raising",
+      "expires": "2026-12-25T14:19:00.000Z",
+      "expires_raw": "2026-12-25T14:19:00Z"
+    },
+    {
       "id": "3841048",
       "title": "Circus Honōris",
       "url": "https://thelonegamedev.itch.io/circus-honris",
@@ -1538,6 +1512,19 @@
       "sale_url": "https://itch.io/s/200276/sales-horror-games",
       "expires": "2026-12-30T21:30:00.000Z",
       "expires_raw": "2026-12-30T21:30:00Z"
+    },
+    {
+      "id": "2680770",
+      "title": "Cherophobia",
+      "url": "https://worsteventgames.itch.io/cherophobia",
+      "author": "Worst Event Games",
+      "author_url": "https://worsteventgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg",
+      "genre": "Adventure",
+      "blurb": "​You find yourself stranded in a forest after your car breaks down.",
+      "sale_url": "https://itch.io/s/229700/dog-ate-fund-raising",
+      "expires": "2026-12-25T14:19:00.000Z",
+      "expires_raw": "2026-12-25T14:19:00Z"
     },
     {
       "id": "2662969",

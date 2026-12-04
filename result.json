@@ -1,6 +1,6 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-04T16:02:07.293Z",
+  "scraped_at": "2026-12-04T23:09:23.233Z",
   "pages_scraped": 43,
   "total_found": 136,
   "stopped_reason": "last_page_reached",
@@ -695,6 +695,19 @@
       "expires_raw": "2026-12-31T05:12:00Z"
     },
     {
+      "id": "4914631",
+      "title": "Bleached",
+      "url": "https://cheeri0s.itch.io/bleached",
+      "author": "cheeri0s",
+      "author_url": "https://cheeri0s.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NDE0NDEyLmpwZw==/315x250%23c/Ofs%2BCH.jpg",
+      "genre": "Visual Novel",
+      "blurb": "A post apocalyptic visual novel",
+      "sale_url": "https://itch.io/s/220076/new",
+      "expires": "2026-12-31T18:00:00.000Z",
+      "expires_raw": "2026-12-31T18:00:00Z"
+    },
+    {
       "id": "4907017",
       "title": "Bombastic Heroes",
       "url": "https://shadwolf-studio.itch.io/bombastic-heroes",
@@ -929,19 +942,6 @@
       "expires_raw": "2026-12-31T22:00:00Z"
     },
     {
-      "id": "4487424",
-      "title": "Let me sleep !! : chapter 1",
-      "url": "https://the-kat-kcompany.itch.io/let-me-sleep-chapter-1",
-      "author": "the_kat_kcompany",
-      "author_url": "https://the-kat-kcompany.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5MDA3ODI1LnBuZw==/315x250%23c/b0m6gm.png",
-      "genre": "Role Playing",
-      "blurb": "\"Every child deserves a parent. Not every parent deserves a child......\"",
-      "sale_url": "https://itch.io/s/211479/halloween-sale-2026",
-      "expires": "2026-11-04T18:00:00.000Z",
-      "expires_raw": "2026-11-04T18:00:00Z"
-    },
-    {
       "id": "4427988",
       "title": "ChoronosCityAİDetective",
       "url": "https://gamebuegar.itch.io/choronoscityadetective",
@@ -1096,19 +1096,6 @@
       "sale_url": "https://itch.io/s/177517/onehr-christmas",
       "expires": "2026-12-31T10:45:00.000Z",
       "expires_raw": "2026-12-31T10:45:00Z"
-    },
-    {
-      "id": "4099523",
-      "title": "Ba Bị",
-      "url": "https://babi-electric.itch.io/ba-bi",
-      "author": "[BλBỊ]",
-      "author_url": "https://babi-electric.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI0NDcxNDI1LnBuZw==/315x250%23c/vmeoud.png",
-      "genre": "Strategy",
-      "blurb": "The Ba Bị's game is a time limit challenge in the style of a haunted early 2000s educational software.",
-      "sale_url": "https://itch.io/s/225696/ba-b-igvna2026",
-      "expires": "2026-12-04T17:00:00.000Z",
-      "expires_raw": "2026-12-04T17:00:00Z"
     },
     {
       "id": "3990679",
@@ -1369,6 +1356,19 @@
       "sale_url": "https://itch.io/s/229213/room-of-secrets-christmas-special",
       "expires": "2026-12-31T05:26:00.000Z",
       "expires_raw": "2026-12-31T05:26:00Z"
+    },
+    {
+      "id": "3214297",
+      "title": "Wate´s Game",
+      "url": "https://watecompany.itch.io/wates-game",
+      "author": "WateCompany",
+      "author_url": "https://watecompany.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5MDY4Nzc0LmdpZg==/315x250%23c/sQAF4L.gif",
+      "genre": "Platformer",
+      "blurb": "50 niveles de plataformas donde el camino correcto no siempre está a la vista.",
+      "sale_url": "https://itch.io/s/195665/disccount-wates-game",
+      "expires": "2026-12-25T14:22:00.000Z",
+      "expires_raw": "2026-12-25T14:22:00Z"
     },
     {
       "id": "2907449",

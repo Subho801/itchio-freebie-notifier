@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-04T23:09:23.233Z",
+  "scraped_at": "2026-12-05T04:16:30.709Z",
   "pages_scraped": 43,
-  "total_found": 136,
+  "total_found": 138,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -45,17 +45,17 @@
       "expires_raw": "2026-12-25T22:32:00Z"
     },
     {
-      "id": "5489456",
-      "title": "Five nights at neon byte",
-      "url": "https://2dgamesstudio.itch.io/five-nights-at-neon-bytes",
-      "author": "2D game studio",
-      "author_url": "https://2dgamesstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMTAyNjg2LnBuZw==/315x250%23c/ipozff.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/228347/five-nights-at-neon-bytes",
-      "expires": "2026-12-03T03:27:00.000Z",
-      "expires_raw": "2026-12-03T03:27:00Z"
+      "id": "5493687",
+      "title": "Stay Afloat",
+      "url": "https://djgaiakitten.itch.io/stay-afloat",
+      "author": "•`☢[DJ Gaia Kitten]☢´•",
+      "author_url": "https://djgaiakitten.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMjA4MDA1LmdpZg==/315x250%23c/CaXMeX.gif",
+      "genre": "Simulation",
+      "blurb": "~[|B U C K E T H E A D Z|]~",
+      "sale_url": "https://itch.io/s/229849/free-launch-weekend",
+      "expires": "2026-12-07T23:28:00.000Z",
+      "expires_raw": "2026-12-07T23:28:00Z"
     },
     {
       "id": "5469667",
@@ -877,6 +877,19 @@
       "expires_raw": "2026-12-30T17:50:00Z"
     },
     {
+      "id": "4580621",
+      "title": "No One Inside",
+      "url": "https://phoenixszone.itch.io/no-one-inside",
+      "author": "PHOENIX'sZone",
+      "author_url": "https://phoenixszone.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4MTUxMzE5LnBuZw==/315x250%23c/8ZWVAS.png",
+      "genre": "Survival",
+      "blurb": "No One Inside",
+      "sale_url": "https://itch.io/s/196473/no-one-inside",
+      "expires": "2026-12-01T00:29:00.000Z",
+      "expires_raw": "2026-12-01T00:29:00Z"
+    },
+    {
       "id": "3991375",
       "title": "Night Clerk",
       "url": "https://grantrimi.itch.io/night-clerk",
@@ -1187,6 +1200,19 @@
       "sale_url": "https://itch.io/s/228886/black-friday-2026",
       "expires": "2026-12-17T21:59:00.000Z",
       "expires_raw": "2026-12-17T21:59:00Z"
+    },
+    {
+      "id": "3683740",
+      "title": "Thunder Defenders Star Heroes",
+      "url": "https://greygames1000.itch.io/thunder-defenders-star-heroes",
+      "author": "Grey Games",
+      "author_url": "https://greygames1000.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIxOTE3ODc5LnBuZw==/315x250%23c/Dnvl65.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/229875/thunder-defenders",
+      "expires": "2026-12-07T01:44:00.000Z",
+      "expires_raw": "2026-12-07T01:44:00Z"
     },
     {
       "id": "3676729",

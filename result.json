@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-05T13:26:39.192Z",
+  "scraped_at": "2026-12-05T21:23:37.406Z",
   "pages_scraped": 44,
-  "total_found": 147,
+  "total_found": 155,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -45,19 +45,6 @@
       "expires_raw": "2026-12-25T22:32:00Z"
     },
     {
-      "id": "5493687",
-      "title": "Stay Afloat",
-      "url": "https://djgaiakitten.itch.io/stay-afloat",
-      "author": "•`☢[DJ Gaia Kitten]☢´•",
-      "author_url": "https://djgaiakitten.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMjA4MDA1LmdpZg==/315x250%23c/CaXMeX.gif",
-      "genre": "Simulation",
-      "blurb": "~[|B U C K E T H E A D Z|]~",
-      "sale_url": "https://itch.io/s/229849/free-launch-weekend",
-      "expires": "2026-12-07T23:28:00.000Z",
-      "expires_raw": "2026-12-07T23:28:00Z"
-    },
-    {
       "id": "5469667",
       "title": "Crimson Curse",
       "url": "https://crimsoncursestudio.itch.io/crimsoncurse",
@@ -69,19 +56,6 @@
       "sale_url": "https://itch.io/s/227497/black-friday-2026",
       "expires": "2026-12-24T18:00:00.000Z",
       "expires_raw": "2026-12-24T18:00:00Z"
-    },
-    {
-      "id": "5465114",
-      "title": "LAST MILE",
-      "url": "https://alexpolyech.itch.io/last-mile",
-      "author": "Alexpolyech",
-      "author_url": "https://alexpolyech.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMTk1NzMzLmpwZw==/315x250%23c/Gb2UPZ.jpg",
-      "genre": "Adventure",
-      "blurb": "Haul cargo through rough country. Fix what breaks. Keep driving.",
-      "sale_url": "https://itch.io/s/226876/last-mile-14-day-launch-giveaway",
-      "expires": "2026-12-12T14:04:00.000Z",
-      "expires_raw": "2026-12-12T14:04:00Z"
     },
     {
       "id": "5459035",
@@ -175,19 +149,6 @@
       "expires_raw": "2026-12-31T17:00:00Z"
     },
     {
-      "id": "5405704",
-      "title": "Late Night Maze",
-      "url": "https://tauriziegames.itch.io/late-night-maze",
-      "author": "Taurizie Games",
-      "author_url": "https://tauriziegames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNzQ0Nzc4LnBuZw==/315x250%23c/kv9wbH.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/229342/late-night-maze-full-public-release",
-      "expires": "2026-12-05T04:00:00.000Z",
-      "expires_raw": "2026-12-05T04:00:00Z"
-    },
-    {
       "id": "5416313",
       "title": "Logic cube",
       "url": "https://kiwi-game333.itch.io/logic-cube",
@@ -199,6 +160,19 @@
       "sale_url": "https://itch.io/s/224341/logic-cube",
       "expires": "2026-12-09T06:48:00.000Z",
       "expires_raw": "2026-12-09T06:48:00Z"
+    },
+    {
+      "id": "3313167",
+      "title": "Smiling Terror",
+      "url": "https://poisonicestudios.itch.io/smiling-terror",
+      "author": "PoisonIce Studios",
+      "author_url": "https://poisonicestudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIyNjAzOTQzLmdpZg==/315x250%23c/ltWirO.gif",
+      "genre": "Survival",
+      "blurb": "90's Style Retro Survival Horror",
+      "sale_url": "https://itch.io/s/179743/smiling-terror-free-100-discount",
+      "expires": "2026-11-04T23:00:00.000Z",
+      "expires_raw": "2026-11-04T23:00:00Z"
     },
     {
       "id": "5408825",
@@ -316,6 +290,19 @@
       "sale_url": "https://itch.io/s/229388/free-week-sale",
       "expires": "2026-12-06T07:00:00.000Z",
       "expires_raw": "2026-12-06T07:00:00Z"
+    },
+    {
+      "id": "5329827",
+      "title": "CraterFront: The Long Night",
+      "url": "https://mihosoft.itch.io/craterfront-the-long-night",
+      "author": "mihosoft",
+      "author_url": "https://mihosoft.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDM0MzE5LnBuZw==/315x250%23c/1KoKaA.png",
+      "genre": "Strategy",
+      "blurb": "FREE to download through Dec 12! RTS on the Moon. Build a base, race the sunset, and keep the lights on.",
+      "sale_url": "https://itch.io/s/230410/craterfront-free-playtest-week",
+      "expires": "2026-12-12T19:07:00.000Z",
+      "expires_raw": "2026-12-12T19:07:00Z"
     },
     {
       "id": "5316682",
@@ -485,6 +472,19 @@
       "sale_url": "https://itch.io/s/227885/steam-launch-sale",
       "expires": "2026-12-11T18:00:00.000Z",
       "expires_raw": "2026-12-11T18:00:00Z"
+    },
+    {
+      "id": "5094265",
+      "title": "Trox The Reversal (Demo)",
+      "url": "https://troj4nblazing.itch.io/trox-the-reversal",
+      "author": "Vinil",
+      "author_url": "https://troj4nblazing.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMjk2Njk3LmdpZg==/315x250%23c/GHpJK%2F.gif",
+      "genre": "Survival",
+      "blurb": "When survival comes at the cost of humanity.",
+      "sale_url": "https://itch.io/s/214252/flash-sale",
+      "expires": "2026-11-07T13:30:00.000Z",
+      "expires_raw": "2026-11-07T13:30:00Z"
     },
     {
       "id": "5163894",
@@ -797,6 +797,19 @@
       "sale_url": "https://itch.io/s/228543/free-to-keep-giveaway",
       "expires": "2026-12-08T12:00:00.000Z",
       "expires_raw": "2026-12-08T12:00:00Z"
+    },
+    {
+      "id": "1541859",
+      "title": "The Employment Collection",
+      "url": "https://mangotronics.itch.io/the-employment-collection",
+      "author": "Mangotronics",
+      "author_url": "https://mangotronics.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI3ODg5NTAxLnBuZw==/315x250%23c/Z%2BHrV7.png",
+      "genre": null,
+      "blurb": "Corporate horror curated game anthology inspired by the modern careers and job searching",
+      "sale_url": "https://itch.io/s/230405/early-xmas",
+      "expires": "2026-12-07T19:06:00.000Z",
+      "expires_raw": "2026-12-07T19:06:00Z"
     },
     {
       "id": "4694923",
@@ -1397,6 +1410,32 @@
       "expires_raw": "2026-12-25T14:22:00Z"
     },
     {
+      "id": "3092759",
+      "title": "Space Adventure - 2D Sci-Fi Exploration Game",
+      "url": "https://ahsanmakesgames.itch.io/space-adventure",
+      "author": "Ahsan Makes Games",
+      "author_url": "https://ahsanmakesgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5MjYwNjc5LnBuZw==/315x250%23c/W%2F7W12.png",
+      "genre": "Adventure",
+      "blurb": "Go On A Space Adventure: Search, Live, and Rule the Universe!",
+      "sale_url": "https://itch.io/s/230413/0-free-games-drop-",
+      "expires": "2026-12-12T19:18:00.000Z",
+      "expires_raw": "2026-12-12T19:18:00Z"
+    },
+    {
+      "id": "2965381",
+      "title": "APEX PATH",
+      "url": "https://lvpusher.itch.io/apex-path",
+      "author": "LVpusher",
+      "author_url": "https://lvpusher.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxODI5NDUyLnBuZw==/315x250%23c/bBP3YK.png",
+      "genre": "Simulation",
+      "blurb": "Build a driver. Survive F2. Earn your F1 seat. Make it last.",
+      "sale_url": "https://itch.io/s/215992/early-access-launch-free-for-2-months",
+      "expires": "2027-01-04T20:37:00.000Z",
+      "expires_raw": "2027-01-04T20:37:00Z"
+    },
+    {
       "id": "2907449",
       "title": "The Archangel Spear",
       "url": "https://tropicpixel.itch.io/thearchangelspear",
@@ -1408,6 +1447,19 @@
       "sale_url": "https://itch.io/s/197715/tropic-pixel-sale",
       "expires": "2026-12-31T11:58:00.000Z",
       "expires_raw": "2026-12-31T11:58:00Z"
+    },
+    {
+      "id": "2950730",
+      "title": "Survivor",
+      "url": "https://soowekgames.itch.io/survivor",
+      "author": "SoowekGames",
+      "author_url": "https://soowekgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE3NjU5NDEzLnBuZw==/315x250%23c/8l3KxY.png",
+      "genre": "Shooter",
+      "blurb": "In mysterious, grim military facility you need to find Panaceum, cure for all disease.",
+      "sale_url": "https://itch.io/s/230409/st-nicolas-day",
+      "expires": "2026-12-12T19:09:00.000Z",
+      "expires_raw": "2026-12-12T19:09:00Z"
     },
     {
       "id": "2938494",
@@ -1525,6 +1577,19 @@
       "sale_url": "https://itch.io/s/200276/sales-horror-games",
       "expires": "2026-12-30T21:30:00.000Z",
       "expires_raw": "2026-12-30T21:30:00Z"
+    },
+    {
+      "id": "2740827",
+      "title": "Żmij Wyvern",
+      "url": "https://soowekgames.itch.io/mij-wyvern",
+      "author": "SoowekGames",
+      "author_url": "https://soowekgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE2MzUyOTYyLnBuZw==/315x250%23c/Hx29vi.png",
+      "genre": "Adventure",
+      "blurb": "Discover story of Czersk's wyvern",
+      "sale_url": "https://itch.io/s/230409/st-nicolas-day",
+      "expires": "2026-12-12T19:09:00.000Z",
+      "expires_raw": "2026-12-12T19:09:00Z"
     },
     {
       "id": "2722217",
@@ -1670,6 +1735,32 @@
       "expires_raw": "2026-12-31T06:00:00Z"
     },
     {
+      "id": "2383509",
+      "title": "Top Down Showdown - Fast 2D Arena Shooter",
+      "url": "https://ahsanmakesgames.itch.io/top-down-showdown",
+      "author": "Ahsan Makes Games",
+      "author_url": "https://ahsanmakesgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5MjYwMTAyLnBuZw==/315x250%23c/rhv328.png",
+      "genre": "Shooter",
+      "blurb": "A 2d Top Down Shooter With A Unique And Fun Gameplay. Try It !!!",
+      "sale_url": "https://itch.io/s/230413/0-free-games-drop-",
+      "expires": "2026-12-12T19:18:00.000Z",
+      "expires_raw": "2026-12-12T19:18:00Z"
+    },
+    {
+      "id": "2326135",
+      "title": "Combat - 2D Pixel Multiplayer Arena",
+      "url": "https://ahsanmakesgames.itch.io/combat",
+      "author": "Ahsan Makes Games",
+      "author_url": "https://ahsanmakesgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5Mjg0NjQ1LnBuZw==/315x250%23c/XAa0Z7.png",
+      "genre": "Action",
+      "blurb": "Pixelated 2D local multiplayer arena! Retro charm meets intense battles.",
+      "sale_url": "https://itch.io/s/230413/0-free-games-drop-",
+      "expires": "2026-12-12T19:18:00.000Z",
+      "expires_raw": "2026-12-12T19:18:00Z"
+    },
+    {
       "id": "2223223",
       "title": "House Cleaner 2",
       "url": "https://al7ussain.itch.io/house-cleaner-2",
@@ -1720,6 +1811,19 @@
       "sale_url": "https://itch.io/s/215994/sale",
       "expires": "2026-12-08T20:45:00.000Z",
       "expires_raw": "2026-12-08T20:45:00Z"
+    },
+    {
+      "id": "1756451",
+      "title": "Dungeon: Maze of Fate",
+      "url": "https://soowekgames.itch.io/dungeon-maze-of-fate",
+      "author": "SoowekGames",
+      "author_url": "https://soowekgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzEwMzUzODUxLnBuZw==/315x250%23c/R0ryVC.png",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/230409/st-nicolas-day",
+      "expires": "2026-12-12T19:09:00.000Z",
+      "expires_raw": "2026-12-12T19:09:00Z"
     },
     {
       "id": "614266",

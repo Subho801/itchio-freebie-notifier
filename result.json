@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-05T21:23:37.406Z",
-  "pages_scraped": 44,
-  "total_found": 155,
+  "scraped_at": "2026-12-06T02:30:23.755Z",
+  "pages_scraped": 45,
+  "total_found": 169,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -228,7 +228,7 @@
     },
     {
       "id": "5383717",
-      "title": "Hellabyte",
+      "title": "HELLABYTE",
       "url": "https://braindeadgames.itch.io/hellabyte",
       "author": "BrainDead Games Studio",
       "author_url": "https://braindeadgames.itch.io/",
@@ -251,19 +251,6 @@
       "sale_url": "https://itch.io/s/224397/-gratis-hasta-el-14-de-diciembre-free-until-dec-14",
       "expires": "2026-12-14T22:59:00.000Z",
       "expires_raw": "2026-12-14T22:59:00Z"
-    },
-    {
-      "id": "5366866",
-      "title": "Strings Of Malakai",
-      "url": "https://stringsofmalakai.itch.io/strings-of-malakai",
-      "author": "Strings Dev",
-      "author_url": "https://stringsofmalakai.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNDQ1MDUzLnBuZw==/315x250%23c/jBUuDR.png",
-      "genre": "Role Playing",
-      "blurb": "Where the impossible is ordinary, and nothing is quite as it seems.",
-      "sale_url": "https://itch.io/s/222737/early-access-release-free-download",
-      "expires": "2026-12-06T00:44:00.000Z",
-      "expires_raw": "2026-12-06T00:44:00Z"
     },
     {
       "id": "5341716",
@@ -1826,6 +1813,19 @@
       "expires_raw": "2026-12-12T19:09:00Z"
     },
     {
+      "id": "1528040",
+      "title": "Phobolis - Alpha Test",
+      "url": "https://enkida-iva.itch.io/phobolis",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzEwNDE5NzI0LnBuZw==/315x250%23c/6C7l%2Bq.png",
+      "genre": null,
+      "blurb": "An early glimpse into a strange place",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
       "id": "614266",
       "title": "Linda & Joan Prologue: “Four Months Earlier”",
       "url": "https://falsevacuum.itch.io/linda-joan-prologue",
@@ -1865,6 +1865,19 @@
       "expires_raw": "2026-12-28T10:57:00Z"
     },
     {
+      "id": "809453",
+      "title": "REQUIEM",
+      "url": "https://enkida-iva.itch.io/requiem",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzQ1MzgwODQucG5n/315x250%23c/1z4DLZ.png",
+      "genre": "Action",
+      "blurb": "A night at the Opera",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
       "id": "719731",
       "title": "The Mini-Game 3-in-1 Fun-Pak",
       "url": "https://manstersoft.itch.io/the-mini-game-3-in-1-fun-pak",
@@ -1878,6 +1891,19 @@
       "expires_raw": "2027-01-01T05:11:00Z"
     },
     {
+      "id": "435435",
+      "title": "It's SPEZY!",
+      "url": "https://enkida-iva.itch.io/its-spezy",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIxODM2NTEucG5n/315x250%23c/N3wdf7.png",
+      "genre": "Action",
+      "blurb": "A little birthday game for a little friend",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
       "id": "16339",
       "title": "Cosmic Zephyr DX / 宇宙の風DX",
       "url": "https://dylancassidy.itch.io/cosmic-zephyr",
@@ -1889,6 +1915,19 @@
       "sale_url": "https://itch.io/s/171791/dylan-cassidys-xmas-2026-giveaway",
       "expires": "2027-01-01T05:59:00.000Z",
       "expires_raw": "2027-01-01T05:59:00Z"
+    },
+    {
+      "id": "281960",
+      "title": "Flight 1",
+      "url": "https://enkida-iva.itch.io/flight-1",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMjgxOTYwLzEzNjk1NTkucG5n/315x250%23c/xsXZg5.png",
+      "genre": "Simulation",
+      "blurb": "A Flight Simulator",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
     },
     {
       "id": "172190",
@@ -2008,6 +2047,32 @@
       "expires_raw": "2027-01-01T05:59:00Z"
     },
     {
+      "id": "19232",
+      "title": "Mud Slinger",
+      "url": "https://enkida-iva.itch.io/mudslinger",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTkyMzIvNzQxNzIucG5n/315x250%23c/XpNflh.png",
+      "genre": "Action",
+      "blurb": "A game about work, coffee, and badgers.",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "16536",
+      "title": "Everybody Got Mad!",
+      "url": "https://enkida-iva.itch.io/everybody-got-mad",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTY1MzYvNTk3NDEucG5n/315x250%23c/LTd2Yu.png",
+      "genre": "Action",
+      "blurb": "AAAH!",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
       "id": "16349",
       "title": "A Starspangled Zephyr / 星条旗の風",
       "url": "https://dylancassidy.itch.io/a-starspangled-zephyr",
@@ -2019,6 +2084,123 @@
       "sale_url": "https://itch.io/s/171791/dylan-cassidys-xmas-2026-giveaway",
       "expires": "2027-01-01T05:59:00.000Z",
       "expires_raw": "2027-01-01T05:59:00Z"
+    },
+    {
+      "id": "14994",
+      "title": "Bthulufuku",
+      "url": "https://enkida-iva.itch.io/bthulufuku",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTQ5OTQvNTI0OTcucG5n/315x250%23c/z8%2FrPp.png",
+      "genre": "Platformer",
+      "blurb": "wen good peopl maek bad gams",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "13087",
+      "title": "Au Sable",
+      "url": "https://enkida-iva.itch.io/ausable",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTMwODcvNDM1OTEucG5n/315x250%23c/lTPa0y.png",
+      "genre": "Platformer",
+      "blurb": "Search the ruins of a forgotten city to reunite with your sister.",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "12792",
+      "title": "A.O.O.F.A.D: All Of Our Friends Are Dead",
+      "url": "https://enkida-iva.itch.io/aoofad",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTI3OTIvNDE4MjEucG5n/315x250%23c/EqcD3p.png",
+      "genre": "Platformer",
+      "blurb": "The nightmare which things are made of",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "12192",
+      "title": "Shomia Teaf: The Unfinished Fairy",
+      "url": "https://enkida-iva.itch.io/shomiateaf",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTIxOTIvMzkwNDkucG5n/315x250%23c/uTcT%2Fv.png",
+      "genre": "Platformer",
+      "blurb": "Short fairy platformer never finished",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "12191",
+      "title": "Final Presents of Babylon",
+      "url": "https://enkida-iva.itch.io/fpob",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTIxOTEvMzkwMDIucG5n/315x250%23c/e1TnjZ.png",
+      "genre": "Shooter",
+      "blurb": "Love hurts like a shmup to the face",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "12189",
+      "title": "ChikkinGun",
+      "url": "https://enkida-iva.itch.io/chikkingun",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTIxODkvMzg5OTIucG5n/315x250%23c/92HpC7.png",
+      "genre": "Platformer",
+      "blurb": "Surrealist plARTformer comedy",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "12190",
+      "title": "CandyZoo 2 Electric Boogaloo",
+      "url": "https://enkida-iva.itch.io/candyzoo2",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTIxOTAvMzkwMDAucG5n/315x250%23c/pZww9X.png",
+      "genre": null,
+      "blurb": "Indie Hipsquatch Face Flotsam!",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "8557",
+      "title": "In The Kingdom",
+      "url": "https://enkida-iva.itch.io/in-the-kingdom",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvODU1Ny8yMzgzMy5wbmc=/315x250%23c/nY1cLc.png",
+      "genre": "Shooter",
+      "blurb": "In the ancient walls of a forgotten kingdom, a most poisonous and evil force reigns over all",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "6342",
+      "title": "Gyossait Deluxe Edition",
+      "url": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
+      "author": "ENKIDA: Interactive Visual/Audio",
+      "author_url": "https://enkida-iva.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvNjM0Mi8yMzc4OC5wbmc=/315x250%23c/C4l8wq.png",
+      "genre": "Platformer",
+      "blurb": "Gyossait for Windows plus additional content, All Of Our Friends are Dead, AuSable, and The Hunt",
+      "sale_url": "https://itch.io/s/200165/44x4",
+      "expires": "2027-01-04T21:44:00.000Z",
+      "expires_raw": "2027-01-04T21:44:00Z"
     }
   ]
 }

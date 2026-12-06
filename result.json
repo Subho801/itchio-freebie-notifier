@@ -1,23 +1,10 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-06T02:30:23.755Z",
-  "pages_scraped": 45,
-  "total_found": 169,
+  "scraped_at": "2026-12-06T10:45:34.051Z",
+  "pages_scraped": 46,
+  "total_found": 164,
   "stopped_reason": "last_page_reached",
   "games": [
-    {
-      "id": "5515102",
-      "title": "TEDDY",
-      "url": "https://ji10-games.itch.io/teddy",
-      "author": "Ji+10 Studios",
-      "author_url": "https://ji10-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMjczOTI0LmdpZg==/315x250%23c/iQ%2BuOU.gif",
-      "genre": "Adventure",
-      "blurb": "Throw a birthday party for a teddy bear. Don't look away when it grows up.",
-      "sale_url": "https://itch.io/s/229610/teddy-on-sale",
-      "expires": "2026-12-15T07:51:00.000Z",
-      "expires_raw": "2026-12-15T07:51:00Z"
-    },
     {
       "id": "5511194",
       "title": "Wizcaria Deadlocker",
@@ -69,19 +56,6 @@
       "sale_url": "https://itch.io/s/228704/used-to-100-off",
       "expires": "2026-12-11T23:41:00.000Z",
       "expires_raw": "2026-12-11T23:41:00Z"
-    },
-    {
-      "id": "5460720",
-      "title": "Dohyo - Road to Taizan",
-      "url": "https://braindeadgames.itch.io/dohyo-road-to-taizan",
-      "author": "BrainDead Games Studio",
-      "author_url": "https://braindeadgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyOTE2MTcyLnBuZw==/315x250%23c/jr4%2FIO.png",
-      "genre": "Sports",
-      "blurb": "Fifteen days. One ring. Every bout is a fight to stay on your feet.",
-      "sale_url": "https://itch.io/s/229388/free-week-sale",
-      "expires": "2026-12-06T07:00:00.000Z",
-      "expires_raw": "2026-12-06T07:00:00Z"
     },
     {
       "id": "5145615",
@@ -227,19 +201,6 @@
       "expires_raw": "2026-12-09T16:46:00Z"
     },
     {
-      "id": "5383717",
-      "title": "HELLABYTE",
-      "url": "https://braindeadgames.itch.io/hellabyte",
-      "author": "BrainDead Games Studio",
-      "author_url": "https://braindeadgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNzY2OTA2LnBuZw==/315x250%23c/X0jJom.png",
-      "genre": "Adventure",
-      "blurb": "Will you fix the glitch, or will you become a permanent part of the system?",
-      "sale_url": "https://itch.io/s/229388/free-week-sale",
-      "expires": "2026-12-06T07:00:00.000Z",
-      "expires_raw": "2026-12-06T07:00:00Z"
-    },
-    {
       "id": "5337265",
       "title": "IslandBar",
       "url": "https://andresantoniosantisteban.itch.io/islandbar",
@@ -264,19 +225,6 @@
       "sale_url": "https://itch.io/s/217467/sillwalker-launch-month-free-for-everyone",
       "expires": "2026-12-12T12:46:00.000Z",
       "expires_raw": "2026-12-12T12:46:00Z"
-    },
-    {
-      "id": "5331912",
-      "title": "Feeling Tanky",
-      "url": "https://braindeadgames.itch.io/feeling-tanky",
-      "author": "BrainDead Games Studio",
-      "author_url": "https://braindeadgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMDQ5NDAwLnBuZw==/315x250%23c/ByfFj9.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/229388/free-week-sale",
-      "expires": "2026-12-06T07:00:00.000Z",
-      "expires_raw": "2026-12-06T07:00:00Z"
     },
     {
       "id": "5329827",
@@ -420,32 +368,6 @@
       "sale_url": "https://itch.io/s/216185/christmas",
       "expires": "2027-01-01T18:47:00.000Z",
       "expires_raw": "2027-01-01T18:47:00Z"
-    },
-    {
-      "id": "5223668",
-      "title": "SubjectZERO",
-      "url": "https://braindeadgames.itch.io/subjectzero",
-      "author": "BrainDead Games Studio",
-      "author_url": "https://braindeadgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMDM2MDExLmpwZw==/315x250%23c/TZZuw8.jpg",
-      "genre": "Survival",
-      "blurb": "Psychological Horror",
-      "sale_url": "https://itch.io/s/229388/free-week-sale",
-      "expires": "2026-12-06T07:00:00.000Z",
-      "expires_raw": "2026-12-06T07:00:00Z"
-    },
-    {
-      "id": "5205595",
-      "title": "Leucanthemum Eyes: Reprise",
-      "url": "https://kuraishimi.itch.io/leucanthemum-eyes-reprise",
-      "author": "Kuraishimi",
-      "author_url": "https://kuraishimi.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMTU5MTAxLnBuZw==/315x250%23c/POj5vX.png",
-      "genre": "Adventure",
-      "blurb": "Escape from the sewer complex.",
-      "sale_url": "https://itch.io/s/223211/ongoing-dreadworld",
-      "expires": "2027-01-01T02:59:00.000Z",
-      "expires_raw": "2027-01-01T02:59:00Z"
     },
     {
       "id": "5196465",
@@ -1889,6 +1811,19 @@
       "sale_url": "https://itch.io/s/177742/all-my-games-are-free-sale",
       "expires": "2027-01-01T05:11:00.000Z",
       "expires_raw": "2027-01-01T05:11:00Z"
+    },
+    {
+      "id": "499918",
+      "title": "YOD: War of Finland",
+      "url": "https://realmmadness.itch.io/yod-war-of-finland",
+      "author": "Realm Madness",
+      "author_url": "https://realmmadness.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzUzNDkxNzguZ2lm/315x250%23c/kb3xGp.gif",
+      "genre": "Action",
+      "blurb": "This game is based on the true story from the Winter War | ✅ PEGI 7+",
+      "sale_url": "https://itch.io/s/230563/-finnish-independence-day-sale-free",
+      "expires": "2026-12-06T22:00:00.000Z",
+      "expires_raw": "2026-12-06T22:00:00Z"
     },
     {
       "id": "435435",

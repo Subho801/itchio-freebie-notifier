@@ -1,10 +1,49 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-07T00:49:32.447Z",
+  "scraped_at": "2026-12-07T09:03:51.948Z",
   "pages_scraped": 46,
-  "total_found": 166,
+  "total_found": 170,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5540762",
+      "title": "Misket",
+      "url": "https://muratda.itch.io/misket",
+      "author": "MuratdA",
+      "author_url": "https://muratda.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNDQ0MTU2LnBuZw==/315x250%23c/3BdjFJ.png",
+      "genre": "Sports",
+      "blurb": "Marbles in 3D. Knock marbles out of the circle and play online with friends.",
+      "sale_url": "https://itch.io/s/230874/misket-launch-offer-free-for-3-days",
+      "expires": "2026-12-10T08:30:00.000Z",
+      "expires_raw": "2026-12-10T08:30:00Z"
+    },
+    {
+      "id": "5538950",
+      "title": "BrainDead Wrestling",
+      "url": "https://braindeadgames.itch.io/braindead-wrestling",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNDMzNTExLnBuZw==/315x250%23c/ggLap7.png",
+      "genre": "Sports",
+      "blurb": "Physics-based pro wrestling. Floppy limbs, legal weapons, illegal amounts of blood. 300 wrestlers, 25 match types",
+      "sale_url": "https://itch.io/s/230788/sports-sale",
+      "expires": "2027-01-01T04:59:00.000Z",
+      "expires_raw": "2027-01-01T04:59:00Z"
+    },
+    {
+      "id": "5536895",
+      "title": "Property Party: Real Estate Board Game - Emlak Oyunu",
+      "url": "https://alabig.itch.io/property-party-real-estate-board-game-emlak-oyunu",
+      "author": "Alabig",
+      "author_url": "https://alabig.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNDI4NDY5LnBuZw==/315x250%23c/qWi2jH.png",
+      "genre": "Strategy",
+      "blurb": "Buy properties, bankrupt your friends! Up to 8 players via LAN/Radmin, local hotseat, or smart bots.",
+      "sale_url": "https://itch.io/s/230772/launch-sale-50-off",
+      "expires": "2026-12-13T21:00:00.000Z",
+      "expires_raw": "2026-12-13T21:00:00Z"
+    },
     {
       "id": "5511194",
       "title": "Wizcaria Deadlocker",
@@ -134,6 +173,19 @@
       "sale_url": "https://itch.io/s/229018/just-sale",
       "expires": "2026-12-31T18:15:00.000Z",
       "expires_raw": "2026-12-31T18:15:00Z"
+    },
+    {
+      "id": "5436106",
+      "title": "island [update  v1.10]",
+      "url": "https://shin-games.itch.io/island",
+      "author": "Surprise  games",
+      "author_url": "https://shin-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNzYyNTUzLnBuZw==/315x250%23c/UQ1GQv.png",
+      "genre": "Survival",
+      "blurb": "fun!!!",
+      "sale_url": "https://itch.io/s/227520/island",
+      "expires": "2026-12-02T03:00:00.000Z",
+      "expires_raw": "2026-12-02T03:00:00Z"
     },
     {
       "id": "5429871",
@@ -303,6 +355,19 @@
       "sale_url": "https://itch.io/s/228412/dec-sale",
       "expires": "2027-01-01T08:01:00.000Z",
       "expires_raw": "2027-01-01T08:01:00Z"
+    },
+    {
+      "id": "4551771",
+      "title": "Backrooms Crawlers",
+      "url": "https://worsteventgames.itch.io/backrooms-crawlers",
+      "author": "Worst Event Games",
+      "author_url": "https://worsteventgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxODg5ODc4LnBuZw==/315x250%23c/WuiYsE.png",
+      "genre": "Role Playing",
+      "blurb": "An Incremental Dungeon Crawler",
+      "sale_url": "https://itch.io/s/216490/next-level-fund-raising",
+      "expires": "2026-11-21T08:07:00.000Z",
+      "expires_raw": "2026-11-21T08:07:00Z"
     },
     {
       "id": "5306944",
@@ -1187,19 +1252,6 @@
       "sale_url": "https://itch.io/s/228886/black-friday-2026",
       "expires": "2026-12-17T21:59:00.000Z",
       "expires_raw": "2026-12-17T21:59:00Z"
-    },
-    {
-      "id": "3683740",
-      "title": "Thunder Defenders Star Heroes",
-      "url": "https://greygames1000.itch.io/thunder-defenders-star-heroes",
-      "author": "Grey Games",
-      "author_url": "https://greygames1000.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIxOTE3ODc5LnBuZw==/315x250%23c/Dnvl65.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/229875/thunder-defenders",
-      "expires": "2026-12-07T01:44:00.000Z",
-      "expires_raw": "2026-12-07T01:44:00Z"
     },
     {
       "id": "3676729",

@@ -2434,5 +2434,13 @@
   "https://itch.io/s/223211/ongoing-dreadworld-2026": {
     "raw": null,
     "iso": null
+  },
+  "https://itch.io/s/230786/extended-sumo-sale": {
+    "raw": "2027-01-01T04:59:00Z",
+    "iso": "2027-01-01T04:59:00.000Z"
+  },
+  "https://itch.io/s/230661/blindspot-free-for-24-hours": {
+    "raw": "2026-12-07T14:00:00Z",
+    "iso": "2026-12-07T14:00:00.000Z"
   }
 }

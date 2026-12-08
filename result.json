@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-08T07:53:54.397Z",
-  "pages_scraped": 48,
+  "scraped_at": "2026-12-08T19:56:04.080Z",
+  "pages_scraped": 49,
   "total_found": 171,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5547862",
+      "title": "PAWN! PAWN! PAWN!",
+      "url": "https://mo-studio.itch.io/pawn",
+      "author": "Mo-studio",
+      "author_url": "https://mo-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNDg3ODA4LnBuZw==/315x250%23c/%2FY9abE.png",
+      "genre": "Strategy",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/231166/pawn-pawn-pawn-launch-sale",
+      "expires": "2026-12-11T01:15:00.000Z",
+      "expires_raw": "2026-12-11T01:15:00Z"
+    },
     {
       "id": "5540762",
       "title": "Misket",
@@ -43,19 +56,6 @@
       "sale_url": "https://itch.io/s/230772/launch-sale-50-off",
       "expires": "2026-12-13T21:00:00.000Z",
       "expires_raw": "2026-12-13T21:00:00Z"
-    },
-    {
-      "id": "5514854",
-      "title": "03:14 - The Last Metro",
-      "url": "https://kibbitz.itch.io/0314",
-      "author": "kibbitz",
-      "author_url": "https://kibbitz.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMzk1MzU5LnBuZw==/315x250%23c/xGs7aq.png",
-      "genre": "Survival",
-      "blurb": "You wake at 03:14 in a metro station that is not on the map. Something down here finds you by sound.",
-      "sale_url": "https://itch.io/s/231116/0314-last-metro-100-off-time-limites",
-      "expires": "2026-12-08T11:28:00.000Z",
-      "expires_raw": "2026-12-08T11:28:00Z"
     },
     {
       "id": "5511194",
@@ -134,6 +134,19 @@
       "sale_url": "https://itch.io/s/230786/extended-sumo-sale",
       "expires": "2027-01-01T04:59:00.000Z",
       "expires_raw": "2027-01-01T04:59:00Z"
+    },
+    {
+      "id": "5436253",
+      "title": "Kaishain - Anomaly Office",
+      "url": "https://kazoru.itch.io/kaishain",
+      "author": "Kazorume",
+      "author_url": "https://kazoru.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTE5NTU2LmpwZw==/315x250%23c/0KJ%2FZe.jpg",
+      "genre": "Simulation",
+      "blurb": "You are trapped in the Office. A first-person Observation-Game in an endless office, spot anomalies and get off work.",
+      "sale_url": "https://itch.io/s/229314/free-day",
+      "expires": "2026-12-09T11:00:00.000Z",
+      "expires_raw": "2026-12-09T11:00:00Z"
     },
     {
       "id": "5145615",
@@ -238,19 +251,6 @@
       "sale_url": "https://itch.io/s/224341/logic-cube",
       "expires": "2026-12-09T06:48:00.000Z",
       "expires_raw": "2026-12-09T06:48:00Z"
-    },
-    {
-      "id": "3313167",
-      "title": "Smiling Terror",
-      "url": "https://poisonicestudios.itch.io/smiling-terror",
-      "author": "PoisonIce Studios",
-      "author_url": "https://poisonicestudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyNjAzOTQzLmdpZg==/315x250%23c/ltWirO.gif",
-      "genre": "Survival",
-      "blurb": "90's Style Retro Survival Horror",
-      "sale_url": "https://itch.io/s/179743/smiling-terror-free-100-discount",
-      "expires": "2026-11-04T23:00:00.000Z",
-      "expires_raw": "2026-11-04T23:00:00Z"
     },
     {
       "id": "5408825",
@@ -409,6 +409,19 @@
       "expires_raw": "2026-12-20T16:18:00Z"
     },
     {
+      "id": "5288242",
+      "title": "Don't answer",
+      "url": "https://tempe3k.itch.io/dont-answer",
+      "author": "tempe3k",
+      "author_url": "https://tempe3k.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNzM3MTQwLnBuZw==/315x250%23c/%2BFrcRh.png",
+      "genre": "Adventure",
+      "blurb": "A pixel-art psychological horror about ignoring the person on the other side of the door. 5 endings.",
+      "sale_url": "https://itch.io/s/231417/rate-this-game-and-play",
+      "expires": "2026-12-31T18:52:00.000Z",
+      "expires_raw": "2026-12-31T18:52:00Z"
+    },
+    {
       "id": "5250272",
       "title": "GOOD BOY",
       "url": "https://maliciousswan.itch.io/good-boy",
@@ -420,19 +433,6 @@
       "sale_url": "https://itch.io/s/216185/christmas",
       "expires": "2027-01-01T18:47:00.000Z",
       "expires_raw": "2027-01-01T18:47:00Z"
-    },
-    {
-      "id": "5271929",
-      "title": "The Hospital",
-      "url": "https://kiwi-game333.itch.io/the-hospital",
-      "author": "Kiwi Game",
-      "author_url": "https://kiwi-game333.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNjI3NDY4LnBuZw==/315x250%23c/KZSc9f.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/224082/the-hospital",
-      "expires": "2026-12-01T16:57:00.000Z",
-      "expires_raw": "2026-12-01T16:57:00Z"
     },
     {
       "id": "5265723",
@@ -721,19 +721,6 @@
       "expires_raw": "2027-01-01T10:12:00Z"
     },
     {
-      "id": "4889743",
-      "title": "M. Demons",
-      "url": "https://kiwi-game333.itch.io/m-demons",
-      "author": "Kiwi Game",
-      "author_url": "https://kiwi-game333.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5MjI5MTQ4LnBuZw==/315x250%23c/hAaJzd.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/224484/m-demons",
-      "expires": "2026-12-09T13:34:00.000Z",
-      "expires_raw": "2026-12-09T13:34:00Z"
-    },
-    {
       "id": "4886550",
       "title": "Shoku Pain",
       "url": "https://archille.itch.io/shoku-pain",
@@ -745,6 +732,19 @@
       "sale_url": "https://itch.io/s/198242/launch-discount",
       "expires": "2026-12-12T15:54:00.000Z",
       "expires_raw": "2026-12-12T15:54:00Z"
+    },
+    {
+      "id": "4873575",
+      "title": "Killer Wall",
+      "url": "https://kiwi-game333.itch.io/killer-wall",
+      "author": "Kiwi Game",
+      "author_url": "https://kiwi-game333.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5MTIxODkxLnBuZw==/315x250%23c/zVrRu2.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/231284/killer-wall",
+      "expires": "2026-12-22T10:38:00.000Z",
+      "expires_raw": "2026-12-22T10:38:00Z"
     },
     {
       "id": "4846083",
@@ -810,19 +810,6 @@
       "sale_url": "https://itch.io/s/194840/summer-sale-2026",
       "expires": "2027-01-06T18:10:00.000Z",
       "expires_raw": "2027-01-06T18:10:00Z"
-    },
-    {
-      "id": "4698507",
-      "title": "Eternity Defenders",
-      "url": "https://kakaritogames.itch.io/eternity-defenders",
-      "author": "Pixxele",
-      "author_url": "https://kakaritogames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MDY2NzE3LmdpZg==/315x250%23c/tLNOnH.gif",
-      "genre": "Action",
-      "blurb": "Defend the Ocean in this endless Tower Defense game.",
-      "sale_url": "https://itch.io/s/228543/free-to-keep-giveaway",
-      "expires": "2026-12-08T12:00:00.000Z",
-      "expires_raw": "2026-12-08T12:00:00Z"
     },
     {
       "id": "4694923",
@@ -1135,6 +1122,19 @@
       "sale_url": "https://itch.io/s/177517/onehr-christmas",
       "expires": "2026-12-31T10:45:00.000Z",
       "expires_raw": "2026-12-31T10:45:00Z"
+    },
+    {
+      "id": "4115615",
+      "title": "Alien Hunter 3",
+      "url": "https://whiplite.itch.io/alien-hunter-3",
+      "author": "WhipLite",
+      "author_url": "https://whiplite.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI0NTI3MTEwLmpwZw==/315x250%23c/Txywvr.jpg",
+      "genre": "Shooter",
+      "blurb": "A punishing retro shooter with an epic soundtrack—push through to unlock top-scroll flight.",
+      "sale_url": "https://itch.io/s/231033/a-holiday-gift-play-the-game-for-free",
+      "expires": "2027-01-05T17:45:00.000Z",
+      "expires_raw": "2027-01-05T17:45:00Z"
     },
     {
       "id": "3990679",

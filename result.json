@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-07T22:45:16.488Z",
-  "pages_scraped": 47,
-  "total_found": 170,
+  "scraped_at": "2026-12-08T07:53:54.397Z",
+  "pages_scraped": 48,
+  "total_found": 171,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -212,6 +212,19 @@
       "sale_url": "https://itch.io/s/223568/rulebound",
       "expires": "2026-12-31T17:00:00.000Z",
       "expires_raw": "2026-12-31T17:00:00Z"
+    },
+    {
+      "id": "5405704",
+      "title": "Late Night Maze",
+      "url": "https://tauriziegames.itch.io/late-night-maze",
+      "author": "Taurizie Games",
+      "author_url": "https://tauriziegames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNzQ0Nzc4LnBuZw==/315x250%23c/kv9wbH.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/230824/late-night-maze-promotional-sale",
+      "expires": "2026-12-14T04:00:00.000Z",
+      "expires_raw": "2026-12-14T04:00:00Z"
     },
     {
       "id": "5416313",

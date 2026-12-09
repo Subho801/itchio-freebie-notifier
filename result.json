@@ -1,10 +1,36 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-09T04:29:37.582Z",
-  "pages_scraped": 50,
-  "total_found": 172,
+  "scraped_at": "2026-12-09T18:16:44.507Z",
+  "pages_scraped": 49,
+  "total_found": 175,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5504972",
+      "title": "Legacy of Sushi",
+      "url": "https://studio-vec.itch.io/sushi-legacy",
+      "author": "Studio-vec",
+      "author_url": "https://studio-vec.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMjE2NjA4LnBuZw==/315x250%23c/YQjgcD.png",
+      "genre": "Simulation",
+      "blurb": "A cozy sushi shop sim with a fishy secret.",
+      "sale_url": "https://itch.io/s/231571/free",
+      "expires": "2026-12-20T08:15:00.000Z",
+      "expires_raw": "2026-12-20T08:15:00Z"
+    },
+    {
+      "id": "5548881",
+      "title": "Signal below",
+      "url": "https://mkseo1012.itch.io/signal-below",
+      "author": "Mkseo1012",
+      "author_url": "https://mkseo1012.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNTE1MjUyLmpwZWc=/315x250%23c/5LzTVR.jpeg",
+      "genre": "Strategy",
+      "blurb": "Hold a reel, route its payload across three lanes, and survive endless waves beneath the ocean.",
+      "sale_url": "https://itch.io/s/231535/signal-below-100-off",
+      "expires": "2026-12-10T04:39:00.000Z",
+      "expires_raw": "2026-12-10T04:39:00Z"
+    },
     {
       "id": "5547862",
       "title": "PAWN! PAWN! PAWN!",
@@ -84,6 +110,19 @@
       "expires_raw": "2026-12-25T22:32:00Z"
     },
     {
+      "id": "5489456",
+      "title": "Five nights at neon byte",
+      "url": "https://2dgamesstudio.itch.io/five-nights-at-neon-bytes",
+      "author": "2D game studio",
+      "author_url": "https://2dgamesstudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMTAyNjg2LnBuZw==/315x250%23c/ipozff.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/231207/five-nights-at-neon-bytes",
+      "expires": "2026-12-25T14:00:00.000Z",
+      "expires_raw": "2026-12-25T14:00:00Z"
+    },
+    {
       "id": "5476867",
       "title": "Slime Story:The Eternal Tower GBC",
       "url": "https://tlaggypyro.itch.io/slime-story-the-eternal-tower",
@@ -110,6 +149,19 @@
       "expires_raw": "2026-12-24T18:00:00Z"
     },
     {
+      "id": "5462469",
+      "title": "SNEAK OUT FROM GRANDPA",
+      "url": "https://tape33.itch.io/sneak-out-from-grandpa",
+      "author": "Tape33",
+      "author_url": "https://tape33.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTI4MjAwLmpwZw==/315x250%23c/bpEpQT.jpg",
+      "genre": "Survival",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/231539/big-gifts",
+      "expires": "2026-12-14T05:36:00.000Z",
+      "expires_raw": "2026-12-14T05:36:00Z"
+    },
+    {
       "id": "5459035",
       "title": "USED TO",
       "url": "https://stdmire.itch.io/used-to",
@@ -134,19 +186,6 @@
       "sale_url": "https://itch.io/s/230786/extended-sumo-sale",
       "expires": "2027-01-01T04:59:00.000Z",
       "expires_raw": "2027-01-01T04:59:00Z"
-    },
-    {
-      "id": "5436253",
-      "title": "Kaishain - Anomaly Office",
-      "url": "https://kazoru.itch.io/kaishain",
-      "author": "Kazorume",
-      "author_url": "https://kazoru.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyOTE5NTU2LmpwZw==/315x250%23c/0KJ%2FZe.jpg",
-      "genre": "Simulation",
-      "blurb": "You are trapped in the Office. A first-person Observation-Game in an endless office, spot anomalies and get off work.",
-      "sale_url": "https://itch.io/s/229314/free-day",
-      "expires": "2026-12-09T11:00:00.000Z",
-      "expires_raw": "2026-12-09T11:00:00Z"
     },
     {
       "id": "5145615",
@@ -227,6 +266,32 @@
       "expires_raw": "2026-12-31T17:00:00Z"
     },
     {
+      "id": "5427028",
+      "title": "Woman in Window (창문의 여자)",
+      "url": "https://studio-vec.itch.io/woman-in-window",
+      "author": "Studio-vec",
+      "author_url": "https://studio-vec.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNjk3NTkzLnBuZw==/315x250%23c/UvF4eJ.png",
+      "genre": "Puzzle",
+      "blurb": "A puzzle where browser windows are your flashlight. Only what they light up exists.",
+      "sale_url": "https://itch.io/s/231571/free",
+      "expires": "2026-12-20T08:15:00.000Z",
+      "expires_raw": "2026-12-20T08:15:00Z"
+    },
+    {
+      "id": "5424929",
+      "title": "THE MIDWAY CIRCUS",
+      "url": "https://tape33.itch.io/the-midway-circus",
+      "author": "Tape33",
+      "author_url": "https://tape33.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNjg0ODI1LmpwZw==/315x250%23c/vF5HAK.jpg",
+      "genre": "Survival",
+      "blurb": "Observe every booth, clown, and shadow. Walk forward if normal—turn back if anything feels wrong. Escape Stage 9.",
+      "sale_url": "https://itch.io/s/231539/big-gifts",
+      "expires": "2026-12-14T05:36:00.000Z",
+      "expires_raw": "2026-12-14T05:36:00Z"
+    },
+    {
       "id": "5405704",
       "title": "Late Night Maze",
       "url": "https://tauriziegames.itch.io/late-night-maze",
@@ -238,19 +303,6 @@
       "sale_url": "https://itch.io/s/230824/late-night-maze-promotional-sale",
       "expires": "2026-12-14T04:00:00.000Z",
       "expires_raw": "2026-12-14T04:00:00Z"
-    },
-    {
-      "id": "5416313",
-      "title": "Logic cube",
-      "url": "https://kiwi-game333.itch.io/logic-cube",
-      "author": "Kiwi Game",
-      "author_url": "https://kiwi-game333.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNjI4MjEwLnBuZw==/315x250%23c/UxtkpI.png",
-      "genre": "Puzzle",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/224341/logic-cube",
-      "expires": "2026-12-09T06:48:00.000Z",
-      "expires_raw": "2026-12-09T06:48:00Z"
     },
     {
       "id": "5408825",
@@ -266,19 +318,6 @@
       "expires_raw": "2026-12-26T23:53:00Z"
     },
     {
-      "id": "5408965",
-      "title": "DRIFT: The Torn Canvas",
-      "url": "https://realone2050.itch.io/drift-the-torn-canvas",
-      "author": "real one",
-      "author_url": "https://realone2050.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNTgwMTg2LnBuZw==/315x250%23c/ebO8c8.png",
-      "genre": "Survival",
-      "blurb": "Survive the open ocean on a storm-torn ship with your crew — play instantly in your browser.",
-      "sale_url": "https://itch.io/s/222035/free-for-a-week",
-      "expires": "2026-12-09T16:46:00.000Z",
-      "expires_raw": "2026-12-09T16:46:00Z"
-    },
-    {
       "id": "5401530",
       "title": "TinyCraft V0.1",
       "url": "https://redx9067.itch.io/tinycraft",
@@ -290,19 +329,6 @@
       "sale_url": "https://itch.io/s/221542/tinycraft-launch-giveaway",
       "expires": "2026-11-30T20:59:00.000Z",
       "expires_raw": "2026-11-30T20:59:00Z"
-    },
-    {
-      "id": "5400086",
-      "title": "Orbital Habitat",
-      "url": "https://realone2050.itch.io/orbital-habitat-space",
-      "author": "real one",
-      "author_url": "https://realone2050.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNTIwMTA3LnBuZw==/315x250%23c/lbMlkQ.png",
-      "genre": "Simulation",
-      "blurb": "Live, work and spacewalk aboard a 1:1 space station 408 km above a photoreal Earth. Free demo in your browser!",
-      "sale_url": "https://itch.io/s/222035/free-for-a-week",
-      "expires": "2026-12-09T16:46:00.000Z",
-      "expires_raw": "2026-12-09T16:46:00Z"
     },
     {
       "id": "5337265",
@@ -498,6 +524,19 @@
       "sale_url": "https://itch.io/s/223211/ongoing-dreadworld-2026",
       "expires": null,
       "expires_raw": null
+    },
+    {
+      "id": "4930141",
+      "title": "Passage Zero",
+      "url": "https://vossel.itch.io/passage-zero",
+      "author": "Vossel",
+      "author_url": "https://vossel.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NjU3NjMxLnBuZw==/315x250%23c/AC5uhW.png",
+      "genre": null,
+      "blurb": "A short psychological horror experience that asks: are you paying attention, or just doing what you were trained to?",
+      "sale_url": "https://itch.io/s/231459/sale",
+      "expires": "2026-12-23T05:00:00.000Z",
+      "expires_raw": "2026-12-23T05:00:00Z"
     },
     {
       "id": "5196465",
@@ -810,6 +849,19 @@
       "sale_url": "https://itch.io/s/190809/100-sale",
       "expires": "2026-12-31T14:57:00.000Z",
       "expires_raw": "2026-12-31T14:57:00Z"
+    },
+    {
+      "id": "4774405",
+      "title": "SELVEMA II - Carlos",
+      "url": "https://wenudu.itch.io/selvema-ii-carlos",
+      "author": "Wenudu",
+      "author_url": "https://wenudu.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4NjcyNTY4LnBuZw==/315x250%23c/1MR%2Fur.png",
+      "genre": "Adventure",
+      "blurb": "The unveiling of ancient evil",
+      "sale_url": "https://itch.io/s/231681/selvema-ii-free-for-a-limited-time",
+      "expires": "2026-12-13T17:41:00.000Z",
+      "expires_raw": "2026-12-13T17:41:00Z"
     },
     {
       "id": "4734047",
@@ -1174,19 +1226,6 @@
       "sale_url": "https://itch.io/s/179994/horror-game-bundle",
       "expires": "2026-12-24T22:43:00.000Z",
       "expires_raw": "2026-12-24T22:43:00Z"
-    },
-    {
-      "id": "3898794",
-      "title": "SUPER Euli Beuli",
-      "url": "https://roega.itch.io/super-euli-beuli",
-      "author": "ROEGA™",
-      "author_url": "https://roega.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIzNTc1ODEwLmpwZw==/315x250%23c/TaQrjR.jpg",
-      "genre": "Platformer",
-      "blurb": "A little owl. A big adventure.",
-      "sale_url": "https://itch.io/s/229998/red-kite-final-sale",
-      "expires": "2026-12-09T10:15:00.000Z",
-      "expires_raw": "2026-12-09T10:15:00Z"
     },
     {
       "id": "3893375",

@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-08T19:56:04.080Z",
-  "pages_scraped": 49,
-  "total_found": 171,
+  "scraped_at": "2026-12-09T04:29:37.582Z",
+  "pages_scraped": 50,
+  "total_found": 172,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -84,6 +84,19 @@
       "expires_raw": "2026-12-25T22:32:00Z"
     },
     {
+      "id": "5476867",
+      "title": "Slime Story:The Eternal Tower GBC",
+      "url": "https://tlaggypyro.itch.io/slime-story-the-eternal-tower",
+      "author": "TheLaggyPyro",
+      "author_url": "https://tlaggypyro.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMDIzMDU5LnBuZw==/315x250%23c/XYaS1G.png",
+      "genre": "Role Playing",
+      "blurb": "GBC RPG about a slime and a tower",
+      "sale_url": "https://itch.io/s/231449/winter-free-sale",
+      "expires": "2027-01-01T21:31:00.000Z",
+      "expires_raw": "2027-01-01T21:31:00Z"
+    },
+    {
       "id": "5469667",
       "title": "Crimson Curse",
       "url": "https://crimsoncursestudio.itch.io/crimsoncurse",
@@ -95,19 +108,6 @@
       "sale_url": "https://itch.io/s/227497/black-friday-2026",
       "expires": "2026-12-24T18:00:00.000Z",
       "expires_raw": "2026-12-24T18:00:00Z"
-    },
-    {
-      "id": "5461752",
-      "title": "SAINTVILLE",
-      "url": "https://kukorodev.itch.io/saintville",
-      "author": "KUKOROdev",
-      "author_url": "https://kukorodev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyOTIxOTExLmpwZw==/315x250%23c/%2FcVpLj.jpg",
-      "genre": "Simulation",
-      "blurb": "Ethan Cole opens a bakery in a seemingly perfect town hiding a disturbing secret.",
-      "sale_url": "https://itch.io/s/230741/special-sale-100-off",
-      "expires": "2026-12-08T19:59:00.000Z",
-      "expires_raw": "2026-12-08T19:59:00Z"
     },
     {
       "id": "5459035",
@@ -316,6 +316,19 @@
       "sale_url": "https://itch.io/s/224397/-gratis-hasta-el-14-de-diciembre-free-until-dec-14",
       "expires": "2026-12-14T22:59:00.000Z",
       "expires_raw": "2026-12-14T22:59:00Z"
+    },
+    {
+      "id": "5348598",
+      "title": "Fainted Memories - The Third Line",
+      "url": "https://elacior.itch.io/faintedmemories",
+      "author": "Elacior",
+      "author_url": "https://elacior.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMjA2OTEwLnBuZw==/315x250%23c/gZjdXR.png",
+      "genre": null,
+      "blurb": "The last night shift at a small radio station. Whatever you do, don't answer line three.",
+      "sale_url": "https://itch.io/s/231436/fainted-memories-the-third-line",
+      "expires": "2026-12-27T20:30:00.000Z",
+      "expires_raw": "2026-12-27T20:30:00Z"
     },
     {
       "id": "5341716",
@@ -1384,6 +1397,19 @@
       "expires_raw": "2026-12-31T05:26:00Z"
     },
     {
+      "id": "3301246",
+      "title": "Concrete Veil",
+      "url": "https://p3trol.itch.io/concrete-veil",
+      "author": "petrol",
+      "author_url": "https://p3trol.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIxNTcwODMwLnBuZw==/315x250%23c/iRjsm1.png",
+      "genre": "Shooter",
+      "blurb": "Fast paced Half-Like FPS",
+      "sale_url": "https://itch.io/s/229576/polyphonic-petrol-sale",
+      "expires": "2026-12-25T01:28:00.000Z",
+      "expires_raw": "2026-12-25T01:28:00Z"
+    },
+    {
       "id": "3214297",
       "title": "Wate´s Game",
       "url": "https://watecompany.itch.io/wates-game",
@@ -1408,6 +1434,19 @@
       "sale_url": "https://itch.io/s/230413/0-free-games-drop-",
       "expires": "2026-12-12T19:18:00.000Z",
       "expires_raw": "2026-12-12T19:18:00Z"
+    },
+    {
+      "id": "2931190",
+      "title": "The Copper Hill",
+      "url": "https://p3trol.itch.io/the-copper-hill",
+      "author": "petrol",
+      "author_url": "https://p3trol.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE4MzA2MzcwLnBuZw==/315x250%23c/AFSoWD.png",
+      "genre": "Adventure",
+      "blurb": "Short horror game about metal theft in eastern europe.",
+      "sale_url": "https://itch.io/s/229576/polyphonic-petrol-sale",
+      "expires": "2026-12-25T01:28:00.000Z",
+      "expires_raw": "2026-12-25T01:28:00Z"
     },
     {
       "id": "2965381",
@@ -1774,19 +1813,6 @@
       "expires_raw": "2026-12-12T19:18:00Z"
     },
     {
-      "id": "2223223",
-      "title": "House Cleaner 2",
-      "url": "https://al7ussain.itch.io/house-cleaner-2",
-      "author": "AL7USSAIN",
-      "author_url": "https://al7ussain.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEzMTU2OTYzLnBuZw==/315x250%23c/nrOycl.png",
-      "genre": null,
-      "blurb": "it is  about a cleaning company and you go to houses and clean them but the house you entered is host by a ghost",
-      "sale_url": "https://itch.io/s/215994/sale",
-      "expires": "2026-12-08T20:45:00.000Z",
-      "expires_raw": "2026-12-08T20:45:00Z"
-    },
-    {
       "id": "2164678",
       "title": "Enoch Never Dies",
       "url": "https://dylancassidy.itch.io/enoch-never-dies",
@@ -1811,19 +1837,6 @@
       "sale_url": "https://itch.io/s/199226/floors-for-free-",
       "expires": "2026-11-29T23:00:00.000Z",
       "expires_raw": "2026-11-29T23:00:00Z"
-    },
-    {
-      "id": "1924864",
-      "title": "House Cleaner",
-      "url": "https://al7ussain.itch.io/housecleaner",
-      "author": "AL7USSAIN",
-      "author_url": "https://al7ussain.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzExMzE1NzQ0LmpwZw==/315x250%23c/W846Me.jpg",
-      "genre": null,
-      "blurb": "House Cleaner is a horror game which you clean house and discover the house",
-      "sale_url": "https://itch.io/s/215994/sale",
-      "expires": "2026-12-08T20:45:00.000Z",
-      "expires_raw": "2026-12-08T20:45:00Z"
     },
     {
       "id": "1756451",

@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-09T18:16:44.507Z",
-  "pages_scraped": 49,
-  "total_found": 175,
+  "scraped_at": "2026-12-10T07:40:34.207Z",
+  "pages_scraped": 50,
+  "total_found": 181,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -17,19 +17,6 @@
       "sale_url": "https://itch.io/s/231571/free",
       "expires": "2026-12-20T08:15:00.000Z",
       "expires_raw": "2026-12-20T08:15:00Z"
-    },
-    {
-      "id": "5548881",
-      "title": "Signal below",
-      "url": "https://mkseo1012.itch.io/signal-below",
-      "author": "Mkseo1012",
-      "author_url": "https://mkseo1012.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNTE1MjUyLmpwZWc=/315x250%23c/5LzTVR.jpeg",
-      "genre": "Strategy",
-      "blurb": "Hold a reel, route its payload across three lanes, and survive endless waves beneath the ocean.",
-      "sale_url": "https://itch.io/s/231535/signal-below-100-off",
-      "expires": "2026-12-10T04:39:00.000Z",
-      "expires_raw": "2026-12-10T04:39:00Z"
     },
     {
       "id": "5547862",
@@ -279,6 +266,19 @@
       "expires_raw": "2026-12-20T08:15:00Z"
     },
     {
+      "id": "5418838",
+      "title": "Net Impulse",
+      "url": "https://blontd6.itch.io/net-impulse",
+      "author": "blontd6",
+      "author_url": "https://blontd6.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMzE5ODMyLnBuZw==/315x250%23c/RAJOlg.png",
+      "genre": "Puzzle",
+      "blurb": "Hopefully the hardest 3d puzzle game you will ever play.",
+      "sale_url": "https://itch.io/s/231711/free-for-the-holidays",
+      "expires": "2026-12-31T20:11:00.000Z",
+      "expires_raw": "2026-12-31T20:11:00Z"
+    },
+    {
       "id": "5424929",
       "title": "THE MIDWAY CIRCUS",
       "url": "https://tape33.itch.io/the-midway-circus",
@@ -381,6 +381,19 @@
       "sale_url": "https://itch.io/s/230786/extended-sumo-sale",
       "expires": "2027-01-01T04:59:00.000Z",
       "expires_raw": "2027-01-01T04:59:00Z"
+    },
+    {
+      "id": "5331559",
+      "title": "DelveWright",
+      "url": "https://selodev.itch.io/delvewright",
+      "author": "selodev",
+      "author_url": "https://selodev.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDQ2NzA3LnBuZw==/315x250%23c/HNNV98.png",
+      "genre": "Role Playing",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/231754/enjoy-delvewright-on-me-happy-holidays",
+      "expires": "2026-12-27T00:15:00.000Z",
+      "expires_raw": "2026-12-27T00:15:00Z"
     },
     {
       "id": "5329827",
@@ -576,6 +589,19 @@
       "sale_url": "https://itch.io/s/226648/family-manners",
       "expires": "2026-12-12T04:07:00.000Z",
       "expires_raw": "2026-12-12T04:07:00Z"
+    },
+    {
+      "id": "5155120",
+      "title": "Dodge and Earn",
+      "url": "https://kiwi-game333.itch.io/dodge-and-earn",
+      "author": "Kiwi Game",
+      "author_url": "https://kiwi-game333.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwODU4OTU1LnBuZw==/315x250%23c/DQiBJ%2B.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/225310/dodge-and-earn",
+      "expires": "2026-12-10T16:27:00.000Z",
+      "expires_raw": "2026-12-10T16:27:00Z"
     },
     {
       "id": "4842179",
@@ -864,6 +890,19 @@
       "expires_raw": "2026-12-13T17:41:00Z"
     },
     {
+      "id": "4792265",
+      "title": "A Backrooms Escape",
+      "url": "https://rabbit3d-studio-games.itch.io/a-backrooms-escape",
+      "author": "Rabbit3d Studios",
+      "author_url": "https://rabbit3d-studio-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwOTkwMTgyLnBuZw==/315x250%23c/mqaI4Z.png",
+      "genre": "Survival",
+      "blurb": "Survival , first-person,  psychological , backrooms",
+      "sale_url": "https://itch.io/s/231037/a-backrooms-escape-sale",
+      "expires": "2026-12-12T18:16:00.000Z",
+      "expires_raw": "2026-12-12T18:16:00Z"
+    },
+    {
       "id": "4734047",
       "title": "the gas station shift",
       "url": "https://alex-creator.itch.io/the-gas-station-shift67",
@@ -1070,6 +1109,19 @@
       "sale_url": "https://itch.io/s/182780/lord-of-chaos-on-sale-for-a-limited-time",
       "expires": "2026-11-07T18:00:00.000Z",
       "expires_raw": "2026-11-07T18:00:00Z"
+    },
+    {
+      "id": "4340927",
+      "title": "Midnight Ritual",
+      "url": "https://pugsgames.itch.io/midnight-ritual",
+      "author": "PugsGames",
+      "author_url": "https://pugsgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI1OTM2NjUzLnBuZw==/315x250%23c/ot2Ekk.png",
+      "genre": "Adventure",
+      "blurb": "You can stop the hunger. But not for free.",
+      "sale_url": "https://itch.io/s/181700/midnight-ritual",
+      "expires": "2027-01-08T19:51:00.000Z",
+      "expires_raw": "2027-01-08T19:51:00Z"
     },
     {
       "id": "4341410",
@@ -1291,6 +1343,19 @@
       "sale_url": "https://itch.io/s/228886/black-friday-2026",
       "expires": "2026-12-17T21:59:00.000Z",
       "expires_raw": "2026-12-17T21:59:00Z"
+    },
+    {
+      "id": "3683740",
+      "title": "Thunder Defenders Star Heroes",
+      "url": "https://greygames1000.itch.io/thunder-defenders-star-heroes",
+      "author": "Grey Games",
+      "author_url": "https://greygames1000.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIxOTE3ODc5LnBuZw==/315x250%23c/Dnvl65.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/231761/thunder-defenders-100-off",
+      "expires": "2026-12-14T01:41:00.000Z",
+      "expires_raw": "2026-12-14T01:41:00Z"
     },
     {
       "id": "3676729",
@@ -1902,6 +1967,19 @@
       "sale_url": "https://itch.io/s/200165/44x4",
       "expires": "2027-01-04T21:44:00.000Z",
       "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "1351419",
+      "title": "The Lost Condor - Walking Simulator - Itch.io Edition",
+      "url": "https://thelastcondor.itch.io/the-lost",
+      "author": "Thelastcondor",
+      "author_url": "https://thelastcondor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzc5MDQ1NTEuanBn/315x250%23c/78vSC5.jpg",
+      "genre": "Adventure",
+      "blurb": "Walking Simulator",
+      "sale_url": "https://itch.io/s/231782/grab-my-game-for-free",
+      "expires": "2026-12-22T05:19:00.000Z",
+      "expires_raw": "2026-12-22T05:19:00Z"
     },
     {
       "id": "614266",

@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-10T07:40:34.207Z",
-  "pages_scraped": 50,
-  "total_found": 181,
+  "scraped_at": "2026-12-11T00:43:55.574Z",
+  "pages_scraped": 53,
+  "total_found": 188,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5573089",
+      "title": "(FREE GAME) Please Don't Leave Me Unread",
+      "url": "https://rushplayofficial.itch.io/please-dont-leave-me-unread",
+      "author": "RushPlay",
+      "author_url": "https://rushplayofficial.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNjQ4NDU5LnBuZw==/315x250%23c/fupjN4.png",
+      "genre": "Visual Novel",
+      "blurb": "A message you should have never answered...",
+      "sale_url": "https://itch.io/s/232017/free-game-sale-limited-time-only",
+      "expires": "2027-01-09T20:43:00.000Z",
+      "expires_raw": "2027-01-09T20:43:00Z"
+    },
     {
       "id": "5504972",
       "title": "Legacy of Sushi",
@@ -32,19 +45,6 @@
       "expires_raw": "2026-12-11T01:15:00Z"
     },
     {
-      "id": "5540762",
-      "title": "Misket",
-      "url": "https://muratda.itch.io/misket",
-      "author": "MuratdA",
-      "author_url": "https://muratda.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNDQ0MTU2LnBuZw==/315x250%23c/3BdjFJ.png",
-      "genre": "Sports",
-      "blurb": "Marbles in 3D. Knock marbles out of the circle and play online with friends.",
-      "sale_url": "https://itch.io/s/230874/misket-launch-offer-free-for-3-days",
-      "expires": "2026-12-10T08:30:00.000Z",
-      "expires_raw": "2026-12-10T08:30:00Z"
-    },
-    {
       "id": "5538950",
       "title": "BrainDead Wrestling",
       "url": "https://braindeadgames.itch.io/braindead-wrestling",
@@ -69,6 +69,19 @@
       "sale_url": "https://itch.io/s/230772/launch-sale-50-off",
       "expires": "2026-12-13T21:00:00.000Z",
       "expires_raw": "2026-12-13T21:00:00Z"
+    },
+    {
+      "id": "5519122",
+      "title": "SwitchHand Ballon",
+      "url": "https://atomgames-astudio.itch.io/switchhand-ballon",
+      "author": "Atom Games",
+      "author_url": "https://atomgames-astudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMzAwMTk3LnBuZw==/315x250%23c/f6bMl6.png",
+      "genre": "Platformer",
+      "blurb": "plataformer",
+      "sale_url": "https://itch.io/s/232007/atom-offer",
+      "expires": "2026-12-11T20:27:00.000Z",
+      "expires_raw": "2026-12-11T20:27:00Z"
     },
     {
       "id": "5511194",
@@ -136,6 +149,19 @@
       "expires_raw": "2026-12-24T18:00:00Z"
     },
     {
+      "id": "5136095",
+      "title": "MEstri",
+      "url": "https://mestrigames.itch.io/mestri",
+      "author": "MEstriGames",
+      "author_url": "https://mestrigames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTI5OTczLnBuZw==/315x250%23c/lqJGg4.png",
+      "genre": "Simulation",
+      "blurb": "Survive together. Play together",
+      "sale_url": "https://itch.io/s/232085/free-weekend",
+      "expires": "2026-12-13T23:26:00.000Z",
+      "expires_raw": "2026-12-13T23:26:00Z"
+    },
+    {
       "id": "5462469",
       "title": "SNEAK OUT FROM GRANDPA",
       "url": "https://tape33.itch.io/sneak-out-from-grandpa",
@@ -175,19 +201,6 @@
       "expires_raw": "2027-01-01T04:59:00Z"
     },
     {
-      "id": "5145615",
-      "title": "I'm Not A Customer",
-      "url": "https://palesignal.itch.io/im-not-a-costumer",
-      "author": "PaleSignal",
-      "author_url": "https://palesignal.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyODg1Njc4LmdpZg==/315x250%23c/Chu5xg.gif",
-      "genre": "Survival",
-      "blurb": "Survive encounters with humanoid creatures disguised as customers.",
-      "sale_url": "https://itch.io/s/225573/100-off",
-      "expires": "2026-12-20T13:00:00.000Z",
-      "expires_raw": "2026-12-20T13:00:00Z"
-    },
-    {
       "id": "5455175",
       "title": "TakeItOrDie",
       "url": "https://kevjackson.itch.io/takeitordie",
@@ -199,19 +212,6 @@
       "sale_url": "https://itch.io/s/225510/happy-holidays",
       "expires": "2026-12-30T23:33:00.000Z",
       "expires_raw": "2026-12-30T23:33:00Z"
-    },
-    {
-      "id": "5453316",
-      "title": "Guildmaster Beginnings",
-      "url": "https://twistymeat.itch.io/guildmaster-beginnings",
-      "author": "TwistyMeat",
-      "author_url": "https://twistymeat.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyODY1NzczLnBuZw==/315x250%23c/QqwEtd.png",
-      "genre": "Simulation",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/225357/creator-day-black-friday-2026",
-      "expires": "2026-12-02T18:00:00.000Z",
-      "expires_raw": "2026-12-02T18:00:00Z"
     },
     {
       "id": "5444982",
@@ -299,10 +299,23 @@
       "author_url": "https://tauriziegames.itch.io/",
       "image": "https://img.itch.zone/aW1nLzMyNzQ0Nzc4LnBuZw==/315x250%23c/kv9wbH.png",
       "genre": null,
-      "blurb": null,
+      "blurb": "Explore the maze, complete your tasks and clock out for the night. Should be simple, right?",
       "sale_url": "https://itch.io/s/230824/late-night-maze-promotional-sale",
       "expires": "2026-12-14T04:00:00.000Z",
       "expires_raw": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "5416313",
+      "title": "Logic cube",
+      "url": "https://kiwi-game333.itch.io/logic-cube",
+      "author": "Kiwi Game",
+      "author_url": "https://kiwi-game333.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNjI4MjEwLnBuZw==/315x250%23c/UxtkpI.png",
+      "genre": "Puzzle",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/224341/logic-cube",
+      "expires": "2026-12-09T06:48:00.000Z",
+      "expires_raw": "2026-12-09T06:48:00Z"
     },
     {
       "id": "5408825",
@@ -417,9 +430,9 @@
       "image": "https://img.itch.zone/aW1nLzMxOTU1NTEwLmdpZg==/315x250%23c/ELom3%2B.gif",
       "genre": "Adventure",
       "blurb": null,
-      "sale_url": "https://itch.io/s/228412/dec-sale",
-      "expires": "2027-01-01T08:01:00.000Z",
-      "expires_raw": "2027-01-01T08:01:00Z"
+      "sale_url": "https://itch.io/s/232022/dec-sale-new",
+      "expires": "2027-01-01T21:14:00.000Z",
+      "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
       "id": "4551771",
@@ -591,19 +604,6 @@
       "expires_raw": "2026-12-12T04:07:00Z"
     },
     {
-      "id": "5155120",
-      "title": "Dodge and Earn",
-      "url": "https://kiwi-game333.itch.io/dodge-and-earn",
-      "author": "Kiwi Game",
-      "author_url": "https://kiwi-game333.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwODU4OTU1LnBuZw==/315x250%23c/DQiBJ%2B.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/225310/dodge-and-earn",
-      "expires": "2026-12-10T16:27:00.000Z",
-      "expires_raw": "2026-12-10T16:27:00Z"
-    },
-    {
       "id": "4842179",
       "title": "The Last Delivery",
       "url": "https://nilano.itch.io/the-last-delivery",
@@ -628,6 +628,19 @@
       "sale_url": "https://itch.io/s/229460/one-piece-mmorpg-game",
       "expires": "2026-12-26T22:00:00.000Z",
       "expires_raw": "2026-12-26T22:00:00Z"
+    },
+    {
+      "id": "5140027",
+      "title": "MsnMessenger.exe",
+      "url": "https://atomgames-astudio.itch.io/msnmessengerexe",
+      "author": "Atom Games",
+      "author_url": "https://atomgames-astudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwNzY4MzU4LmpwZw==/315x250%23c/qwgkqV.jpg",
+      "genre": null,
+      "blurb": "horror game",
+      "sale_url": "https://itch.io/s/232007/atom-offer",
+      "expires": "2026-12-11T20:27:00.000Z",
+      "expires_raw": "2026-12-11T20:27:00Z"
     },
     {
       "id": "5120104",
@@ -747,6 +760,19 @@
       "expires_raw": "2026-11-06T23:42:00Z"
     },
     {
+      "id": "4965719",
+      "title": "LinkyBuddy (1999)",
+      "url": "https://atomgames-astudio.itch.io/linkybuddy",
+      "author": "Atom Games",
+      "author_url": "https://atomgames-astudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NzE4ODIwLnBuZw==/315x250%23c/39AB0e.png",
+      "genre": "Simulation",
+      "blurb": "the lethal problem of 1999 (January 1, 1999)",
+      "sale_url": "https://itch.io/s/232007/atom-offer",
+      "expires": "2026-12-11T20:27:00.000Z",
+      "expires_raw": "2026-12-11T20:27:00Z"
+    },
+    {
       "id": "4914514",
       "title": "Monster (S)mash",
       "url": "https://dorngertzer.itch.io/monster-smash",
@@ -838,17 +864,17 @@
       "expires_raw": "2026-12-26T04:24:00Z"
     },
     {
-      "id": "4765346",
-      "title": "Lost In Transit",
-      "url": "https://boxer-gaming.itch.io/lost-in-transit",
-      "author": "Boxer Gaming",
-      "author_url": "https://boxer-gaming.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4OTQ2MzYwLnBuZw==/315x250%23c/ZjdSCf.png",
+      "id": "4844569",
+      "title": "Liminal Space Holiday",
+      "url": "https://ravenhome.itch.io/liminal-space-holiday",
+      "author": "Ravenhome",
+      "author_url": "https://ravenhome.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4OTM0MjM4LmdpZg==/315x250%23c/MOJsIr.gif",
       "genre": "Adventure",
-      "blurb": "The next package is waiting.",
-      "sale_url": "https://itch.io/s/216681/100-sale",
-      "expires": "2026-11-22T10:57:00.000Z",
-      "expires_raw": "2026-11-22T10:57:00Z"
+      "blurb": null,
+      "sale_url": "https://itch.io/s/232022/dec-sale-new",
+      "expires": "2027-01-01T21:14:00.000Z",
+      "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
       "id": "4766348",
@@ -1150,17 +1176,30 @@
       "expires_raw": "2026-12-25T21:30:00Z"
     },
     {
-      "id": "2928801",
-      "title": "Apartment №202",
-      "url": "https://boxer-gaming.itch.io/apartment-202",
-      "author": "Boxer Gaming",
-      "author_url": "https://boxer-gaming.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyOTg1MTMyLnBuZw==/315x250%23c/3DE%2FDo.png",
+      "id": "3951915",
+      "title": "The Lost Painter",
+      "url": "https://ravenhome.itch.io/the-lost-painter",
+      "author": "Ravenhome",
+      "author_url": "https://ravenhome.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI1NzkxNzIyLmdpZg==/315x250%23c/HxNm%2FS.gif",
       "genre": "Adventure",
-      "blurb": "Some doors should never be opened",
-      "sale_url": "https://itch.io/s/216681/100-sale",
-      "expires": "2026-11-22T10:57:00.000Z",
-      "expires_raw": "2026-11-22T10:57:00Z"
+      "blurb": null,
+      "sale_url": "https://itch.io/s/232022/dec-sale-new",
+      "expires": "2027-01-01T21:14:00.000Z",
+      "expires_raw": "2027-01-01T21:14:00Z"
+    },
+    {
+      "id": "4314628",
+      "title": "Sleep Demon",
+      "url": "https://ravenhome.itch.io/sleep-demon",
+      "author": "Ravenhome",
+      "author_url": "https://ravenhome.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI1Nzc3NzgyLmdpZg==/315x250%23c/6B7hrp.gif",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/232022/dec-sale-new",
+      "expires": "2027-01-01T21:14:00.000Z",
+      "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
       "id": "4227332",
@@ -1265,6 +1304,19 @@
       "sale_url": "https://itch.io/s/185134/historical-games",
       "expires": "2026-12-25T21:30:00.000Z",
       "expires_raw": "2026-12-25T21:30:00Z"
+    },
+    {
+      "id": "3959226",
+      "title": "OFFICER DOWN",
+      "url": "https://ravenhome.itch.io/officer-down",
+      "author": "Ravenhome",
+      "author_url": "https://ravenhome.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIzNjAyMjI4LmdpZg==/315x250%23c/4RN9zf.gif",
+      "genre": "Shooter",
+      "blurb": "Backrooms retro FPS",
+      "sale_url": "https://itch.io/s/232022/dec-sale-new",
+      "expires": "2027-01-01T21:14:00.000Z",
+      "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
       "id": "3936185",
@@ -1473,6 +1525,19 @@
       "sale_url": "https://itch.io/s/225480/fragment-free-campaign-2026",
       "expires": "2026-12-31T08:00:00.000Z",
       "expires_raw": "2026-12-31T08:00:00Z"
+    },
+    {
+      "id": "3405495",
+      "title": "Liminal Lane",
+      "url": "https://ravenhome.itch.io/liminal-lane",
+      "author": "Ravenhome",
+      "author_url": "https://ravenhome.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIwNTkyMzIzLmdpZg==/315x250%23c/Nq10eL.gif",
+      "genre": "Adventure",
+      "blurb": "Welcome to Liminal Lane. A short, single player, first person, atmospheric walking simulator",
+      "sale_url": "https://itch.io/s/232022/dec-sale-new",
+      "expires": "2027-01-01T21:14:00.000Z",
+      "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
       "id": "3313617",
@@ -1878,6 +1943,19 @@
       "expires_raw": "2026-12-31T06:00:00Z"
     },
     {
+      "id": "1898509",
+      "title": "Lunch Time.",
+      "url": "https://onedanband.itch.io/lunch-time",
+      "author": "onedanband",
+      "author_url": "https://onedanband.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzExMTU4ODc4LmpwZw==/315x250%23c/%2BPhmU%2B.jpg",
+      "genre": "Role Playing",
+      "blurb": "A short lunch-based point-and-click RPG for Playdate.",
+      "sale_url": "https://itch.io/s/178520/free-lunch",
+      "expires": "2027-01-09T19:22:00.000Z",
+      "expires_raw": "2027-01-09T19:22:00Z"
+    },
+    {
       "id": "2383509",
       "title": "Top Down Showdown - Fast 2D Arena Shooter",
       "url": "https://ahsanmakesgames.itch.io/top-down-showdown",
@@ -1941,6 +2019,19 @@
       "sale_url": "https://itch.io/s/199226/floors-for-free-",
       "expires": "2026-11-29T23:00:00.000Z",
       "expires_raw": "2026-11-29T23:00:00Z"
+    },
+    {
+      "id": "1284321",
+      "title": "Cookie Clicker: Anniversary Edition",
+      "url": "https://the-silent-house-studio.itch.io/cookieclicker",
+      "author": "TheSilentHouseStudio",
+      "author_url": "https://the-silent-house-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE0MDY4NjYwLnBuZw==/315x250%23c/7vTTfS.png",
+      "genre": "Simulation",
+      "blurb": "Cookies!",
+      "sale_url": "https://itch.io/s/231970/-100-until-january-8th",
+      "expires": "2027-01-08T17:42:00.000Z",
+      "expires_raw": "2027-01-08T17:42:00Z"
     },
     {
       "id": "1756451",

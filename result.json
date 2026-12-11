@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-11T00:43:55.574Z",
-  "pages_scraped": 53,
-  "total_found": 188,
+  "scraped_at": "2026-12-11T15:51:49.302Z",
+  "pages_scraped": 55,
+  "total_found": 198,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5576237",
+      "title": "7 Floor",
+      "url": "https://valentynnemichev.itch.io/7-floor",
+      "author": "Dosevz studio",
+      "author_url": "https://valentynnemichev.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNjY4NzI1LnBuZw==/315x250%23c/470QTE.png",
+      "genre": "Puzzle",
+      "blurb": "A short PSX-style elevator anomaly horror game. Spot the changes, make the right choice, and escape.",
+      "sale_url": "https://itch.io/s/232462/7-or-8",
+      "expires": "2026-12-13T06:26:00.000Z",
+      "expires_raw": "2026-12-13T06:26:00Z"
+    },
     {
       "id": "5573089",
       "title": "(FREE GAME) Please Don't Leave Me Unread",
@@ -30,19 +43,6 @@
       "sale_url": "https://itch.io/s/231571/free",
       "expires": "2026-12-20T08:15:00.000Z",
       "expires_raw": "2026-12-20T08:15:00Z"
-    },
-    {
-      "id": "5547862",
-      "title": "PAWN! PAWN! PAWN!",
-      "url": "https://mo-studio.itch.io/pawn",
-      "author": "Mo-studio",
-      "author_url": "https://mo-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNDg3ODA4LnBuZw==/315x250%23c/%2FY9abE.png",
-      "genre": "Strategy",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/231166/pawn-pawn-pawn-launch-sale",
-      "expires": "2026-12-11T01:15:00.000Z",
-      "expires_raw": "2026-12-11T01:15:00Z"
     },
     {
       "id": "5538950",
@@ -108,6 +108,19 @@
       "sale_url": "https://itch.io/s/229404/blank-relish-2",
       "expires": "2026-12-25T22:32:00.000Z",
       "expires_raw": "2026-12-25T22:32:00Z"
+    },
+    {
+      "id": "5493687",
+      "title": "Stay Afloat",
+      "url": "https://djgaiakitten.itch.io/stay-afloat",
+      "author": "•`☢[DJ Gaia Kitten]☢´•",
+      "author_url": "https://djgaiakitten.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMzg5OTEyLmdpZg==/315x250%23c/MoOwX5.gif",
+      "genre": "Simulation",
+      "blurb": "~[|B U C K E T|]~",
+      "sale_url": "https://itch.io/s/229849/free-launch-weekend",
+      "expires": "2026-12-07T23:28:00.000Z",
+      "expires_raw": "2026-12-07T23:28:00Z"
     },
     {
       "id": "5489456",
@@ -916,6 +929,19 @@
       "expires_raw": "2026-12-13T17:41:00Z"
     },
     {
+      "id": "4796654",
+      "title": "Under Review",
+      "url": "https://abidzzz.itch.io/under-review",
+      "author": "Abid",
+      "author_url": "https://abidzzz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4NjA2OTA2LnBuZw==/315x250%23c/11cfgJ.png",
+      "genre": null,
+      "blurb": "A short narrative exploration game. Something was wrong with this subway line.",
+      "sale_url": "https://itch.io/s/230422/100-sale-for-first-50-downloads",
+      "expires": "2026-12-19T20:02:00.000Z",
+      "expires_raw": "2026-12-19T20:02:00Z"
+    },
+    {
       "id": "4792265",
       "title": "A Backrooms Escape",
       "url": "https://rabbit3d-studio-games.itch.io/a-backrooms-escape",
@@ -929,6 +955,32 @@
       "expires_raw": "2026-12-12T18:16:00Z"
     },
     {
+      "id": "4733738",
+      "title": "Skeletos game",
+      "url": "https://vasilis-vtr.itch.io/skeletos",
+      "author": "Vasilis vtr",
+      "author_url": "https://vasilis-vtr.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4MjIxMzM1LmpwZw==/315x250%23c/%2FBzs8V.jpg",
+      "genre": "Action",
+      "blurb": "a tale in the fantasy world with many risk and action ,third person action adventure",
+      "sale_url": "https://itch.io/s/232941/winter-sale-2026",
+      "expires": "2026-12-16T18:00:00.000Z",
+      "expires_raw": "2026-12-16T18:00:00Z"
+    },
+    {
+      "id": "4742569",
+      "title": "Labyrinth",
+      "url": "https://vasilis-vtr.itch.io/labyrinth1",
+      "author": "Vasilis vtr",
+      "author_url": "https://vasilis-vtr.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4Mjg0MjE3LmpwZw==/315x250%23c/BPn6PX.jpg",
+      "genre": "Adventure",
+      "blurb": "3d action adventure",
+      "sale_url": "https://itch.io/s/232941/winter-sale-2026",
+      "expires": "2026-12-16T18:00:00.000Z",
+      "expires_raw": "2026-12-16T18:00:00Z"
+    },
+    {
       "id": "4734047",
       "title": "the gas station shift",
       "url": "https://alex-creator.itch.io/the-gas-station-shift67",
@@ -940,6 +992,19 @@
       "sale_url": "https://itch.io/s/194840/summer-sale-2026",
       "expires": "2027-01-06T18:10:00.000Z",
       "expires_raw": "2027-01-06T18:10:00Z"
+    },
+    {
+      "id": "4733756",
+      "title": "labyrinth2 game",
+      "url": "https://vasilis-vtr.itch.io/labyrinth2game",
+      "author": "Vasilis vtr",
+      "author_url": "https://vasilis-vtr.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4MjIwODE3LmpwZw==/315x250%23c/qWZXod.jpg",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/232941/winter-sale-2026",
+      "expires": "2026-12-16T18:00:00.000Z",
+      "expires_raw": "2026-12-16T18:00:00Z"
     },
     {
       "id": "4694923",
@@ -1200,6 +1265,19 @@
       "sale_url": "https://itch.io/s/232022/dec-sale-new",
       "expires": "2027-01-01T21:14:00.000Z",
       "expires_raw": "2027-01-01T21:14:00Z"
+    },
+    {
+      "id": "4264696",
+      "title": "NineLives",
+      "url": "https://abidzzz.itch.io/ninelives",
+      "author": "Abid",
+      "author_url": "https://abidzzz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI1NTE1NTc3LnBuZw==/315x250%23c/4Gk%2FdS.png",
+      "genre": "Platformer",
+      "blurb": "A fast, chaotic platformer where a cat survives pure nonsense with skill alone.",
+      "sale_url": "https://itch.io/s/230422/100-sale-for-first-50-downloads",
+      "expires": "2026-12-19T20:02:00.000Z",
+      "expires_raw": "2026-12-19T20:02:00Z"
     },
     {
       "id": "4227332",
@@ -1995,6 +2073,19 @@
       "expires_raw": "2026-12-12T19:18:00Z"
     },
     {
+      "id": "2365606",
+      "title": "Monarch",
+      "url": "https://abidzzz.itch.io/monarch",
+      "author": "Abid",
+      "author_url": "https://abidzzz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMjM0Mjk5LmpwZw==/315x250%23c/rTVIXq.jpg",
+      "genre": "Action",
+      "blurb": "A Souls like game",
+      "sale_url": "https://itch.io/s/230422/100-sale-for-first-50-downloads",
+      "expires": "2026-12-19T20:02:00.000Z",
+      "expires_raw": "2026-12-19T20:02:00Z"
+    },
+    {
       "id": "2164678",
       "title": "Enoch Never Dies",
       "url": "https://dylancassidy.itch.io/enoch-never-dies",
@@ -2058,6 +2149,19 @@
       "sale_url": "https://itch.io/s/200165/44x4",
       "expires": "2027-01-04T21:44:00.000Z",
       "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "1508937",
+      "title": "Baldi's Basics Songkran In Education And Learning X",
+      "url": "https://sj-logo-transparent.itch.io/baldis-basics-songkran-in-education-and-learning-x",
+      "author": "SJ Logo transparent",
+      "author_url": "https://sj-logo-transparent.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzg3OTQ5NzUucG5n/315x250%23c/Pmjpgk.png",
+      "genre": "Role Playing",
+      "blurb": "BBSIEAL X is original, Do Not Play! it's scary for the game, Warning! is multiplayer was have blood and flashlight!",
+      "sale_url": "https://itch.io/s/232380/baldis-basics-songkran-merry-xmas-day-2026-100-sale",
+      "expires": "2026-12-31T10:00:00.000Z",
+      "expires_raw": "2026-12-31T10:00:00Z"
     },
     {
       "id": "1351419",
@@ -2138,6 +2242,19 @@
       "expires_raw": "2027-01-01T05:11:00Z"
     },
     {
+      "id": "524424",
+      "title": "Pinkie Pie's Cupcake Party",
+      "url": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
+      "author": "Eight Blackey",
+      "author_url": "https://eightblackey.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI3MjY0ODcucG5n/315x250%23c/4HW8jH.png",
+      "genre": "Survival",
+      "blurb": "Turn Em' All Into Tasty Cupcakes",
+      "sale_url": "https://itch.io/s/203083/ppcp",
+      "expires": "2027-01-10T00:56:00.000Z",
+      "expires_raw": "2027-01-10T00:56:00Z"
+    },
+    {
       "id": "435435",
       "title": "It's SPEZY!",
       "url": "https://enkida-iva.itch.io/its-spezy",
@@ -2149,6 +2266,19 @@
       "sale_url": "https://itch.io/s/200165/44x4",
       "expires": "2027-01-04T21:44:00.000Z",
       "expires_raw": "2027-01-04T21:44:00Z"
+    },
+    {
+      "id": "406935",
+      "title": "Will Glow the Wisp",
+      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "author": "PartTimeIndie",
+      "author_url": "https://parttimeindie.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIwMTk3NjIucG5n/315x250%23c/ldPxn1.png",
+      "genre": "Platformer",
+      "blurb": "Experience the first melee bullet hell platformer without platforms, but are you ready to face this challenge?",
+      "sale_url": "https://itch.io/s/232097/release-celebration-sale-100-off",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "16339",

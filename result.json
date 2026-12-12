@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-11T15:51:49.302Z",
-  "pages_scraped": 55,
-  "total_found": 198,
+  "scraped_at": "2026-12-12T07:57:43.255Z",
+  "pages_scraped": 61,
+  "total_found": 197,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5580864",
+      "title": "TRUST NOTHING!",
+      "url": "https://emvys-games.itch.io/trust-nothing",
+      "author": "EMVYS Games",
+      "author_url": "https://emvys-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNzAwMDAyLnBuZw==/315x250%23c/J3BYvU.png",
+      "genre": "Platformer",
+      "blurb": "Trust nothing, not even the exit! 200 levels, 640 rooms and unpredictable traps. How many times will you die?",
+      "sale_url": "https://itch.io/s/233121/trust-nothing-free-launch-giveaway",
+      "expires": "2026-12-15T18:12:00.000Z",
+      "expires_raw": "2026-12-15T18:12:00Z"
+    },
     {
       "id": "5576237",
       "title": "7 Floor",
@@ -71,19 +84,6 @@
       "expires_raw": "2026-12-13T21:00:00Z"
     },
     {
-      "id": "5519122",
-      "title": "SwitchHand Ballon",
-      "url": "https://atomgames-astudio.itch.io/switchhand-ballon",
-      "author": "Atom Games",
-      "author_url": "https://atomgames-astudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMzAwMTk3LnBuZw==/315x250%23c/f6bMl6.png",
-      "genre": "Platformer",
-      "blurb": "plataformer",
-      "sale_url": "https://itch.io/s/232007/atom-offer",
-      "expires": "2026-12-11T20:27:00.000Z",
-      "expires_raw": "2026-12-11T20:27:00Z"
-    },
-    {
       "id": "5511194",
       "title": "Wizcaria Deadlocker",
       "url": "https://mgdreamstudio.itch.io/wizcaria-deadlocker",
@@ -121,6 +121,19 @@
       "sale_url": "https://itch.io/s/229849/free-launch-weekend",
       "expires": "2026-12-07T23:28:00.000Z",
       "expires_raw": "2026-12-07T23:28:00Z"
+    },
+    {
+      "id": "5487581",
+      "title": "Hit The Bullseye",
+      "url": "https://rinschneider.itch.io/hit-the-bullseye",
+      "author": "RinSchneider",
+      "author_url": "https://rinschneider.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMzQwMDEyLnBuZw==/315x250%23c/96ii10.png",
+      "genre": "Survival",
+      "blurb": "Five rounds Five darts. Achieve the target or die trying.",
+      "sale_url": "https://itch.io/s/229001/release-offer",
+      "expires": "2026-12-20T18:00:00.000Z",
+      "expires_raw": "2026-12-20T18:00:00Z"
     },
     {
       "id": "5489456",
@@ -188,19 +201,6 @@
       "expires_raw": "2026-12-14T05:36:00Z"
     },
     {
-      "id": "5459035",
-      "title": "USED TO",
-      "url": "https://stdmire.itch.io/used-to",
-      "author": "stdmire",
-      "author_url": "https://stdmire.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMTQzODM3LnBuZw==/315x250%23c/BqHWsL.png",
-      "genre": "Role Playing",
-      "blurb": "A story-driven 2D action-adventure about two homeless friends, a forgotten promise, and the absurdity of growing old.",
-      "sale_url": "https://itch.io/s/228704/used-to-100-off",
-      "expires": "2026-12-11T23:41:00.000Z",
-      "expires_raw": "2026-12-11T23:41:00Z"
-    },
-    {
       "id": "5460720",
       "title": "Dohyo - Road to Taizan",
       "url": "https://braindeadgames.itch.io/dohyo-road-to-taizan",
@@ -212,6 +212,32 @@
       "sale_url": "https://itch.io/s/230786/extended-sumo-sale",
       "expires": "2027-01-01T04:59:00.000Z",
       "expires_raw": "2027-01-01T04:59:00Z"
+    },
+    {
+      "id": "5436253",
+      "title": "Kaishain - Anomaly Office",
+      "url": "https://kazoru.itch.io/kaishain",
+      "author": "Kazorume",
+      "author_url": "https://kazoru.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTE5NTU2LmpwZw==/315x250%23c/0KJ%2FZe.jpg",
+      "genre": "Simulation",
+      "blurb": "You are trapped in the Office. A first-person Observation-Game in an endless office, spot anomalies and get off work.",
+      "sale_url": "https://itch.io/s/229314/free-weekend",
+      "expires": "2026-12-14T11:00:00.000Z",
+      "expires_raw": "2026-12-14T11:00:00Z"
+    },
+    {
+      "id": "5145615",
+      "title": "I'm Not A Customer",
+      "url": "https://palesignal.itch.io/im-not-a-costumer",
+      "author": "PaleSignal",
+      "author_url": "https://palesignal.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyODg1Njc4LmdpZg==/315x250%23c/Chu5xg.gif",
+      "genre": "Survival",
+      "blurb": "Survive encounters with humanoid creatures disguised as customers.",
+      "sale_url": "https://itch.io/s/225573/100-off",
+      "expires": "2026-12-20T13:00:00.000Z",
+      "expires_raw": "2026-12-20T13:00:00Z"
     },
     {
       "id": "5455175",
@@ -565,6 +591,19 @@
       "expires_raw": null
     },
     {
+      "id": "5202274",
+      "title": "Nordion Life: a Second Dimension of Science",
+      "url": "https://doubleint-software.itch.io/nordion-life-a-second-dimension-of-science",
+      "author": "DoubleInt Software",
+      "author_url": "https://doubleint-software.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNDAyMTgwLnBuZw==/315x250%23c/JB0Jmo.png",
+      "genre": "Simulation",
+      "blurb": "Voxel life sim with 118 elements, flight, horses and a war",
+      "sale_url": "https://itch.io/s/231797/survival-update-promotion",
+      "expires": "2026-12-14T03:00:00.000Z",
+      "expires_raw": "2026-12-14T03:00:00Z"
+    },
+    {
       "id": "4930141",
       "title": "Passage Zero",
       "url": "https://vossel.itch.io/passage-zero",
@@ -586,9 +625,9 @@
       "image": "https://img.itch.zone/aW1nLzMxMTI4MDExLnBuZw==/315x250%23c/sWuC1Y.png",
       "genre": "Adventure",
       "blurb": "Survive a cursed circus twisted by childhood memories.",
-      "sale_url": "https://itch.io/s/227885/steam-launch-sale",
-      "expires": "2026-12-11T18:00:00.000Z",
-      "expires_raw": "2026-12-11T18:00:00Z"
+      "sale_url": "https://itch.io/s/233114/flash-sale",
+      "expires": "2026-12-18T18:10:00.000Z",
+      "expires_raw": "2026-12-18T18:10:00Z"
     },
     {
       "id": "5163894",
@@ -602,19 +641,6 @@
       "sale_url": "https://itch.io/s/216595/syntra-100-free-through-christmas",
       "expires": "2026-12-26T23:59:00.000Z",
       "expires_raw": "2026-12-26T23:59:00Z"
-    },
-    {
-      "id": "5169400",
-      "title": "Family Manners",
-      "url": "https://nney.itch.io/family-manners",
-      "author": "Ney",
-      "author_url": "https://nney.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMTIzMTg2LnBuZw==/315x250%23c/2LhWPW.png",
-      "genre": "Adventure",
-      "blurb": "It’s just another typical day in the wonderful life of the Evans, right?",
-      "sale_url": "https://itch.io/s/226648/family-manners",
-      "expires": "2026-12-12T04:07:00.000Z",
-      "expires_raw": "2026-12-12T04:07:00Z"
     },
     {
       "id": "4842179",
@@ -641,19 +667,6 @@
       "sale_url": "https://itch.io/s/229460/one-piece-mmorpg-game",
       "expires": "2026-12-26T22:00:00.000Z",
       "expires_raw": "2026-12-26T22:00:00Z"
-    },
-    {
-      "id": "5140027",
-      "title": "MsnMessenger.exe",
-      "url": "https://atomgames-astudio.itch.io/msnmessengerexe",
-      "author": "Atom Games",
-      "author_url": "https://atomgames-astudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNzY4MzU4LmpwZw==/315x250%23c/qwgkqV.jpg",
-      "genre": null,
-      "blurb": "horror game",
-      "sale_url": "https://itch.io/s/232007/atom-offer",
-      "expires": "2026-12-11T20:27:00.000Z",
-      "expires_raw": "2026-12-11T20:27:00Z"
     },
     {
       "id": "5120104",
@@ -771,19 +784,6 @@
       "sale_url": "https://itch.io/s/200189/final-witness-on-sale-for-a-limited-time",
       "expires": "2026-11-06T23:42:00.000Z",
       "expires_raw": "2026-11-06T23:42:00Z"
-    },
-    {
-      "id": "4965719",
-      "title": "LinkyBuddy (1999)",
-      "url": "https://atomgames-astudio.itch.io/linkybuddy",
-      "author": "Atom Games",
-      "author_url": "https://atomgames-astudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5NzE4ODIwLnBuZw==/315x250%23c/39AB0e.png",
-      "genre": "Simulation",
-      "blurb": "the lethal problem of 1999 (January 1, 1999)",
-      "sale_url": "https://itch.io/s/232007/atom-offer",
-      "expires": "2026-12-11T20:27:00.000Z",
-      "expires_raw": "2026-12-11T20:27:00Z"
     },
     {
       "id": "4914514",
@@ -1644,19 +1644,6 @@
       "expires_raw": "2026-12-31T05:26:00Z"
     },
     {
-      "id": "3301246",
-      "title": "Concrete Veil",
-      "url": "https://p3trol.itch.io/concrete-veil",
-      "author": "petrol",
-      "author_url": "https://p3trol.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIxNTcwODMwLnBuZw==/315x250%23c/iRjsm1.png",
-      "genre": "Shooter",
-      "blurb": "Fast paced Half-Like FPS",
-      "sale_url": "https://itch.io/s/229576/polyphonic-petrol-sale",
-      "expires": "2026-12-25T01:28:00.000Z",
-      "expires_raw": "2026-12-25T01:28:00Z"
-    },
-    {
       "id": "3214297",
       "title": "Wate´s Game",
       "url": "https://watecompany.itch.io/wates-game",
@@ -1681,19 +1668,6 @@
       "sale_url": "https://itch.io/s/230413/0-free-games-drop-",
       "expires": "2026-12-12T19:18:00.000Z",
       "expires_raw": "2026-12-12T19:18:00Z"
-    },
-    {
-      "id": "2931190",
-      "title": "The Copper Hill",
-      "url": "https://p3trol.itch.io/the-copper-hill",
-      "author": "petrol",
-      "author_url": "https://p3trol.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE4MzA2MzcwLnBuZw==/315x250%23c/AFSoWD.png",
-      "genre": "Adventure",
-      "blurb": "Short horror game about metal theft in eastern europe.",
-      "sale_url": "https://itch.io/s/229576/polyphonic-petrol-sale",
-      "expires": "2026-12-25T01:28:00.000Z",
-      "expires_raw": "2026-12-25T01:28:00Z"
     },
     {
       "id": "2965381",
@@ -2032,6 +2006,19 @@
       "sale_url": "https://itch.io/s/178520/free-lunch",
       "expires": "2027-01-09T19:22:00.000Z",
       "expires_raw": "2027-01-09T19:22:00Z"
+    },
+    {
+      "id": "2445604",
+      "title": "Untitled Gore Game",
+      "url": "https://magnus-froelund.itch.io/untitled-gore-game",
+      "author": "Magnus Frølund",
+      "author_url": "https://magnus-froelund.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE0Nzc2NjMzLnBuZw==/315x250%23c/vQuaRe.png",
+      "genre": "Shooter",
+      "blurb": "Just a gory shooter",
+      "sale_url": "https://itch.io/s/232466/winter-sale-2026",
+      "expires": "2026-12-30T18:00:00.000Z",
+      "expires_raw": "2026-12-30T18:00:00Z"
     },
     {
       "id": "2383509",

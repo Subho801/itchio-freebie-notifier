@@ -2666,5 +2666,21 @@
   "https://itch.io/s/233838/christmas-sale": {
     "raw": "2027-01-01T04:59:00Z",
     "iso": "2027-01-01T04:59:00.000Z"
+  },
+  "https://itch.io/s/234488/sale": {
+    "raw": "2026-12-15T10:09:00Z",
+    "iso": "2026-12-15T10:09:00.000Z"
+  },
+  "https://itch.io/s/234433/flame-launch-day-giveaway": {
+    "raw": "2026-12-13T21:00:00Z",
+    "iso": "2026-12-13T21:00:00.000Z"
+  },
+  "https://itch.io/s/234282/povoados-do-vu-100-off-fantasy-adventure-giveaway": {
+    "raw": "2026-12-17T02:11:00Z",
+    "iso": "2026-12-17T02:11:00.000Z"
+  },
+  "https://itch.io/s/234285/apago-no-prdio-100-off-survival-horror-giveaway": {
+    "raw": "2026-12-17T02:13:00Z",
+    "iso": "2026-12-17T02:13:00.000Z"
   }
 }

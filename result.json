@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-12T23:41:49.191Z",
-  "pages_scraped": 62,
-  "total_found": 199,
+  "scraped_at": "2026-12-13T10:19:04.220Z",
+  "pages_scraped": 63,
+  "total_found": 202,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -17,6 +17,19 @@
       "sale_url": "https://itch.io/s/234182/five-nights-at-neon-bytes-1-2",
       "expires": "2026-12-26T11:00:00.000Z",
       "expires_raw": "2026-12-26T11:00:00Z"
+    },
+    {
+      "id": "5591430",
+      "title": "Flame Forgives No Mistakes",
+      "url": "https://programma-studio.itch.io/flame-forgives-no-mistakes",
+      "author": "Programma studio",
+      "author_url": "https://programma-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNzY4NDE0LnBuZw==/315x250%23c/hQQnf%2B.png",
+      "genre": "Action",
+      "blurb": "Every shot costs a piece of your flame. Survive the shadows.",
+      "sale_url": "https://itch.io/s/234433/flame-launch-day-giveaway",
+      "expires": "2026-12-13T21:00:00.000Z",
+      "expires_raw": "2026-12-13T21:00:00Z"
     },
     {
       "id": "5589690",
@@ -51,7 +64,7 @@
       "author": "EMVYS Games",
       "author_url": "https://emvys-games.itch.io/",
       "image": "https://img.itch.zone/aW1nLzMzNzQ4MTI2LnBuZw==/315x250%23c/XSLjx1.png",
-      "genre": "Racing",
+      "genre": "Puzzle",
       "blurb": "Stack, balance and survive! 100 challenging levels, 51 different objects and 5 exciting game modes.",
       "sale_url": "https://itch.io/s/233819/dont-drop-it-free-launch-week",
       "expires": "2026-12-19T14:05:00.000Z",
@@ -79,9 +92,9 @@
       "image": "https://img.itch.zone/aW1nLzMzNjY4NzI1LnBuZw==/315x250%23c/470QTE.png",
       "genre": "Puzzle",
       "blurb": "A short PSX-style elevator anomaly horror game. Spot the changes, make the right choice, and escape.",
-      "sale_url": "https://itch.io/s/232462/7-or-8",
-      "expires": "2026-12-13T06:26:00.000Z",
-      "expires_raw": "2026-12-13T06:26:00Z"
+      "sale_url": "https://itch.io/s/234488/sale",
+      "expires": "2026-12-15T10:09:00.000Z",
+      "expires_raw": "2026-12-15T10:09:00Z"
     },
     {
       "id": "5573089",
@@ -147,6 +160,19 @@
       "sale_url": "https://itch.io/s/230772/launch-sale-50-off",
       "expires": "2026-12-13T21:00:00.000Z",
       "expires_raw": "2026-12-13T21:00:00Z"
+    },
+    {
+      "id": "5521321",
+      "title": "Povoados do Véu",
+      "url": "https://emvys-games.itch.io/povoados-do-veu",
+      "author": "EMVYS Games",
+      "author_url": "https://emvys-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMzE1NjAwLmpwZw==/315x250%23c/F1cNuv.jpg",
+      "genre": "Adventure",
+      "blurb": "Explore biomas, construa seu povoado e sobreviva às criaturas que aparecem ao anoitecer.",
+      "sale_url": "https://itch.io/s/234282/povoados-do-vu-100-off-fantasy-adventure-giveaway",
+      "expires": "2026-12-17T02:11:00.000Z",
+      "expires_raw": "2026-12-17T02:11:00Z"
     },
     {
       "id": "5511194",
@@ -329,6 +355,19 @@
       "sale_url": "https://itch.io/s/225510/happy-holidays",
       "expires": "2026-12-30T23:33:00.000Z",
       "expires_raw": "2026-12-30T23:33:00Z"
+    },
+    {
+      "id": "5452203",
+      "title": "Apagão no Prédio",
+      "url": "https://emvys-games.itch.io/apagao-no-predio",
+      "author": "EMVYS Games",
+      "author_url": "https://emvys-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyODU5OTY2LnBuZw==/315x250%23c/P78RQO.png",
+      "genre": "Adventure",
+      "blurb": "100 missões no escuro. Encontre os disjuntores antes que as criaturas encontrem você.",
+      "sale_url": "https://itch.io/s/234285/apago-no-prdio-100-off-survival-horror-giveaway",
+      "expires": "2026-12-17T02:13:00.000Z",
+      "expires_raw": "2026-12-17T02:13:00Z"
     },
     {
       "id": "5444982",

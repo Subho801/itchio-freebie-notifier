@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-14T02:00:32.310Z",
-  "pages_scraped": 65,
-  "total_found": 206,
+  "scraped_at": "2026-12-14T17:04:53.350Z",
+  "pages_scraped": 64,
+  "total_found": 214,
   "stopped_reason": "last_page_reached",
   "games": [
     {
@@ -95,6 +95,19 @@
       "sale_url": "https://itch.io/s/233121/trust-nothing-free-launch-giveaway",
       "expires": "2026-12-15T18:12:00.000Z",
       "expires_raw": "2026-12-15T18:12:00Z"
+    },
+    {
+      "id": "5519515",
+      "title": "Half Thawed",
+      "url": "https://quietfrost-games-studio.itch.io/half-thawed",
+      "author": "Chaitany Builds",
+      "author_url": "https://quietfrost-games-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNjY4ODk3LnBuZw==/315x250%23c/LbucLA.png",
+      "genre": "Survival",
+      "blurb": "Thaw the survivors. Burn the ones that aren't.",
+      "sale_url": "https://itch.io/s/232887/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5576237",
@@ -253,19 +266,6 @@
       "expires_raw": "2026-12-24T18:00:00Z"
     },
     {
-      "id": "5462469",
-      "title": "SNEAK OUT FROM GRANDPA",
-      "url": "https://tape33.itch.io/sneak-out-from-grandpa",
-      "author": "Tape33",
-      "author_url": "https://tape33.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyOTI4MjAwLmpwZw==/315x250%23c/bpEpQT.jpg",
-      "genre": "Survival",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/231539/big-gifts",
-      "expires": "2026-12-14T05:36:00.000Z",
-      "expires_raw": "2026-12-14T05:36:00Z"
-    },
-    {
       "id": "5460720",
       "title": "Dohyo - Road to Taizan",
       "url": "https://braindeadgames.itch.io/dohyo-road-to-taizan",
@@ -277,19 +277,6 @@
       "sale_url": "https://itch.io/s/230786/extended-sumo-sale",
       "expires": "2027-01-01T04:59:00.000Z",
       "expires_raw": "2027-01-01T04:59:00Z"
-    },
-    {
-      "id": "5436253",
-      "title": "Kaishain - Anomaly Office",
-      "url": "https://kazoru.itch.io/kaishain",
-      "author": "Kazorume",
-      "author_url": "https://kazoru.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyOTE5NTU2LmpwZw==/315x250%23c/0KJ%2FZe.jpg",
-      "genre": "Simulation",
-      "blurb": "You are trapped in the Office. A first-person Observation-Game in an endless office, spot anomalies and get off work.",
-      "sale_url": "https://itch.io/s/229314/free-weekend",
-      "expires": "2026-12-14T11:00:00.000Z",
-      "expires_raw": "2026-12-14T11:00:00Z"
     },
     {
       "id": "5145615",
@@ -332,11 +319,11 @@
     },
     {
       "id": "5094679",
-      "title": "Shut for the Season",
+      "title": "SHUT FOR THE SEASON",
       "url": "https://supremestudios.itch.io/shut-for-the-season",
       "author": "Supreme Studios",
       "author_url": "https://supremestudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNTg3MDUyLnBuZw==/315x250%23c/7FLlWi.png",
+      "image": "https://img.itch.zone/aW1nLzMzODg1OTcxLnBuZw==/315x250%23c/obthOj.png",
       "genre": "Adventure",
       "blurb": "Your brother-in-law keeps going down to the basement at night. You'd like to know why.",
       "sale_url": "https://itch.io/s/234856/huge-sale",
@@ -407,19 +394,6 @@
       "sale_url": "https://itch.io/s/231711/free-for-the-holidays",
       "expires": "2026-12-31T20:11:00.000Z",
       "expires_raw": "2026-12-31T20:11:00Z"
-    },
-    {
-      "id": "5424929",
-      "title": "THE MIDWAY CIRCUS",
-      "url": "https://tape33.itch.io/the-midway-circus",
-      "author": "Tape33",
-      "author_url": "https://tape33.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNjg0ODI1LmpwZw==/315x250%23c/vF5HAK.jpg",
-      "genre": "Survival",
-      "blurb": "Observe every booth, clown, and shadow. Walk forward if normal—turn back if anything feels wrong. Escape Stage 9.",
-      "sale_url": "https://itch.io/s/231539/big-gifts",
-      "expires": "2026-12-14T05:36:00.000Z",
-      "expires_raw": "2026-12-14T05:36:00Z"
     },
     {
       "id": "5405704",
@@ -539,6 +513,19 @@
       "expires_raw": "2027-01-09T20:43:00Z"
     },
     {
+      "id": "5365855",
+      "title": "(FREE GAME) Escape the Middle School",
+      "url": "https://rushplayofficial.itch.io/escape-the-middle-school",
+      "author": "RushPlay",
+      "author_url": "https://rushplayofficial.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMjgzNDY3LnBuZw==/315x250%23c/grZ2Y%2F.png",
+      "genre": "Adventure",
+      "blurb": "Can you collect all 5 notebooks and escape your teacher?",
+      "sale_url": "https://itch.io/s/232017/free-game-sale-limited-time-only",
+      "expires": "2027-01-09T20:43:00.000Z",
+      "expires_raw": "2027-01-09T20:43:00Z"
+    },
+    {
       "id": "5354912",
       "title": "Chronicles of Valdoria",
       "url": "https://alucraxstudio.itch.io/chronicles-of-valdoria",
@@ -576,6 +563,19 @@
       "sale_url": "https://itch.io/s/231436/fainted-memories-the-third-line",
       "expires": "2026-12-27T20:30:00.000Z",
       "expires_raw": "2026-12-27T20:30:00Z"
+    },
+    {
+      "id": "5334512",
+      "title": "SHENX CREATOR",
+      "url": "https://theo-tgames.itch.io/shenx-creator",
+      "author": "Theo T’GAMES",
+      "author_url": "https://theo-tgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDY2OTczLnBuZw==/315x250%23c/BA54yM.png",
+      "genre": "Platformer",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/216221/promoo-da-semana-shenx-creator",
+      "expires": "2026-12-20T14:03:00.000Z",
+      "expires_raw": "2026-12-20T14:03:00Z"
     },
     {
       "id": "5331912",
@@ -732,19 +732,6 @@
       "sale_url": "https://itch.io/s/223211/ongoing-dreadworld-2026",
       "expires": null,
       "expires_raw": null
-    },
-    {
-      "id": "5202274",
-      "title": "Nordion Life: a Second Dimension of Science",
-      "url": "https://doubleint-software.itch.io/nordion-life-a-second-dimension-of-science",
-      "author": "DoubleInt Software",
-      "author_url": "https://doubleint-software.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNDAyMTgwLnBuZw==/315x250%23c/JB0Jmo.png",
-      "genre": "Simulation",
-      "blurb": "Voxel life sim with 118 elements, flight, horses and a war",
-      "sale_url": "https://itch.io/s/231797/survival-update-promotion",
-      "expires": "2026-12-14T03:00:00.000Z",
-      "expires_raw": "2026-12-14T03:00:00Z"
     },
     {
       "id": "4930141",
@@ -1018,6 +1005,19 @@
       "sale_url": "https://itch.io/s/197729/help-this-game-reach-its-goal",
       "expires": "2026-12-26T04:24:00.000Z",
       "expires_raw": "2026-12-26T04:24:00Z"
+    },
+    {
+      "id": "4765346",
+      "title": "Lost In Transit",
+      "url": "https://boxer-gaming.itch.io/lost-in-transit",
+      "author": "Boxer Gaming",
+      "author_url": "https://boxer-gaming.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4OTQ2MzYwLnBuZw==/315x250%23c/ZjdSCf.png",
+      "genre": "Adventure",
+      "blurb": "The next package is waiting.",
+      "sale_url": "https://itch.io/s/216681/100-sale",
+      "expires": "2026-11-22T10:57:00.000Z",
+      "expires_raw": "2026-11-22T10:57:00Z"
     },
     {
       "id": "4844569",
@@ -1384,6 +1384,19 @@
       "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
+      "id": "2928801",
+      "title": "Apartment №202",
+      "url": "https://boxer-gaming.itch.io/apartment-202",
+      "author": "Boxer Gaming",
+      "author_url": "https://boxer-gaming.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIyOTg1MTMyLnBuZw==/315x250%23c/3DE%2FDo.png",
+      "genre": "Adventure",
+      "blurb": "Some doors should never be opened",
+      "sale_url": "https://itch.io/s/216681/100-sale",
+      "expires": "2026-11-22T10:57:00.000Z",
+      "expires_raw": "2026-11-22T10:57:00Z"
+    },
+    {
       "id": "4314628",
       "title": "Sleep Demon",
       "url": "https://ravenhome.itch.io/sleep-demon",
@@ -1486,6 +1499,19 @@
       "sale_url": "https://itch.io/s/231033/a-holiday-gift-play-the-game-for-free",
       "expires": "2027-01-05T17:45:00.000Z",
       "expires_raw": "2027-01-05T17:45:00Z"
+    },
+    {
+      "id": "2379761",
+      "title": "Dorman's Attraction: Upgraded and Advanced",
+      "url": "https://frexcellor.itch.io/dormans-attraction",
+      "author": "Fɾҽxƈҽʅʅσɾ",
+      "author_url": "https://frexcellor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5MjI5NzM1LnBuZw==/315x250%23c/6IJrLW.png",
+      "genre": "Survival",
+      "blurb": "Make it up to her...it's the least you can do.",
+      "sale_url": "https://itch.io/s/217149/winter-sale",
+      "expires": "2026-12-31T17:59:00.000Z",
+      "expires_raw": "2026-12-31T17:59:00Z"
     },
     {
       "id": "3990679",
@@ -2175,6 +2201,84 @@
       "sale_url": "https://itch.io/s/230428/get-free-games-",
       "expires": "2026-12-28T20:47:00.000Z",
       "expires_raw": "2026-12-28T20:47:00Z"
+    },
+    {
+      "id": "2265639",
+      "title": "Dorman & Friends' Diner: Before Action",
+      "url": "https://frexcellor.itch.io/dfdba",
+      "author": "Fɾҽxƈҽʅʅσɾ",
+      "author_url": "https://frexcellor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5MjMwMTI0LnBuZw==/315x250%23c/6uI%2BIM.png",
+      "genre": "Survival",
+      "blurb": "Welcome to Dormite's Diner",
+      "sale_url": "https://itch.io/s/217149/winter-sale",
+      "expires": "2026-12-31T17:59:00.000Z",
+      "expires_raw": "2026-12-31T17:59:00Z"
+    },
+    {
+      "id": "2265537",
+      "title": "Dorman & Nightmares",
+      "url": "https://frexcellor.itch.io/dfd5",
+      "author": "Fɾҽxƈҽʅʅσɾ",
+      "author_url": "https://frexcellor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIzNDI5NTE3LnBuZw==/315x250%23c/FVv4rs.png",
+      "genre": "Survival",
+      "blurb": "Can You Survive The Nightmares?",
+      "sale_url": "https://itch.io/s/217149/winter-sale",
+      "expires": "2026-12-31T17:59:00.000Z",
+      "expires_raw": "2026-12-31T17:59:00Z"
+    },
+    {
+      "id": "2265529",
+      "title": "Dorman & Friends' Diner - The Open Park",
+      "url": "https://frexcellor.itch.io/dfd4",
+      "author": "Fɾҽxƈҽʅʅσɾ",
+      "author_url": "https://frexcellor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5MjMwMTI3LnBuZw==/315x250%23c/47TrBZ.png",
+      "genre": "Survival",
+      "blurb": "Dorman and Friends' Diner 4",
+      "sale_url": "https://itch.io/s/217149/winter-sale",
+      "expires": "2026-12-31T17:59:00.000Z",
+      "expires_raw": "2026-12-31T17:59:00Z"
+    },
+    {
+      "id": "2264812",
+      "title": "Dorman & Friends' Abandoned Diner",
+      "url": "https://frexcellor.itch.io/dfd3",
+      "author": "Fɾҽxƈҽʅʅσɾ",
+      "author_url": "https://frexcellor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5MjMwMDg1LnBuZw==/315x250%23c/QnhZAQ.png",
+      "genre": "Survival",
+      "blurb": "Dorman's and Friends' Diner 3",
+      "sale_url": "https://itch.io/s/217149/winter-sale",
+      "expires": "2026-12-31T17:59:00.000Z",
+      "expires_raw": "2026-12-31T17:59:00Z"
+    },
+    {
+      "id": "2264785",
+      "title": "Dorman & Friends' Animated Diner",
+      "url": "https://frexcellor.itch.io/dfd2",
+      "author": "Fɾҽxƈҽʅʅσɾ",
+      "author_url": "https://frexcellor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5MjMwMDI0LnBuZw==/315x250%23c/i5QBwV.png",
+      "genre": "Survival",
+      "blurb": "Dorman and Friends' Diner 2",
+      "sale_url": "https://itch.io/s/217149/winter-sale",
+      "expires": "2026-12-31T17:59:00.000Z",
+      "expires_raw": "2026-12-31T17:59:00Z"
+    },
+    {
+      "id": "2264702",
+      "title": "Dorman & Friends Diner",
+      "url": "https://frexcellor.itch.io/dfd1",
+      "author": "Fɾҽxƈҽʅʅσɾ",
+      "author_url": "https://frexcellor.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5MjI5OTY4LnBuZw==/315x250%23c/Lfx5Hf.png",
+      "genre": "Survival",
+      "blurb": "Can you survive Dorman and Friends' Diner?",
+      "sale_url": "https://itch.io/s/217149/winter-sale",
+      "expires": "2026-12-31T17:59:00.000Z",
+      "expires_raw": "2026-12-31T17:59:00Z"
     },
     {
       "id": "2164678",

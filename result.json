@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-15T13:16:44.495Z",
-  "pages_scraped": 65,
-  "total_found": 220,
+  "scraped_at": "2026-12-16T06:37:43.280Z",
+  "pages_scraped": 64,
+  "total_found": 223,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5519152",
+      "title": "Potion Hut",
+      "url": "https://uberyeet.itch.io/potion-hut",
+      "author": "uberyeet",
+      "author_url": "https://uberyeet.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
+      "genre": "Adventure",
+      "blurb": "Gather ingredients, brew potions, fulfill orders, and survive the chaos of running a witch's business.",
+      "sale_url": "https://itch.io/s/238384/witchs-business",
+      "expires": "2026-12-20T18:30:00.000Z",
+      "expires_raw": "2026-12-20T18:30:00Z"
+    },
     {
       "id": "5617200",
       "title": "Let Animate Together!",
@@ -136,19 +149,6 @@
       "expires_raw": "2026-12-19T02:09:00Z"
     },
     {
-      "id": "5580864",
-      "title": "TRUST NOTHING!",
-      "url": "https://emvys-games.itch.io/trust-nothing",
-      "author": "EMVYS Games",
-      "author_url": "https://emvys-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNzAwMDAyLnBuZw==/315x250%23c/J3BYvU.png",
-      "genre": "Platformer",
-      "blurb": "Trust nothing, not even the exit! 200 levels, 640 rooms and unpredictable traps. How many times will you die?",
-      "sale_url": "https://itch.io/s/233121/trust-nothing-free-launch-giveaway",
-      "expires": "2026-12-15T18:12:00.000Z",
-      "expires_raw": "2026-12-15T18:12:00Z"
-    },
-    {
       "id": "5504972",
       "title": "Legacy of Sushi",
       "url": "https://studio-vec.itch.io/sushi-legacy",
@@ -160,6 +160,45 @@
       "sale_url": "https://itch.io/s/231571/free",
       "expires": "2026-12-20T08:15:00.000Z",
       "expires_raw": "2026-12-20T08:15:00Z"
+    },
+    {
+      "id": "5553724",
+      "title": "Warden Hell - Bloodmoon DLC",
+      "url": "https://kosekoli00.itch.io/warden-hell-bloodmoon-dlc",
+      "author": "Kosekoli00",
+      "author_url": "https://kosekoli00.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTA3ODU5LnBuZw==/315x250%23c/1a4kkX.png",
+      "genre": null,
+      "blurb": "Three pets that fight at your side, and the crimson Bloodmoon set.",
+      "sale_url": "https://itch.io/s/238350/every-warden-hell-dlc-free-until-31-december",
+      "expires": "2026-12-31T22:59:00.000Z",
+      "expires_raw": "2026-12-31T22:59:00Z"
+    },
+    {
+      "id": "5545729",
+      "title": "Warden Hell - Winter DLC",
+      "url": "https://kosekoli00.itch.io/warden-hell-winter-dlc",
+      "author": "Kosekoli00",
+      "author_url": "https://kosekoli00.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTA4MDM0LnBuZw==/315x250%23c/2%2BhJ7g.png",
+      "genre": null,
+      "blurb": "The Snow Owl and the whole winter set for Warden Hell. 2 EUR.",
+      "sale_url": "https://itch.io/s/238350/every-warden-hell-dlc-free-until-31-december",
+      "expires": "2026-12-31T22:59:00.000Z",
+      "expires_raw": "2026-12-31T22:59:00Z"
+    },
+    {
+      "id": "5545738",
+      "title": "Warden Hell - Deluxe DLC",
+      "url": "https://kosekoli00.itch.io/warden-hell-deluxe-dlc",
+      "author": "Kosekoli00",
+      "author_url": "https://kosekoli00.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTA3OTQ2LnBuZw==/315x250%23c/6DClqa.png",
+      "genre": null,
+      "blurb": "Online co-op for 2-4 players, Ultra graphics, photo mode and Ember the fox. 5 EUR.",
+      "sale_url": "https://itch.io/s/238350/every-warden-hell-dlc-free-until-31-december",
+      "expires": "2026-12-31T22:59:00.000Z",
+      "expires_raw": "2026-12-31T22:59:00Z"
     },
     {
       "id": "5538950",
@@ -552,6 +591,19 @@
       "expires_raw": "2026-12-17T05:43:00Z"
     },
     {
+      "id": "5383241",
+      "title": "Trial 46-B",
+      "url": "https://omgarby.itch.io/trial-46-b",
+      "author": "OMGarby",
+      "author_url": "https://omgarby.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMDU2OTY5LnBuZw==/315x250%23c/6YsZzn.png",
+      "genre": null,
+      "blurb": "One cell against an endless outbreak. Upgrade, mutate, survive the swarm.",
+      "sale_url": "https://itch.io/s/238532/winter-sale",
+      "expires": "2027-01-07T20:13:00.000Z",
+      "expires_raw": "2027-01-07T20:13:00Z"
+    },
+    {
       "id": "5374013",
       "title": "(FREE GAME) Eternal Reverie: Echoes of Destiny",
       "url": "https://rushplayofficial.itch.io/eternal-reverie-echoes-of-destiny",
@@ -576,19 +628,6 @@
       "sale_url": "https://itch.io/s/232017/free-game-sale-limited-time-only",
       "expires": "2027-01-09T20:43:00.000Z",
       "expires_raw": "2027-01-09T20:43:00Z"
-    },
-    {
-      "id": "5354912",
-      "title": "Chronicles of Valdoria",
-      "url": "https://alucraxstudio.itch.io/chronicles-of-valdoria",
-      "author": "AlucraxStudio",
-      "author_url": "https://alucraxstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMjEwMTQwLnBuZw==/315x250%23c/LuI4Kp.png",
-      "genre": "Role Playing",
-      "blurb": "A classic 16-bit JRPG told in manga pages: first-person labyrinths, turn-based battles",
-      "sale_url": "https://itch.io/s/233965/48-hour-giveaway-claim-it-for-free-keep-it-forever",
-      "expires": "2026-12-15T17:59:00.000Z",
-      "expires_raw": "2026-12-15T17:59:00Z"
     },
     {
       "id": "3941707",
@@ -682,6 +721,19 @@
       "expires_raw": "2026-11-21T08:07:00Z"
     },
     {
+      "id": "5306752",
+      "title": "Sol Divided",
+      "url": "https://uglypigeon.itch.io/sol-divided",
+      "author": "Ugly Pigeon",
+      "author_url": "https://uglypigeon.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxODczMTk1LnBuZw==/315x250%23c/fI7JCi.png",
+      "genre": "Card Game",
+      "blurb": "A tactical sci-fi card game: four human factions at war over the Solar System.",
+      "sale_url": "https://itch.io/s/237991/sol-divided-playtest",
+      "expires": "2026-12-31T21:59:00.000Z",
+      "expires_raw": "2026-12-31T21:59:00Z"
+    },
+    {
       "id": "5293430",
       "title": "Deal or Force",
       "url": "https://bayte-realization.itch.io/deal-or-force",
@@ -742,9 +794,9 @@
       "image": "https://img.itch.zone/aW1nLzMxNjY0MTMwLnBuZw==/315x250%23c/iuOtzr.png",
       "genre": "Survival",
       "blurb": "Explore an abandoned hospital, solve its puzzles, and escape the patient who never left.",
-      "sale_url": "https://itch.io/s/217064/ward-09-the-last-patient-is-free-for-a-limited-time",
-      "expires": "2026-11-15T10:52:00.000Z",
-      "expires_raw": "2026-11-15T10:52:00Z"
+      "sale_url": "https://itch.io/s/217064/ward-09-the-last-patient-is-free-for-winter",
+      "expires": "2026-12-31T18:29:00.000Z",
+      "expires_raw": "2026-12-31T18:29:00Z"
     },
     {
       "id": "5265393",
@@ -846,7 +898,7 @@
       "image": "https://img.itch.zone/aW1nLzMwODY3MzEzLnBuZw==/315x250%23c/TnBSCl.png",
       "genre": "Adventure",
       "blurb": "\"The deeper you explore, the more they remember.\"",
-      "sale_url": "https://itch.io/s/236240/winter-sale-2026",
+      "sale_url": "https://itch.io/s/238596/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -888,19 +940,6 @@
       "sale_url": "https://itch.io/s/229115/early-access",
       "expires": "2026-12-30T21:03:00.000Z",
       "expires_raw": "2026-12-30T21:03:00Z"
-    },
-    {
-      "id": "5102250",
-      "title": "Cyberia Protocol : Tower Defense",
-      "url": "https://baris1.itch.io/cyberia-protocol",
-      "author": "Baris",
-      "author_url": "https://baris1.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNjA1NjcwLnBuZw==/315x250%23c/CgNQtO.png",
-      "genre": "Strategy",
-      "blurb": "Build your defenses and protect the digital world from waves of viruses.",
-      "sale_url": "https://itch.io/s/234952/double-game",
-      "expires": "2026-12-20T19:06:00.000Z",
-      "expires_raw": "2026-12-20T19:06:00Z"
     },
     {
       "id": "4567880",
@@ -1626,7 +1665,7 @@
       "image": "https://img.itch.zone/aW1nLzIzNTI0MzcyLmpwZw==/315x250%23c/A%2FpV12.jpg",
       "genre": "Survival",
       "blurb": "A killer’s mansion. Can you survive the night?",
-      "sale_url": "https://itch.io/s/237132/winter-sale-2026",
+      "sale_url": "https://itch.io/s/237128/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1668,19 +1707,6 @@
       "sale_url": "https://itch.io/s/185134/historical-games",
       "expires": "2026-12-25T21:30:00.000Z",
       "expires_raw": "2026-12-25T21:30:00Z"
-    },
-    {
-      "id": "3799948",
-      "title": "Dream Holiday",
-      "url": "https://baris1.itch.io/dream-holiday",
-      "author": "Baris",
-      "author_url": "https://baris1.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5MDE2NDkzLnBuZw==/315x250%23c/EJ%2FlbA.png",
-      "genre": "Adventure",
-      "blurb": "A horror game blurring dream and reality, where mystery and terror grow with every step.",
-      "sale_url": "https://itch.io/s/234952/double-game",
-      "expires": "2026-12-20T19:06:00.000Z",
-      "expires_raw": "2026-12-20T19:06:00Z"
     },
     {
       "id": "3765569",
@@ -2435,6 +2461,19 @@
       "sale_url": "https://itch.io/s/232380/baldis-basics-songkran-merry-xmas-day-2026-100-sale",
       "expires": "2026-12-31T10:00:00.000Z",
       "expires_raw": "2026-12-31T10:00:00Z"
+    },
+    {
+      "id": "1459132",
+      "title": "Forget-me-not",
+      "url": "https://featherbox-studio.itch.io/forget-me-not",
+      "author": "Featherbox Studio",
+      "author_url": "https://featherbox-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzg1MTg0OTkucG5n/315x250%23c/SIuZ5C.png",
+      "genre": "Visual Novel",
+      "blurb": "A love story about flowers, and memories.",
+      "sale_url": "https://itch.io/s/238930/chrimis-sale",
+      "expires": "2027-01-08T04:53:00.000Z",
+      "expires_raw": "2027-01-08T04:53:00Z"
     },
     {
       "id": "1351419",

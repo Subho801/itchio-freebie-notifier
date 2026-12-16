@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-16T06:37:43.280Z",
-  "pages_scraped": 64,
-  "total_found": 223,
+  "scraped_at": "2026-12-16T17:33:20.711Z",
+  "pages_scraped": 65,
+  "total_found": 244,
   "stopped_reason": "last_page_reached",
   "games": [
+    {
+      "id": "5626110",
+      "title": "DON'T LET HIM POOP",
+      "url": "https://forsakenmike.itch.io/dont-let-him-poop",
+      "author": "ForsakenMike",
+      "author_url": "https://forsakenmike.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTkzODYyLnBuZw==/315x250%23c/XRIAWi.png",
+      "genre": "Simulation",
+      "blurb": "HE POOPS YOU ARE DEAD",
+      "sale_url": "https://itch.io/s/238661/launch-sale",
+      "expires": "2026-12-19T22:35:00.000Z",
+      "expires_raw": "2026-12-19T22:35:00Z"
+    },
     {
       "id": "5519152",
       "title": "Potion Hut",
@@ -97,6 +110,19 @@
       "expires_raw": "2026-12-26T11:00:00Z"
     },
     {
+      "id": "5587456",
+      "title": "OPEN UP! IT'S ME",
+      "url": "https://askgames.itch.io/open-up-its-me",
+      "author": "ASKGAMES",
+      "author_url": "https://askgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNzQyNzAwLnBuZw==/315x250%23c/zDdFzA.png",
+      "genre": null,
+      "blurb": "Christmas Horror",
+      "sale_url": "https://itch.io/s/233963/christmas-horror-sale-2026",
+      "expires": "2026-12-17T10:53:00.000Z",
+      "expires_raw": "2026-12-17T10:53:00Z"
+    },
+    {
       "id": "5589690",
       "title": "curse of darkness",
       "url": "https://azozgame.itch.io/cru",
@@ -121,19 +147,6 @@
       "sale_url": "https://itch.io/s/234152/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5588514",
-      "title": "DON'T DROP IT!",
-      "url": "https://emvys-games.itch.io/dont-drop-it",
-      "author": "EMVYS Games",
-      "author_url": "https://emvys-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNzQ4MTI2LnBuZw==/315x250%23c/XSLjx1.png",
-      "genre": "Puzzle",
-      "blurb": "Stack, balance and survive! 100 challenging levels, 51 different objects and 5 exciting game modes.",
-      "sale_url": "https://itch.io/s/233819/dont-drop-it-free-launch-week",
-      "expires": "2026-12-19T14:05:00.000Z",
-      "expires_raw": "2026-12-19T14:05:00Z"
     },
     {
       "id": "5560117",
@@ -225,6 +238,19 @@
       "sale_url": "https://itch.io/s/234282/povoados-do-vu-100-off-fantasy-adventure-giveaway",
       "expires": "2026-12-17T02:11:00.000Z",
       "expires_raw": "2026-12-17T02:11:00Z"
+    },
+    {
+      "id": "5514837",
+      "title": "Night Coding",
+      "url": "https://orisamus.itch.io/night-coding",
+      "author": "OriSamus",
+      "author_url": "https://orisamus.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMjcxMzkxLnBuZw==/315x250%23c/HhD5Mf.png",
+      "genre": "Adventure",
+      "blurb": "A short psychological horror game about being and Solo Dev",
+      "sale_url": "https://itch.io/s/229596/going-3d-horror-",
+      "expires": "2027-01-15T06:50:00.000Z",
+      "expires_raw": "2027-01-15T06:50:00Z"
     },
     {
       "id": "5511194",
@@ -799,19 +825,6 @@
       "expires_raw": "2026-12-31T18:29:00Z"
     },
     {
-      "id": "5265393",
-      "title": "Seven Tides - Greyhaven (Full 1.0 Release)",
-      "url": "https://tallowandtidegames.itch.io/seven-tides-greyhaven",
-      "author": "tallowandtidegames",
-      "author_url": "https://tallowandtidegames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNTgzMzU2LnBuZw==/315x250%23c/1UYqjP.png",
-      "genre": "Adventure",
-      "blurb": "Fish by night. Survive the nights. Don’t look at the water too long.",
-      "sale_url": "https://itch.io/s/221791/seven-tides-greyhaven-10",
-      "expires": "2026-12-25T03:16:00.000Z",
-      "expires_raw": "2026-12-25T03:16:00Z"
-    },
-    {
       "id": "4947041",
       "title": "Until Midnight Pastry Shop",
       "url": "https://quickedges.itch.io/until-midnight-pastry-shop",
@@ -1319,6 +1332,19 @@
       "expires_raw": "2026-12-30T17:50:00Z"
     },
     {
+      "id": "4560591",
+      "title": "The Flappers",
+      "url": "https://whatnotstudios.itch.io/the-flappers",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI3MzI4NjI4LnBuZw==/315x250%23c/WQMggq.png",
+      "genre": "Platformer",
+      "blurb": "Run! Flap your wings! Get gems!",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
       "id": "4580621",
       "title": "No One Inside",
       "url": "https://phoenixszone.itch.io/no-one-inside",
@@ -1356,19 +1382,6 @@
       "sale_url": "https://itch.io/s/215502/last-friday-full-release-sale",
       "expires": "2026-11-18T22:59:00.000Z",
       "expires_raw": "2026-11-18T22:59:00Z"
-    },
-    {
-      "id": "4546110",
-      "title": "False Title - RPG",
-      "url": "https://s-xavier-uy.itch.io/false-title",
-      "author": "S Xavier Uy",
-      "author_url": "https://s-xavier-uy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NTM1MTgyLnBuZw==/315x250%23c/xu%2Fhgb.png",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/185612/100-off",
-      "expires": "2026-12-16T08:33:00.000Z",
-      "expires_raw": "2026-12-16T08:33:00Z"
     },
     {
       "id": "4525257",
@@ -1421,6 +1434,19 @@
       "sale_url": "https://itch.io/s/197030/im-offering-a-discount-on-my-game",
       "expires": "2026-12-30T17:50:00.000Z",
       "expires_raw": "2026-12-30T17:50:00Z"
+    },
+    {
+      "id": "4410204",
+      "title": "Block Ace",
+      "url": "https://whatnotstudios.itch.io/block-ace",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI2MjgxMTMzLnBuZw==/315x250%23c/DwyWxx.png",
+      "genre": "Shooter",
+      "blurb": "Pilot your fighter ship to clear the falling blocks!",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
     },
     {
       "id": "4407428",
@@ -1538,6 +1564,19 @@
       "sale_url": "https://itch.io/s/179994/horror-game-bundle",
       "expires": "2026-12-24T22:43:00.000Z",
       "expires_raw": "2026-12-24T22:43:00Z"
+    },
+    {
+      "id": "4176905",
+      "title": "Zem",
+      "url": "https://whatnotstudios.itch.io/zem",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI0OTkxNTQ0LmdpZg==/315x250%23c/gFKKar.gif",
+      "genre": "Puzzle",
+      "blurb": "Place blocks to help Zem make it to the exit!",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
     },
     {
       "id": "4183434",
@@ -1956,6 +1995,19 @@
       "expires_raw": "2026-12-31T11:58:00Z"
     },
     {
+      "id": "2950730",
+      "title": "Survivor",
+      "url": "https://soowekgames.itch.io/survivor",
+      "author": "SoowekGames",
+      "author_url": "https://soowekgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE3NjU5NDEzLnBuZw==/315x250%23c/8l3KxY.png",
+      "genre": "Shooter",
+      "blurb": "In mysterious, grim military facility you need to find Panaceum, cure for all disease.",
+      "sale_url": "https://itch.io/s/239189/christmas-sale",
+      "expires": "2027-01-10T10:40:00.000Z",
+      "expires_raw": "2027-01-10T10:40:00Z"
+    },
+    {
       "id": "2938494",
       "title": "ONE NIGHT AT MUSEUM",
       "url": "https://bineuron.itch.io/one-night-at-museum",
@@ -1980,19 +2032,6 @@
       "sale_url": "https://itch.io/s/200276/sales-horror-games",
       "expires": "2026-12-30T21:30:00.000Z",
       "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "2891036",
-      "title": "Another World Adventures",
-      "url": "https://s-xavier-uy.itch.io/another-world-adventures",
-      "author": "S Xavier Uy",
-      "author_url": "https://s-xavier-uy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NTM1MTMzLnBuZw==/315x250%23c/HmLqMC.png",
-      "genre": "Role Playing",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/185612/100-off",
-      "expires": "2026-12-16T08:33:00.000Z",
-      "expires_raw": "2026-12-16T08:33:00Z"
     },
     {
       "id": "2888732",
@@ -2032,6 +2071,19 @@
       "sale_url": "https://itch.io/s/171469/the-midnight-bus-remake",
       "expires": "2026-11-06T20:40:00.000Z",
       "expires_raw": "2026-11-06T20:40:00Z"
+    },
+    {
+      "id": "2836988",
+      "title": "Victorian Deathbed Simulator",
+      "url": "https://jerawizard.itch.io/victorian-deathbed-simulator",
+      "author": "JeraWizard",
+      "author_url": "https://jerawizard.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE2OTUxNDE5LnBuZw==/315x250%23c/graFMV.png",
+      "genre": "Visual Novel",
+      "blurb": "Who will inherit your Enormous Fortune, once you pass from this mortal coil?",
+      "sale_url": "https://itch.io/s/239504/winter-sale-2026",
+      "expires": "2027-01-01T05:00:00.000Z",
+      "expires_raw": "2027-01-01T05:00:00Z"
     },
     {
       "id": "2822655",
@@ -2084,6 +2136,19 @@
       "sale_url": "https://itch.io/s/230428/get-free-games-",
       "expires": "2026-12-28T20:47:00.000Z",
       "expires_raw": "2026-12-28T20:47:00Z"
+    },
+    {
+      "id": "2740827",
+      "title": "Żmij Wyvern",
+      "url": "https://soowekgames.itch.io/mij-wyvern",
+      "author": "SoowekGames",
+      "author_url": "https://soowekgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE2MzUyOTYyLnBuZw==/315x250%23c/Hx29vi.png",
+      "genre": "Adventure",
+      "blurb": "Discover story of Czersk's wyvern",
+      "sale_url": "https://itch.io/s/239189/christmas-sale",
+      "expires": "2027-01-10T10:40:00.000Z",
+      "expires_raw": "2027-01-10T10:40:00Z"
     },
     {
       "id": "2722217",
@@ -2149,19 +2214,6 @@
       "sale_url": "https://itch.io/s/200276/sales-horror-games",
       "expires": "2026-12-30T21:30:00.000Z",
       "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "1263114",
-      "title": "Reincarnated as a Noble - RPG",
-      "url": "https://s-xavier-uy.itch.io/reincarnated-as-a-noble",
-      "author": "S Xavier Uy",
-      "author_url": "https://s-xavier-uy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NTM1MjEwLnBuZw==/315x250%23c/%2FFr2wq.png",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/185612/100-off",
-      "expires": "2026-12-16T08:33:00.000Z",
-      "expires_raw": "2026-12-16T08:33:00Z"
     },
     {
       "id": "2609995",
@@ -2307,6 +2359,32 @@
       "expires_raw": "2026-12-28T20:47:00Z"
     },
     {
+      "id": "2364789",
+      "title": "Parallel Problems",
+      "url": "https://whatnotstudios.itch.io/parallel-problems",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE0MDE5MTcyLnBuZw==/315x250%23c/kY0C2i.png",
+      "genre": "Platformer",
+      "blurb": "Switch between perfectly parallel realities, off by just a few feet",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
+      "id": "2343008",
+      "title": "Unphased",
+      "url": "https://whatnotstudios.itch.io/unphased",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzEzODgyOTMxLnBuZw==/315x250%23c/f8iKxN.png",
+      "genre": "Platformer",
+      "blurb": "A puzzling platformer",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
       "id": "2265639",
       "title": "Dorman & Friends' Diner: Before Action",
       "url": "https://frexcellor.itch.io/dfdba",
@@ -2424,6 +2502,19 @@
       "expires_raw": "2027-01-08T17:42:00Z"
     },
     {
+      "id": "1335744",
+      "title": "Ungrateful Birds: No Good Deed",
+      "url": "https://whatnotstudios.itch.io/ungrateful-birds-no-good-deed",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzExMDcxODM4LmdpZg==/315x250%23c/0of6N1.gif",
+      "genre": "Platformer",
+      "blurb": "The birds must be saved! But alas, they will not be grateful.",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
       "id": "1836749",
       "title": "The Cruel One 2",
       "url": "https://sky-high-games.itch.io/the-cruel-one-2",
@@ -2435,6 +2526,32 @@
       "sale_url": "https://itch.io/s/233838/christmas-sale",
       "expires": "2027-01-01T04:59:00.000Z",
       "expires_raw": "2027-01-01T04:59:00Z"
+    },
+    {
+      "id": "1771369",
+      "title": "Bones in the Boneyard: Halloween Falling Skulls Game",
+      "url": "https://whatnotstudios.itch.io/bones-in-the-boneyard",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzEwNDEzNzYwLnBuZw==/315x250%23c/7zO2Hf.png",
+      "genre": "Puzzle",
+      "blurb": "A Halloween falling-skull puzzle game",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
+      "id": "1756451",
+      "title": "Dungeon: Maze of Fate",
+      "url": "https://soowekgames.itch.io/dungeon-maze-of-fate",
+      "author": "SoowekGames",
+      "author_url": "https://soowekgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzEwMzUzODUxLnBuZw==/315x250%23c/R0ryVC.png",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/239189/christmas-sale",
+      "expires": "2027-01-10T10:40:00.000Z",
+      "expires_raw": "2027-01-10T10:40:00Z"
     },
     {
       "id": "1528040",
@@ -2567,6 +2684,19 @@
       "expires_raw": "2027-01-01T05:11:00Z"
     },
     {
+      "id": "556133",
+      "title": "Fairy Penguin Parade",
+      "url": "https://whatnotstudios.itch.io/fairy-penguin-parade",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5MTQwMDAucG5n/315x250%23c/9UAqOD.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
       "id": "524424",
       "title": "Pinkie Pie's Cupcake Party",
       "url": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
@@ -2606,6 +2736,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "367413",
+      "title": "Orbital Paladin Melchior Y",
+      "url": "https://whatnotstudios.itch.io/orbital-paladin-melchior-y",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE4NTM4MTMucG5n/315x250%23c/fW26NP.png",
+      "genre": "Visual Novel",
+      "blurb": "Visual novel and mecha shooting action",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
       "id": "16339",
       "title": "Cosmic Zephyr DX / 宇宙の風DX",
       "url": "https://dylancassidy.itch.io/cosmic-zephyr",
@@ -2617,6 +2760,45 @@
       "sale_url": "https://itch.io/s/171791/dylan-cassidys-xmas-2026-giveaway",
       "expires": "2027-01-01T05:59:00.000Z",
       "expires_raw": "2027-01-01T05:59:00Z"
+    },
+    {
+      "id": "316288",
+      "title": "Village Vampire Feast",
+      "url": "https://whatnotstudios.itch.io/village-vampire-feast",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE1NTcyMTQucG5n/315x250%23c/iJahat.png",
+      "genre": "Action",
+      "blurb": "Vampire survival action game!",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
+      "id": "314720",
+      "title": "Monster Hug",
+      "url": "https://whatnotstudios.itch.io/monster-hug",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE1NDgwNjUucG5n/315x250%23c/ONZoYL.png",
+      "genre": "Platformer",
+      "blurb": "An adorable hug-'em-up!",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
+      "id": "289785",
+      "title": "Invasion Versus",
+      "url": "https://whatnotstudios.itch.io/invasion-versus",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMjg5Nzg1LzE0MTQwMTEucG5n/315x250%23c/VrMQqv.png",
+      "genre": "Shooter",
+      "blurb": "Asymmetric two-player OR single-player shooting action!",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
     },
     {
       "id": "281960",
@@ -2632,6 +2814,58 @@
       "expires_raw": "2027-01-04T21:44:00Z"
     },
     {
+      "id": "274530",
+      "title": "Temple of the Wumpus",
+      "url": "https://whatnotstudios.itch.io/temple-of-the-wumpus",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMjc0NTMwLzEzMjkxOTgucG5n/315x250%23c/3QkdI3.png",
+      "genre": "Adventure",
+      "blurb": "Explore the secrets of an ancient temple and seek the sacred and elusive Wumpus",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
+      "id": "264666",
+      "title": "Liz & Laz: The Control Cubes",
+      "url": "https://whatnotstudios.itch.io/liz-laz-1",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMjY0NjY2LzEyODE1NzgucG5n/315x250%23c/mXcjew.png",
+      "genre": "Platformer",
+      "blurb": "Quirky platforming action with proxy controls",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
+      "id": "243483",
+      "title": "Koi Puncher MMXVIII",
+      "url": "https://whatnotstudios.itch.io/koi-puncher-mmxviii",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMjQzNDgzLzExNzUwNDgucG5n/315x250%23c/5VnU5A.png",
+      "genre": "Action",
+      "blurb": "Unlimited koi. Unlimited punching.",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
+      "id": "183650",
+      "title": "Dr. Creepinscare's Pumpkin Patch Match",
+      "url": "https://whatnotstudios.itch.io/pumpkin-patch-match",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTgzNjUwLzg2MTUwNC5naWY=/315x250%23c/louvK%2F.gif",
+      "genre": "Puzzle",
+      "blurb": "A spooky puzzle game to make you scream!",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
       "id": "172190",
       "title": "Run-N-Jump-N-Jump-N-Run",
       "url": "https://manstersoft.itch.io/run-n-jump",
@@ -2643,6 +2877,19 @@
       "sale_url": "https://itch.io/s/177742/all-my-games-are-free-sale",
       "expires": "2027-01-01T05:11:00.000Z",
       "expires_raw": "2027-01-01T05:11:00Z"
+    },
+    {
+      "id": "148869",
+      "title": "Ungrateful Birds",
+      "url": "https://whatnotstudios.itch.io/ungrateful-birds",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMTQ4ODY5LzY4MTkyNS5wbmc=/315x250%23c/T0Ct9t.png",
+      "genre": "Platformer",
+      "blurb": "Bird rescue and evasion action",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
     },
     {
       "id": "130801",
@@ -2723,6 +2970,19 @@
       "expires_raw": "2027-01-01T05:11:00Z"
     },
     {
+      "id": "44667",
+      "title": "ExpandoScape",
+      "url": "https://whatnotstudios.itch.io/expandoscape",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvNDQ2NjcvMTkyNzc0LnBuZw==/315x250%23c/Qvjv%2F9.png",
+      "genre": "Platformer",
+      "blurb": "Grow and shrink your platforms",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
+    },
+    {
       "id": "23737",
       "title": "Eden's Prison / エデンの牢獄",
       "url": "https://dylancassidy.itch.io/edens-prison",
@@ -2734,6 +2994,19 @@
       "sale_url": "https://itch.io/s/171791/dylan-cassidys-xmas-2026-giveaway",
       "expires": "2027-01-01T05:59:00.000Z",
       "expires_raw": "2027-01-01T05:59:00Z"
+    },
+    {
+      "id": "21101",
+      "title": "Shadow Wrangler",
+      "url": "https://whatnotstudios.itch.io/shadow-wrangler",
+      "author": "Whatnot",
+      "author_url": "https://whatnotstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1hZ2UvMjExMDEvODM0ODYucG5n/315x250%23c/hPz%2F%2FF.png",
+      "genre": "Platformer",
+      "blurb": "Puzzle platforming by proxy",
+      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
+      "expires": "2027-01-15T07:00:00.000Z",
+      "expires_raw": "2027-01-15T07:00:00Z"
     },
     {
       "id": "20607",

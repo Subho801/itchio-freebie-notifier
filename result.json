@@ -1,7 +1,7 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-17T03:29:59.017Z",
-  "pages_scraped": 67,
+  "scraped_at": "2026-12-17T10:21:38.301Z",
+  "pages_scraped": 70,
   "total_found": 246,
   "stopped_reason": "last_page_reached",
   "games": [
@@ -37,7 +37,7 @@
       "url": "https://forsakenmike.itch.io/dont-let-him-poop",
       "author": "ForsakenMike",
       "author_url": "https://forsakenmike.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTkzODYyLnBuZw==/315x250%23c/XRIAWi.png",
+      "image": "https://img.itch.zone/aW1nLzM0MDkyMjMyLnBuZw==/315x250%23c/c7DZXo.png",
       "genre": "Simulation",
       "blurb": "HE POOPS YOU ARE DEAD",
       "sale_url": "https://itch.io/s/238661/launch-sale",
@@ -199,6 +199,19 @@
       "sale_url": "https://itch.io/s/233471/desktop-vein-v100-launch-7-days-free",
       "expires": "2026-12-19T02:09:00.000Z",
       "expires_raw": "2026-12-19T02:09:00Z"
+    },
+    {
+      "id": "5519515",
+      "title": "Half Thawed [Early Access]",
+      "url": "https://quietfrost-games-studio.itch.io/half-thawed",
+      "author": "Chaitany Builds",
+      "author_url": "https://quietfrost-games-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNjY4ODk3LnBuZw==/315x250%23c/LbucLA.png",
+      "genre": "Survival",
+      "blurb": "Thaw the survivors. Burn the ones that aren't.",
+      "sale_url": "https://itch.io/s/232887/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5504972",
@@ -1889,19 +1902,6 @@
       "sale_url": "https://itch.io/s/179994/horror-game-bundle",
       "expires": "2026-12-24T22:43:00.000Z",
       "expires_raw": "2026-12-24T22:43:00Z"
-    },
-    {
-      "id": "3440115",
-      "title": "NIGHT DUTY",
-      "url": "https://kyezdev.itch.io/night-duty",
-      "author": "kyezdev",
-      "author_url": "https://kyezdev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIwNTI0MDkzLnBuZw==/315x250%23c/AcUIP1.png",
-      "genre": "Adventure",
-      "blurb": "A routine night shift... turns into a nightmare",
-      "sale_url": "https://itch.io/s/190409/night-duty-special-sale",
-      "expires": "2026-12-17T05:01:00.000Z",
-      "expires_raw": "2026-12-17T05:01:00Z"
     },
     {
       "id": "3458073",

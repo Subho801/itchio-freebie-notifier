@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-18T20:37:22.377Z",
+  "scraped_at": "2026-12-18T23:53:41.501Z",
   "pages_scraped": 200,
-  "total_found": 352,
+  "total_found": 356,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -656,6 +656,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5501812",
+      "title": "Mallwright",
+      "url": "https://alindamian98.itch.io/mallwright",
+      "author": "alindamian98",
+      "author_url": "https://alindamian98.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMTg0OTk2LnBuZw==/315x250%23c/Oh6s2j.png",
+      "genre": "Simulation",
+      "blurb": "Build a mall from an empty lot, stock the shelves, hire the staff and keep the customers coming.",
+      "sale_url": "https://itch.io/s/233652/winter-sale-2026-colony-game",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5499032",
       "title": "Kim Runner",
       "url": "https://kingkimtz.itch.io/kim-runner",
@@ -745,19 +758,6 @@
       "sale_url": "https://itch.io/s/227497/black-friday-2026",
       "expires": "2026-12-24T18:00:00.000Z",
       "expires_raw": "2026-12-24T18:00:00Z"
-    },
-    {
-      "id": "5461752",
-      "title": "SAINTVILLE",
-      "url": "https://kukorodev.itch.io/saintville",
-      "author": "KUKOROdev",
-      "author_url": "https://kukorodev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNTk3MjczLmdpZg==/315x250%23c/Z0n5el.gif",
-      "genre": "Simulation",
-      "blurb": "Ethan Cole opens a bakery in a seemingly perfect town hiding a disturbing secret.",
-      "sale_url": "https://itch.io/s/236071/special-sale-100-off",
-      "expires": "2026-12-18T21:17:00.000Z",
-      "expires_raw": "2026-12-18T21:17:00Z"
     },
     {
       "id": "5466688",
@@ -1345,6 +1345,32 @@
       "expires_raw": "2026-12-31T18:52:00Z"
     },
     {
+      "id": "5284937",
+      "title": "Kinstead",
+      "url": "https://alindamian98.itch.io/kinstead",
+      "author": "alindamian98",
+      "author_url": "https://alindamian98.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyODUxNDE1LnBuZw==/315x250%23c/7LWOPC.png",
+      "genre": "Simulation",
+      "blurb": "Medieval colony builder: raise a village, research, trade and fight across a living world.",
+      "sale_url": "https://itch.io/s/233652/winter-sale-2026-colony-game",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5280191",
+      "title": "Sword Step",
+      "url": "https://kibbitz.itch.io/sword-step",
+      "author": "kibbitz",
+      "author_url": "https://kibbitz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNjgyNzMyLnBuZw==/315x250%23c/znKKr8.png",
+      "genre": "Platformer",
+      "blurb": "Throw your sword into the wood, stand on it, jump higher. A pirate platformer with one clever trick.",
+      "sale_url": "https://itch.io/s/242928/100-off-games",
+      "expires": "2026-12-20T21:33:00.000Z",
+      "expires_raw": "2026-12-20T21:33:00Z"
+    },
+    {
       "id": "5256329",
       "title": "Put The Stock Down (PTSD)",
       "url": "https://nzjocko.itch.io/put-the-stock-down",
@@ -1382,6 +1408,19 @@
       "sale_url": "https://itch.io/s/241994/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5267693",
+      "title": "Hold the Line",
+      "url": "https://kibbitz.itch.io/hold-the-line",
+      "author": "kibbitz",
+      "author_url": "https://kibbitz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNzMzOTcyLmdpZg==/315x250%23c/Ynx%2BkB.gif",
+      "genre": "Shooter",
+      "blurb": "Seven battles of the war in Ukraine. One soldier each. Fought on the ground and through a drone feed.",
+      "sale_url": "https://itch.io/s/242928/100-off-games",
+      "expires": "2026-12-20T21:33:00.000Z",
+      "expires_raw": "2026-12-20T21:33:00Z"
     },
     {
       "id": "5265723",
@@ -1525,6 +1564,19 @@
       "sale_url": "https://itch.io/s/240650/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5221170",
+      "title": "Bento Brawl",
+      "url": "https://kibbitz.itch.io/bento-brawl",
+      "author": "kibbitz",
+      "author_url": "https://kibbitz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNzMzMDQwLmdpZg==/315x250%23c/M7R5cR.gif",
+      "genre": "Puzzle",
+      "blurb": "Pack the bento before the customer snaps. Earn tips, keep the rush going. A cosy packing puzzle.",
+      "sale_url": "https://itch.io/s/242928/100-off-games",
+      "expires": "2026-12-20T21:33:00.000Z",
+      "expires_raw": "2026-12-20T21:33:00Z"
     },
     {
       "id": "5205595",
@@ -1787,6 +1839,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5101757",
+      "title": "Quick Question?",
+      "url": "https://kibbitz.itch.io/quick-question",
+      "author": "kibbitz",
+      "author_url": "https://kibbitz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwNTQxNjY0LnBuZw==/315x250%23c/bkM4cu.png",
+      "genre": "Action",
+      "blurb": "Whack-a-mole in corporate hell. Handle every ping. Never tap the CEO.",
+      "sale_url": "https://itch.io/s/242928/100-off-games",
+      "expires": "2026-12-20T21:33:00.000Z",
+      "expires_raw": "2026-12-20T21:33:00Z"
+    },
+    {
       "id": "4955735",
       "title": "Owner",
       "url": "https://nilefox717.itch.io/owner",
@@ -1837,6 +1902,19 @@
       "sale_url": "https://itch.io/s/185134/historical-games",
       "expires": "2026-12-25T21:30:00.000Z",
       "expires_raw": "2026-12-25T21:30:00Z"
+    },
+    {
+      "id": "5053439",
+      "title": "Ultimate Cards of Destiny",
+      "url": "https://gamezgames.itch.io/ultimate-cards-of-destiny",
+      "author": "GAMEZ GAMES",
+      "author_url": "https://gamezgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwMjU1NTM1LnBuZw==/315x250%23c/Dc%2Fr%2B8.png",
+      "genre": "Strategy",
+      "blurb": "Shape your destiny. Command your armies. Break your enemies.",
+      "sale_url": "https://itch.io/s/242904/winter-sale-2026",
+      "expires": "2027-01-10T18:00:00.000Z",
+      "expires_raw": "2027-01-10T18:00:00Z"
     },
     {
       "id": "4879093",
@@ -3581,6 +3659,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "3261421",
+      "title": "Univocity",
+      "url": "https://novaerc.itch.io/univocity",
+      "author": "Novaerc",
+      "author_url": "https://novaerc.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5NDcwNzk1LnBuZw==/315x250%23c/cHSwlw.png",
+      "genre": "Visual Novel",
+      "blurb": "Should you take down a global monopoly by yourself ?",
+      "sale_url": "https://itch.io/s/240294/univocity-is-free-for-a-limited-time",
+      "expires": "2027-01-17T22:59:00.000Z",
+      "expires_raw": "2027-01-17T22:59:00Z"
+    },
+    {
       "id": "3338340",
       "title": "My Cute Beings",
       "url": "https://robertdolega.itch.io/my-cute-beings",
@@ -4541,45 +4632,6 @@
       "sale_url": "https://itch.io/s/235087/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "1335744",
-      "title": "Ungrateful Birds: No Good Deed",
-      "url": "https://whatnotstudios.itch.io/ungrateful-birds-no-good-deed",
-      "author": "Whatnot",
-      "author_url": "https://whatnotstudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzExMDcxODM4LmdpZg==/315x250%23c/0of6N1.gif",
-      "genre": "Platformer",
-      "blurb": "The birds must be saved! But alas, they will not be grateful.",
-      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
-      "expires": "2027-01-15T07:00:00.000Z",
-      "expires_raw": "2027-01-15T07:00:00Z"
-    },
-    {
-      "id": "1847284",
-      "title": "Dragon Quest The Flame",
-      "url": "https://royal-and-peach.itch.io/dragon-quest-the-flame",
-      "author": "Royal and Peach",
-      "author_url": "https://royal-and-peach.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEwODQyMzI1LnBuZw==/315x250%23c/CGgFRy.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/234136/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "1836749",
-      "title": "The Cruel One 2",
-      "url": "https://sky-high-games.itch.io/the-cruel-one-2",
-      "author": "Sky High Games",
-      "author_url": "https://sky-high-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEwNzc3ODMyLmdpZg==/315x250%23c/feLFWa.gif",
-      "genre": "Survival",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/233838/christmas-sale",
-      "expires": "2027-01-01T04:59:00.000Z",
-      "expires_raw": "2027-01-01T04:59:00Z"
     }
   ]
 }

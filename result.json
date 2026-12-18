@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-18T03:52:09.370Z",
+  "scraped_at": "2026-12-18T10:15:04.329Z",
   "pages_scraped": 200,
-  "total_found": 337,
+  "total_found": 350,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -43,6 +43,19 @@
       "sale_url": "https://itch.io/s/240890/orcbreak-ridge-holiday-giveaway",
       "expires": "2026-12-25T03:44:00.000Z",
       "expires_raw": "2026-12-25T03:44:00Z"
+    },
+    {
+      "id": "5634207",
+      "title": "Project Cubo",
+      "url": "https://theparadoxak.itch.io/project-cubo",
+      "author": "TheParadoxAK",
+      "author_url": "https://theparadoxak.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MTYzOTU4LnBuZw==/315x250%23c/koVFv9.png",
+      "genre": null,
+      "blurb": "He won't speak, no matter how many times you click.",
+      "sale_url": "https://itch.io/s/241913/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5646170",
@@ -147,19 +160,6 @@
       "sale_url": "https://itch.io/s/241182/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5617200",
-      "title": "Let Animate Together!",
-      "url": "https://peterl-27.itch.io/let-animate-together",
-      "author": "Abyss Forge Studios",
-      "author_url": "https://peterl-27.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTMwOTM3LnBuZw==/315x250%23c/gRXbTE.png",
-      "genre": null,
-      "blurb": "Pose, build and animate 3D scenes with your friends, in real time!",
-      "sale_url": "https://itch.io/s/237159/free-for-3-days",
-      "expires": "2026-12-18T07:00:00.000Z",
-      "expires_raw": "2026-12-18T07:00:00Z"
     },
     {
       "id": "5616010",
@@ -448,6 +448,19 @@
       "expires_raw": "2026-12-31T22:59:00Z"
     },
     {
+      "id": "5538950",
+      "title": "BrainDead Wrestling",
+      "url": "https://braindeadgames.itch.io/braindead-wrestling",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNDMzNTExLnBuZw==/315x250%23c/ggLap7.png",
+      "genre": "Sports",
+      "blurb": "Physics-based pro wrestling. Floppy limbs, legal weapons, illegal amounts of blood. 300 wrestlers, 25 match types",
+      "sale_url": "https://itch.io/s/240650/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5335454",
       "title": "Grandma's House",
       "url": "https://rg-game.itch.io/grandma-house",
@@ -524,6 +537,19 @@
       "sale_url": "https://itch.io/s/229596/going-3d-horror-",
       "expires": "2027-01-15T06:50:00.000Z",
       "expires_raw": "2027-01-15T06:50:00Z"
+    },
+    {
+      "id": "5511959",
+      "title": "The Twelve-Hundred Trials of Heracles",
+      "url": "https://nickel57.itch.io/twelvehundred-trials",
+      "author": "Nickel57",
+      "author_url": "https://nickel57.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNDg3OTQ4LnBuZw==/315x250%23c/KFswPY.png",
+      "genre": "Action",
+      "blurb": "Greek mythology microgame mania!",
+      "sale_url": "https://itch.io/s/242013/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5511194",
@@ -732,6 +758,19 @@
       "sale_url": "https://itch.io/s/241137/winter-sale-2026",
       "expires": "2026-12-26T18:00:00.000Z",
       "expires_raw": "2026-12-26T18:00:00Z"
+    },
+    {
+      "id": "5460720",
+      "title": "Dohyo - Road to Taizan",
+      "url": "https://braindeadgames.itch.io/dohyo-road-to-taizan",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTE2MTcyLnBuZw==/315x250%23c/jr4%2FIO.png",
+      "genre": "Sports",
+      "blurb": "Fifteen days. One ring. Every bout is a fight to stay on your feet.",
+      "sale_url": "https://itch.io/s/240650/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5145615",
@@ -981,6 +1020,19 @@
       "expires_raw": "2026-11-30T20:59:00Z"
     },
     {
+      "id": "5383717",
+      "title": "HELLABYTE",
+      "url": "https://braindeadgames.itch.io/hellabyte",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNzY2OTA2LnBuZw==/315x250%23c/X0jJom.png",
+      "genre": "Adventure",
+      "blurb": "Will you fix the glitch, or will you become a permanent part of the system?",
+      "sale_url": "https://itch.io/s/240650/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5383241",
       "title": "Trial 46-B",
       "url": "https://omgarby.itch.io/trial-46-b",
@@ -1096,6 +1148,32 @@
       "sale_url": "https://itch.io/s/216221/promoo-da-semana-shenx-creator",
       "expires": "2026-12-20T14:03:00.000Z",
       "expires_raw": "2026-12-20T14:03:00Z"
+    },
+    {
+      "id": "5333758",
+      "title": "Dark Signal",
+      "url": "https://rapth.itch.io/dark-signal",
+      "author": "Rapth",
+      "author_url": "https://rapth.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNTU2MzQ4LnBuZw==/315x250%23c/Wy7%2Fo7.png",
+      "genre": "Adventure",
+      "blurb": "Co-op Sci-fi Horror Game, that takes place in a space station orbiting a black hole",
+      "sale_url": "https://itch.io/s/228983/dark-signal-price-change",
+      "expires": "2026-12-30T21:00:00.000Z",
+      "expires_raw": "2026-12-30T21:00:00Z"
+    },
+    {
+      "id": "5331912",
+      "title": "Feeling Tanky",
+      "url": "https://braindeadgames.itch.io/feeling-tanky",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDQ5NDAwLnBuZw==/315x250%23c/ByfFj9.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/240650/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5331559",
@@ -1228,6 +1306,19 @@
       "expires_raw": "2027-01-01T18:47:00Z"
     },
     {
+      "id": "5267689",
+      "title": "REQUIEM STATION (PC & Android)",
+      "url": "https://batpan-games.itch.io/requiem-station",
+      "author": "BATPAN GAMES",
+      "author_url": "https://batpan-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNzE1MTU1LmpwZWc=/315x250%23c/a5X44%2B.jpeg",
+      "genre": "Adventure",
+      "blurb": "This Station Wasn't Supposed to Exist...",
+      "sale_url": "https://itch.io/s/214467/requiem-sale",
+      "expires": "2027-10-30T23:53:00.000Z",
+      "expires_raw": "2027-10-30T23:53:00Z"
+    },
+    {
       "id": "5265723",
       "title": "WARD 09: The Last Patient",
       "url": "https://heropro16.itch.io/ward-09-the-last-patient",
@@ -1345,6 +1436,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5223668",
+      "title": "SubjectZERO",
+      "url": "https://braindeadgames.itch.io/subjectzero",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDM2MDExLmpwZw==/315x250%23c/TZZuw8.jpg",
+      "genre": "Survival",
+      "blurb": "Psychological Horror",
+      "sale_url": "https://itch.io/s/240650/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5205595",
       "title": "Leucanthemum Eyes: Reprise",
       "url": "https://kuraishimi.itch.io/leucanthemum-eyes-reprise",
@@ -1423,6 +1527,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5180718",
+      "title": "Holler Horde",
+      "url": "https://plucky-bum.itch.io/holler-horde",
+      "author": "Plucky Bum",
+      "author_url": "https://plucky-bum.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMzI2NDMxLnBuZw==/315x250%23c/ArNJ%2BO.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/241959/christmas-new-years-2026",
+      "expires": "2027-01-01T05:00:00.000Z",
+      "expires_raw": "2027-01-01T05:00:00Z"
+    },
+    {
       "id": "3697219",
       "title": "de citri natura",
       "url": "https://nalio.itch.io/de-citri-natura",
@@ -1445,6 +1562,19 @@
       "genre": "Strategy",
       "blurb": "A grim war between ducks and geese for control of a forgotten pond.",
       "sale_url": "https://itch.io/s/232832/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5162456",
+      "title": "CONPLAN Z",
+      "url": "https://maxmakes.itch.io/conplan-z",
+      "author": "MaxMakes",
+      "author_url": "https://maxmakes.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwOTU1MTExLnBuZw==/315x250%23c/i75R3F.png",
+      "genre": "Simulation",
+      "blurb": "Build a camp, keep your survivors alive, and hold out against the undead horde.",
+      "sale_url": "https://itch.io/s/242046/conplan-z-free-winter-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1486,6 +1616,19 @@
       "sale_url": "https://itch.io/s/233898/winter-sale-2026",
       "expires": "2026-12-25T18:00:00.000Z",
       "expires_raw": "2026-12-25T18:00:00Z"
+    },
+    {
+      "id": "5155120",
+      "title": "Dodge and Earn",
+      "url": "https://kiwi-game333.itch.io/dodge-and-earn",
+      "author": "Kiwi Game",
+      "author_url": "https://kiwi-game333.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwODU4OTU1LnBuZw==/315x250%23c/DQiBJ%2B.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/225310/dodge-and-earn",
+      "expires": "2026-12-10T16:27:00.000Z",
+      "expires_raw": "2026-12-10T16:27:00Z"
     },
     {
       "id": "4842179",
@@ -1761,6 +1904,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "4976571",
+      "title": "HUSH",
+      "url": "https://obsessiondev.itch.io/hush",
+      "author": "obsession",
+      "author_url": "https://obsessiondev.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NzkyMjcyLnBuZw==/315x250%23c/R2Jpxx.png",
+      "genre": "Adventure",
+      "blurb": "A fast-paced parkour game with 6 challenging levels. Master your movement and beat your best time",
+      "sale_url": "https://itch.io/s/241878/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "4914514",
       "title": "Monster (S)mash",
       "url": "https://dorngertzer.itch.io/monster-smash",
@@ -1792,7 +1948,7 @@
       "url": "https://s0per-neko7.itch.io/beyond-leskov",
       "author": "s0per_neko7",
       "author_url": "https://s0per-neko7.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5NTMyNDc0LnBuZw==/315x250%23c/4otUaw.png",
+      "image": "https://img.itch.zone/aW1nLzM0MTcxNTE0LnBuZw==/315x250%23c/6FTw6p.png",
       "genre": "Adventure",
       "blurb": "Live an ordinary life, or choose your own destiny",
       "sale_url": "https://itch.io/s/239654/winter-sale-2026",
@@ -2110,6 +2266,19 @@
       "sale_url": "https://itch.io/s/207885/immaginification",
       "expires": "2026-12-23T18:00:00.000Z",
       "expires_raw": "2026-12-23T18:00:00Z"
+    },
+    {
+      "id": "4504538",
+      "title": "Without A Trace",
+      "url": "https://obsessiondev.itch.io/without-a-trace",
+      "author": "obsession",
+      "author_url": "https://obsessiondev.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI3OTA2ODQ1LnBuZw==/315x250%23c/%2FHM8Dw.png",
+      "genre": "Adventure",
+      "blurb": "A short PSX-style psychological horror game about a girl trapped in a strange liminal world.",
+      "sale_url": "https://itch.io/s/241879/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "4673812",
@@ -2554,6 +2723,19 @@
       "expires_raw": "2026-12-31T14:57:00Z"
     },
     {
+      "id": "4121458",
+      "title": "The Gifts Of Kindness",
+      "url": "https://my-hauger.itch.io/the-gifts-of-kindness",
+      "author": "M.Y. Hauger",
+      "author_url": "https://my-hauger.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyNDE0NjgxLmpwZw==/315x250%23c/sBI1eY.jpg",
+      "genre": "Interactive Fiction",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/218613/holiday-sale",
+      "expires": "2027-01-17T08:00:00.000Z",
+      "expires_raw": "2027-01-17T08:00:00Z"
+    },
+    {
       "id": "3738075",
       "title": "Whispers of who I was",
       "url": "https://m1mo0.itch.io/whispers-of-who-i-was",
@@ -2721,6 +2903,19 @@
       "sale_url": "https://itch.io/s/185134/historical-games",
       "expires": "2026-12-25T21:30:00.000Z",
       "expires_raw": "2026-12-25T21:30:00Z"
+    },
+    {
+      "id": "3974217",
+      "title": "escalation X",
+      "url": "https://sokilua.itch.io/escalation",
+      "author": "IroniX studio",
+      "author_url": "https://sokilua.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNTM1NDM5LnBuZw==/315x250%23c/IBBWTl.png",
+      "genre": "Strategy",
+      "blurb": "Survive fierce battles, command your squad, and outthink the enemy in a dark world where strategy decides everything.",
+      "sale_url": "https://itch.io/s/198563/free-esclation-demo-act-1",
+      "expires": "2027-01-17T09:35:00.000Z",
+      "expires_raw": "2027-01-17T09:35:00Z"
     },
     {
       "id": "3966438",
@@ -3256,6 +3451,19 @@
       "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
+      "id": "3367303",
+      "title": "Stay Warm, Stay Alive",
+      "url": "https://wiedzmiz.itch.io/staywarm-stayalive",
+      "author": "wiedzmiz",
+      "author_url": "https://wiedzmiz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIwMTU4NjcwLnBuZw==/315x250%23c/4jMKW7.png",
+      "genre": "Adventure",
+      "blurb": "Stay Warm, Stay Put, Stay Alive.",
+      "sale_url": "https://itch.io/s/241990/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "3338340",
       "title": "My Cute Beings",
       "url": "https://robertdolega.itch.io/my-cute-beings",
@@ -3425,6 +3633,19 @@
       "expires_raw": "2027-02-19T22:54:00Z"
     },
     {
+      "id": "3035910",
+      "title": "Grave Guard",
+      "url": "https://wiedzmiz.itch.io/grave-guard",
+      "author": "wiedzmiz",
+      "author_url": "https://wiedzmiz.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE4MTc1NTM5LmdpZg==/315x250%23c/DvJjVs.gif",
+      "genre": "Adventure",
+      "blurb": "Honor the soul, face the forces of hell.",
+      "sale_url": "https://itch.io/s/241990/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "2965381",
       "title": "APEX PATH",
       "url": "https://lvpusher.itch.io/apex-path",
@@ -3436,6 +3657,19 @@
       "sale_url": "https://itch.io/s/215992/early-access-launch-free-for-2-months",
       "expires": "2027-01-04T20:37:00.000Z",
       "expires_raw": "2027-01-04T20:37:00Z"
+    },
+    {
+      "id": "2975963",
+      "title": "FRACTURED PSYCHE (PC & Android)",
+      "url": "https://batpan-games.itch.io/fractured-psyche",
+      "author": "BATPAN GAMES",
+      "author_url": "https://batpan-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NTE4NzUyLnBuZw==/315x250%23c/hvqTLj.png",
+      "genre": "Adventure",
+      "blurb": "Do you dare to play this psychological Horror game",
+      "sale_url": "https://itch.io/s/214467/requiem-sale",
+      "expires": "2027-10-30T23:53:00.000Z",
+      "expires_raw": "2027-10-30T23:53:00Z"
     },
     {
       "id": "2907449",
@@ -3646,6 +3880,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "2722462",
+      "title": "The Dreadful Journey 2 Game & Ebook",
+      "url": "https://my-hauger.itch.io/the-dreadful-journey-2",
+      "author": "M.Y. Hauger",
+      "author_url": "https://my-hauger.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE2MjMzODM4LmpwZw==/315x250%23c/VA17Ku.jpg",
+      "genre": "Visual Novel",
+      "blurb": "A sequel to The Dreadful Journey",
+      "sale_url": "https://itch.io/s/218613/holiday-sale",
+      "expires": "2027-01-17T08:00:00.000Z",
+      "expires_raw": "2027-01-17T08:00:00Z"
+    },
+    {
       "id": "2722217",
       "title": "First or Second",
       "url": "https://bineuron.itch.io/first-or-second",
@@ -3748,6 +3995,19 @@
       "sale_url": "https://itch.io/s/200276/sales-horror-games",
       "expires": "2026-12-30T21:30:00.000Z",
       "expires_raw": "2026-12-30T21:30:00Z"
+    },
+    {
+      "id": "2597242",
+      "title": "The Dreadful Journey Game & Ebook",
+      "url": "https://my-hauger.itch.io/the-dreadful-journey",
+      "author": "M.Y. Hauger",
+      "author_url": "https://my-hauger.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE1NDY3Njc0LmpwZw==/315x250%23c/OZebOa.jpg",
+      "genre": "Interactive Fiction",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/218613/holiday-sale",
+      "expires": "2027-01-17T08:00:00.000Z",
+      "expires_raw": "2027-01-17T08:00:00Z"
     },
     {
       "id": "2594408",
@@ -3904,6 +4164,19 @@
       "sale_url": "https://itch.io/s/232466/winter-sale-2026",
       "expires": "2026-12-30T18:00:00.000Z",
       "expires_raw": "2026-12-30T18:00:00Z"
+    },
+    {
+      "id": "2265481",
+      "title": "satOlite (Playdate)",
+      "url": "https://lu-bu.itch.io/satolite",
+      "author": "LuBu",
+      "author_url": "https://lu-bu.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzEzNDkwOTYzLnBuZw==/315x250%23c/3Q2SrI.png",
+      "genre": "Strategy",
+      "blurb": "An orbital Tower-Defense game exclusively for Playdate",
+      "sale_url": "https://itch.io/s/235822/playdate-advent-gift",
+      "expires": "2026-12-25T07:00:00.000Z",
+      "expires_raw": "2026-12-25T07:00:00Z"
     },
     {
       "id": "2383509",
@@ -4281,110 +4554,6 @@
       "sale_url": "https://itch.io/s/238930/chrimis-sale",
       "expires": "2027-01-08T04:53:00.000Z",
       "expires_raw": "2027-01-08T04:53:00Z"
-    },
-    {
-      "id": "1419611",
-      "title": "Easy as Pi",
-      "url": "https://snugpig.itch.io/easy-as-pi",
-      "author": "snugpig",
-      "author_url": "https://snugpig.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzg0MjQ4ODEuanBn/315x250%23c/IYuRZH.jpg",
-      "genre": "Action",
-      "blurb": "A challenging speedrunning game with 3.14 seconds to beat each level!",
-      "sale_url": "https://itch.io/s/235839/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "1397831",
-      "title": "Dragons in Space",
-      "url": "https://thewgreen.itch.io/dragons-in-space",
-      "author": "The Voices Games",
-      "author_url": "https://thewgreen.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzgxNDY5MjcucG5n/315x250%23c/sTzdM2.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/236534/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "1351419",
-      "title": "The Lost Condor - Walking Simulator - Itch.io Edition",
-      "url": "https://thelastcondor.itch.io/the-lost",
-      "author": "Thelastcondor",
-      "author_url": "https://thelastcondor.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzc5MDQ1NTEuanBn/315x250%23c/78vSC5.jpg",
-      "genre": "Adventure",
-      "blurb": "Walking Simulator",
-      "sale_url": "https://itch.io/s/231782/grab-my-game-for-free",
-      "expires": "2026-12-22T05:19:00.000Z",
-      "expires_raw": "2026-12-22T05:19:00Z"
-    },
-    {
-      "id": "1381940",
-      "title": "TANK",
-      "url": "https://projectyaarj.itch.io/tank",
-      "author": "PROJECTyaarj",
-      "author_url": "https://projectyaarj.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzgwNTI2NDUucG5n/315x250%23c/03DTmP.png",
-      "genre": "Shooter",
-      "blurb": "A single player top-down tank shooter.",
-      "sale_url": "https://itch.io/s/238241/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "614266",
-      "title": "Linda & Joan Prologue: “Four Months Earlier”",
-      "url": "https://falsevacuum.itch.io/linda-joan-prologue",
-      "author": "False Vacuum Games",
-      "author_url": "https://falsevacuum.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNjg3MTUucG5n/315x250%23c/8%2BGZDf.png",
-      "genre": "Visual Novel",
-      "blurb": "“Four Months Earlier” is part one of the Linda & Joan story. It'll take 15 to 20 minutes to complete.",
-      "sale_url": "https://itch.io/s/171749/2026-sale",
-      "expires": "2026-12-31T15:58:00.000Z",
-      "expires_raw": "2026-12-31T15:58:00Z"
-    },
-    {
-      "id": "1210109",
-      "title": "Assassin at Crimson Keep",
-      "url": "https://shadowglass.itch.io/assassin-at-crimson-keep",
-      "author": "ShadowGlass",
-      "author_url": "https://shadowglass.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE5MTIyMjE0LnBuZw==/315x250%23c/RyQVe5.png",
-      "genre": "Visual Novel",
-      "blurb": "Assassinate the King, save the Princess, or do neither!",
-      "sale_url": "https://itch.io/s/240227/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "1328906",
-      "title": "The Cruel One",
-      "url": "https://sky-high-games.itch.io/the-cruel-one",
-      "author": "Sky High Games",
-      "author_url": "https://sky-high-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzc3Mjc4NjMucG5n/315x250%23c/gxku7j.png",
-      "genre": "Survival",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/233838/christmas-sale",
-      "expires": "2027-01-01T04:59:00.000Z",
-      "expires_raw": "2027-01-01T04:59:00Z"
-    },
-    {
-      "id": "1311055",
-      "title": "Midnight Visitor",
-      "url": "https://altf4-games.itch.io/midnight-visitor",
-      "author": "AltF4 Games",
-      "author_url": "https://altf4-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzc2MjQ2NzcucG5n/315x250%23c/g5kgej.png",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/237005/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     }
   ]
 }

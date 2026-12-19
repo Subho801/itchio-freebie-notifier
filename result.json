@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-19T15:08:39.031Z",
-  "pages_scraped": 200,
-  "total_found": 360,
+  "scraped_at": "2026-12-19T19:11:31.926Z",
+  "pages_scraped": 199,
+  "total_found": 354,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5669529",
+      "title": "Modern Living Simulator",
+      "url": "https://heropro16.itch.io/modern-living-simulator",
+      "author": "Heropro16",
+      "author_url": "https://heropro16.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MjY4NjcyLnBuZw==/315x250%23c/dtbVXi.png",
+      "genre": "Simulation",
+      "blurb": "Photorealistic 4K architectural living simulator for PC and Android.",
+      "sale_url": "https://itch.io/s/243688/winter-sale-2026-heropro16",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5667019",
       "title": "Leskov",
@@ -43,6 +56,19 @@
       "sale_url": "https://itch.io/s/243337/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5664693",
+      "title": "Kasumi: Duel Among the Spider Lilies",
+      "url": "https://adamnn.itch.io/kasumi",
+      "author": "adamnn",
+      "author_url": "https://adamnn.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MjM1NTM0LnBuZw==/315x250%23c/GEnMEt.png",
+      "genre": "Action",
+      "blurb": "A lone samurai, a field of spider lilies, and a duel beneath a fading sun.",
+      "sale_url": "https://itch.io/s/243668/kasumi-duel-among-the-spider-lilies-launch-sale",
+      "expires": "2026-12-26T16:01:00.000Z",
+      "expires_raw": "2026-12-26T16:01:00Z"
     },
     {
       "id": "5658215",
@@ -329,19 +355,6 @@
       "sale_url": "https://itch.io/s/240931/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5589690",
-      "title": "curse of darkness",
-      "url": "https://azozgame.itch.io/cru",
-      "author": "azozgame",
-      "author_url": "https://azozgame.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNzU4NjM5LnBuZw==/315x250%23c/dicR8R.png",
-      "genre": null,
-      "blurb": "انا مطور العاب و هذي اول لعبه اطورها عمري 15",
-      "sale_url": "https://itch.io/s/233940/2d-discount-on-the-game-because-its-the-first-2d-game",
-      "expires": "2026-12-19T17:17:00.000Z",
-      "expires_raw": "2026-12-19T17:17:00Z"
     },
     {
       "id": "5589760",
@@ -2606,6 +2619,19 @@
       "expires_raw": "2027-01-15T07:00:00Z"
     },
     {
+      "id": "2553497",
+      "title": "Killer at the Shop",
+      "url": "https://natsukig-chan.itch.io/killer-at-the-shop",
+      "author": "Natsukig-Chan",
+      "author_url": "https://natsukig-chan.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5NjExOTM0LmpwZw==/315x250%23c/ZC9dy2.jpg",
+      "genre": "Adventure",
+      "blurb": "Just normal shopping",
+      "sale_url": "https://itch.io/s/243655/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "4584162",
       "title": "Urbex: Lanky Woods",
       "url": "https://petit-vampire.itch.io/urbex",
@@ -4580,110 +4606,6 @@
       "sale_url": "https://itch.io/s/232466/winter-sale-2026",
       "expires": "2026-12-30T18:00:00.000Z",
       "expires_raw": "2026-12-30T18:00:00Z"
-    },
-    {
-      "id": "2265481",
-      "title": "satOlite (Playdate)",
-      "url": "https://lu-bu.itch.io/satolite",
-      "author": "LuBu",
-      "author_url": "https://lu-bu.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEzNDkwOTYzLnBuZw==/315x250%23c/3Q2SrI.png",
-      "genre": "Strategy",
-      "blurb": "An orbital Tower-Defense game exclusively for Playdate",
-      "sale_url": "https://itch.io/s/235822/playdate-advent-gift",
-      "expires": "2026-12-25T07:00:00.000Z",
-      "expires_raw": "2026-12-25T07:00:00Z"
-    },
-    {
-      "id": "2369565",
-      "title": "I Think I Need Your Help",
-      "url": "https://kyaniteheart.itch.io/i-think-i-need-your-help",
-      "author": "Kyanite Heart",
-      "author_url": "https://kyaniteheart.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE0MzQ4OTcwLmpwZw==/315x250%23c/UHEItA.jpg",
-      "genre": "Visual Novel",
-      "blurb": "strange things happen in these woods",
-      "sale_url": "https://itch.io/s/243515/kyeanite-heart-winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2383509",
-      "title": "Top Down Showdown - Fast 2D Arena Shooter",
-      "url": "https://ahsanmakesgames.itch.io/top-down-showdown",
-      "author": "Ahsan Makes Games",
-      "author_url": "https://ahsanmakesgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5MjYwMTAyLnBuZw==/315x250%23c/rhv328.png",
-      "genre": "Shooter",
-      "blurb": "A 2d Top Down Shooter With A Unique And Fun Gameplay. Try It !!!",
-      "sale_url": "https://itch.io/s/230428/get-free-games-",
-      "expires": "2026-12-28T20:47:00.000Z",
-      "expires_raw": "2026-12-28T20:47:00Z"
-    },
-    {
-      "id": "1974265",
-      "title": "Tubey! - 3D Low-Poly Parkour Game",
-      "url": "https://ahsanmakesgames.itch.io/tubey-paingiver",
-      "author": "Ahsan Makes Games",
-      "author_url": "https://ahsanmakesgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMzYwMjQ1LmpwZw==/315x250%23c/5YN%2BCh.jpg",
-      "genre": "Platformer",
-      "blurb": "Experience the thrill of parkour in a colorful world with our free-to-play game.",
-      "sale_url": "https://itch.io/s/230428/get-free-games-",
-      "expires": "2026-12-28T20:47:00.000Z",
-      "expires_raw": "2026-12-28T20:47:00Z"
-    },
-    {
-      "id": "2326135",
-      "title": "Combat - 2D Pixel Multiplayer Arena",
-      "url": "https://ahsanmakesgames.itch.io/combat",
-      "author": "Ahsan Makes Games",
-      "author_url": "https://ahsanmakesgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5Mjg0NjQ1LnBuZw==/315x250%23c/XAa0Z7.png",
-      "genre": "Action",
-      "blurb": "Pixelated 2D local multiplayer arena! Retro charm meets intense battles.",
-      "sale_url": "https://itch.io/s/230428/get-free-games-",
-      "expires": "2026-12-28T20:47:00.000Z",
-      "expires_raw": "2026-12-28T20:47:00Z"
-    },
-    {
-      "id": "1916488",
-      "title": "Always Sunset",
-      "url": "https://kombuchaman.itch.io/always-sunset",
-      "author": "KombuchaMan",
-      "author_url": "https://kombuchaman.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEyMDY3Nzk1LnBuZw==/315x250%23c/vGKHNu.png",
-      "genre": "Adventure",
-      "blurb": "Jasolie is lost in a forest. His memory is too. A 3D exploration mystery.",
-      "sale_url": "https://itch.io/s/236379/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2364789",
-      "title": "Parallel Problems",
-      "url": "https://whatnotstudios.itch.io/parallel-problems",
-      "author": "Whatnot",
-      "author_url": "https://whatnotstudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE0MDE5MTcyLnBuZw==/315x250%23c/kY0C2i.png",
-      "genre": "Platformer",
-      "blurb": "Switch between perfectly parallel realities, off by just a few feet",
-      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
-      "expires": "2027-01-15T07:00:00.000Z",
-      "expires_raw": "2027-01-15T07:00:00Z"
-    },
-    {
-      "id": "2343008",
-      "title": "Unphased",
-      "url": "https://whatnotstudios.itch.io/unphased",
-      "author": "Whatnot",
-      "author_url": "https://whatnotstudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEzODgyOTMxLnBuZw==/315x250%23c/f8iKxN.png",
-      "genre": "Platformer",
-      "blurb": "A puzzling platformer",
-      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
-      "expires": "2027-01-15T07:00:00.000Z",
-      "expires_raw": "2027-01-15T07:00:00Z"
     }
   ]
 }

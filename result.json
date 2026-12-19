@@ -1,6 +1,6 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-18T23:53:41.501Z",
+  "scraped_at": "2026-12-19T03:21:34.518Z",
   "pages_scraped": 200,
   "total_found": 356,
   "stopped_reason": "max_pages_reached",
@@ -329,19 +329,6 @@
       "sale_url": "https://itch.io/s/239654/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5560117",
-      "title": "Desktop Vein",
-      "url": "https://willww.itch.io/desktop-vein",
-      "author": "willww",
-      "author_url": "https://willww.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTU1NTE3LnBuZw==/315x250%23c/u834%2BT.png",
-      "genre": "Simulation",
-      "blurb": "A silent, focus-safe Windows desktop ore collector. 100 hand-drawn ores, Daily Report, 100% offline & DRM-free.",
-      "sale_url": "https://itch.io/s/233471/desktop-vein-v100-launch-7-days-free",
-      "expires": "2026-12-19T02:09:00.000Z",
-      "expires_raw": "2026-12-19T02:09:00Z"
     },
     {
       "id": "5519515",
@@ -1860,9 +1847,9 @@
       "image": "https://img.itch.zone/aW1nLzMwODI3Mjg5LnBuZw==/315x250%23c/LBdQCG.png",
       "genre": "Adventure",
       "blurb": "A short PSX horror game about your acquired dream home and the nightmare it came with.",
-      "sale_url": "https://itch.io/s/231295/free-scary-games",
-      "expires": "2028-01-08T11:11:00.000Z",
-      "expires_raw": "2028-01-08T11:11:00Z"
+      "sale_url": "https://itch.io/s/233651/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "4567880",
@@ -2718,9 +2705,9 @@
       "image": "https://img.itch.zone/aW1nLzI1OTk5NjczLnBuZw==/315x250%23c/O%2B23ZG.png",
       "genre": "Adventure",
       "blurb": "Short PSX comedy horror about a pig-man let loose!",
-      "sale_url": "https://itch.io/s/231295/free-scary-games",
-      "expires": "2028-01-08T11:11:00.000Z",
-      "expires_raw": "2028-01-08T11:11:00Z"
+      "sale_url": "https://itch.io/s/233651/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "4341410",
@@ -3373,6 +3360,19 @@
       "expires_raw": "2026-11-27T18:29:00Z"
     },
     {
+      "id": "3683740",
+      "title": "Thunder Defenders Star Heroes",
+      "url": "https://greygames1000.itch.io/thunder-defenders-star-heroes",
+      "author": "Grey Games",
+      "author_url": "https://greygames1000.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIxOTE3ODc5LnBuZw==/315x250%23c/Dnvl65.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/243035/thunder-defenders-100-free-",
+      "expires": "2026-12-25T23:52:00.000Z",
+      "expires_raw": "2026-12-25T23:52:00Z"
+    },
+    {
       "id": "3676729",
       "title": "The Wolfman",
       "url": "https://thelonegamedev.itch.io/the-wolfman",
@@ -3733,6 +3733,19 @@
       "genre": "Platformer",
       "blurb": "Adventure Bot is a fun and exciting action platformer games, with classic style.",
       "sale_url": "https://itch.io/s/237391/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "1887171",
+      "title": "CrystalGem Vahalla",
+      "url": "https://rageoffire.itch.io/crystalgem-vahalla",
+      "author": "RageOfFire",
+      "author_url": "https://rageoffire.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE5MjM2NjM2LmpwZw==/315x250%23c/b12noT.jpg",
+      "genre": "Adventure",
+      "blurb": "The next version of CrystalGem",
+      "sale_url": "https://itch.io/s/243061/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -4361,6 +4374,19 @@
       "expires_raw": "2027-01-09T19:22:00Z"
     },
     {
+      "id": "2519681",
+      "title": "Sharp's Tower Adventure",
+      "url": "https://prospective-games.itch.io/sharps-tower-adventure",
+      "author": "Prospective Games",
+      "author_url": "https://prospective-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzE0OTgyMTg5LnBuZw==/315x250%23c/PiGOJp.png",
+      "genre": "Platformer",
+      "blurb": "You must help Sharp escape a 12 level tower in this vertical platforming game!",
+      "sale_url": "https://itch.io/s/243097/sharps-holiday",
+      "expires": "2027-01-05T01:00:00.000Z",
+      "expires_raw": "2027-01-05T01:00:00Z"
+    },
+    {
       "id": "2289159",
       "title": "Solace Inc.",
       "url": "https://aplovestudio.itch.io/solace-inc",
@@ -4606,32 +4632,6 @@
       "sale_url": "https://itch.io/s/199226/floors-for-free-",
       "expires": "2026-11-29T23:00:00.000Z",
       "expires_raw": "2026-11-29T23:00:00Z"
-    },
-    {
-      "id": "1284321",
-      "title": "Cookie Clicker: Anniversary Edition",
-      "url": "https://the-silent-house-studio.itch.io/cookieclicker",
-      "author": "TheSilentHouseStudio",
-      "author_url": "https://the-silent-house-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE0MDY4NjYwLnBuZw==/315x250%23c/7vTTfS.png",
-      "genre": "Simulation",
-      "blurb": "Cookies!",
-      "sale_url": "https://itch.io/s/231970/-100-until-january-8th",
-      "expires": "2027-01-08T17:42:00.000Z",
-      "expires_raw": "2027-01-08T17:42:00Z"
-    },
-    {
-      "id": "1924864",
-      "title": "House Cleaner",
-      "url": "https://al7ussain.itch.io/housecleaner",
-      "author": "AL7USSAIN",
-      "author_url": "https://al7ussain.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzExMzE1NzQ0LmpwZw==/315x250%23c/W846Me.jpg",
-      "genre": null,
-      "blurb": "House Cleaner is a horror game which you clean house and discover the house",
-      "sale_url": "https://itch.io/s/235087/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     }
   ]
 }

@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-19T03:21:34.518Z",
+  "scraped_at": "2026-12-19T09:27:33.581Z",
   "pages_scraped": 200,
-  "total_found": 356,
+  "total_found": 355,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5665749",
+      "title": "Haggleworn",
+      "url": "https://player1636m.itch.io/haggleworn",
+      "author": "player1636m",
+      "author_url": "https://player1636m.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MjQxMTUzLnBuZw==/315x250%23c/qYqz1k.png",
+      "genre": "Simulation",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/243337/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5658215",
       "title": "Solve",
@@ -825,6 +838,19 @@
       "expires_raw": "2026-12-20T13:00:00Z"
     },
     {
+      "id": "5455571",
+      "title": "¡Gallinas a la Fuga!",
+      "url": "https://kaluca-games.itch.io/gallinas-a-la-fuga",
+      "author": "Kaluca Games",
+      "author_url": "https://kaluca-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyODgyMDk5LmpwZw==/315x250%23c/WBYx8h.jpg",
+      "genre": "Action",
+      "blurb": "Escóndete entre las gallinas o atrápalas a todas · Hide among the hens or catch them all",
+      "sale_url": "https://itch.io/s/243229/juego-completo-gratis-claim-the-full-game-free",
+      "expires": "2026-12-28T04:59:00.000Z",
+      "expires_raw": "2026-12-28T04:59:00Z"
+    },
+    {
       "id": "5455175",
       "title": "TakeItOrDie",
       "url": "https://kevjackson.itch.io/takeitordie",
@@ -1631,19 +1657,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5180718",
-      "title": "Holler Horde",
-      "url": "https://plucky-bum.itch.io/holler-horde",
-      "author": "Plucky Bum",
-      "author_url": "https://plucky-bum.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMzI2NDMxLnBuZw==/315x250%23c/ArNJ%2BO.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/241959/christmas-new-years-2026",
-      "expires": "2027-01-01T05:00:00.000Z",
-      "expires_raw": "2027-01-01T05:00:00Z"
-    },
-    {
       "id": "3697219",
       "title": "de citri natura",
       "url": "https://nalio.itch.io/de-citri-natura",
@@ -2320,6 +2333,32 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "4733738",
+      "title": "Skeletos game",
+      "url": "https://vasilis-vtr.itch.io/skeletos",
+      "author": "Vasilis vtr",
+      "author_url": "https://vasilis-vtr.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4MjIxMzM1LmpwZw==/315x250%23c/%2FBzs8V.jpg",
+      "genre": "Action",
+      "blurb": "a tale in the fantasy world with many risk and action ,third person action adventure",
+      "sale_url": "https://itch.io/s/243305/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "4742569",
+      "title": "Labyrinth",
+      "url": "https://vasilis-vtr.itch.io/labyrinth1",
+      "author": "Vasilis vtr",
+      "author_url": "https://vasilis-vtr.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4Mjg0MjE3LmpwZw==/315x250%23c/BPn6PX.jpg",
+      "genre": "Adventure",
+      "blurb": "3d action adventure",
+      "sale_url": "https://itch.io/s/243305/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "4734047",
       "title": "the gas station shift",
       "url": "https://alex-creator.itch.io/the-gas-station-shift67",
@@ -2331,6 +2370,19 @@
       "sale_url": "https://itch.io/s/194840/summer-sale-2026",
       "expires": "2027-01-06T18:10:00.000Z",
       "expires_raw": "2027-01-06T18:10:00Z"
+    },
+    {
+      "id": "4733756",
+      "title": "labyrinth2 game",
+      "url": "https://vasilis-vtr.itch.io/labyrinth2game",
+      "author": "Vasilis vtr",
+      "author_url": "https://vasilis-vtr.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4MjIwODE3LmpwZw==/315x250%23c/qWZXod.jpg",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/243305/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "4698507",
@@ -2916,19 +2968,6 @@
       "sale_url": "https://itch.io/s/240459/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3695137",
-      "title": "AeroDream (Early Access)",
-      "url": "https://cg-games0.itch.io/aerodream",
-      "author": "CG Games",
-      "author_url": "https://cg-games0.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3NjE1MjIxLmpwZw==/315x250%23c/vSZOww.jpg",
-      "genre": null,
-      "blurb": "Frutiger Aero",
-      "sale_url": "https://itch.io/s/182541/donate-me-to-grow-bigger-",
-      "expires": "2026-12-19T04:58:00.000Z",
-      "expires_raw": "2026-12-19T04:58:00Z"
     },
     {
       "id": "4169047",
@@ -4580,58 +4619,6 @@
       "sale_url": "https://itch.io/s/217149/winter-sale",
       "expires": "2026-12-31T17:59:00.000Z",
       "expires_raw": "2026-12-31T17:59:00Z"
-    },
-    {
-      "id": "2236242",
-      "title": "The Wind Turbine",
-      "url": "https://jeyers-development.itch.io/the-wind-turbine",
-      "author": "Jeyers Development",
-      "author_url": "https://jeyers-development.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE2ODAzNDAxLnBuZw==/315x250%23c/3NtBKa.png",
-      "genre": "Simulation",
-      "blurb": "Un1-v0.6",
-      "sale_url": "https://itch.io/s/238734/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2223223",
-      "title": "House Cleaner 2",
-      "url": "https://al7ussain.itch.io/house-cleaner-2",
-      "author": "AL7USSAIN",
-      "author_url": "https://al7ussain.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEzMTU2OTYzLnBuZw==/315x250%23c/nrOycl.png",
-      "genre": null,
-      "blurb": "it is  about a cleaning company and you go to houses and clean them but the house you entered is host by a ghost",
-      "sale_url": "https://itch.io/s/235087/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2164678",
-      "title": "Enoch Never Dies",
-      "url": "https://dylancassidy.itch.io/enoch-never-dies",
-      "author": "Dylan Cassidy",
-      "author_url": "https://dylancassidy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEyODc0NzI4LnBuZw==/315x250%23c/cQgoCP.png",
-      "genre": "Platformer",
-      "blurb": "story-driven horror game",
-      "sale_url": "https://itch.io/s/171791/dylan-cassidys-xmas-2026-giveaway",
-      "expires": "2027-01-01T05:59:00.000Z",
-      "expires_raw": "2027-01-01T05:59:00Z"
-    },
-    {
-      "id": "1955177",
-      "title": "Floor unknown",
-      "url": "https://thehandcrafter.itch.io/floor-unknown",
-      "author": "TheHandCrafter",
-      "author_url": "https://thehandcrafter.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNjgyMjQyLnBuZw==/315x250%23c/um3cro.png",
-      "genre": "Puzzle",
-      "blurb": "Explore. Puzzle. Horror.",
-      "sale_url": "https://itch.io/s/199226/floors-for-free-",
-      "expires": "2026-11-29T23:00:00.000Z",
-      "expires_raw": "2026-11-29T23:00:00Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-20T00:50:43.401Z",
+  "scraped_at": "2026-12-20T05:45:07.391Z",
   "pages_scraped": 200,
-  "total_found": 351,
+  "total_found": 348,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -19,6 +19,19 @@
       "expires_raw": "2026-12-26T20:37:00Z"
     },
     {
+      "id": "5658847",
+      "title": "Santa's Naughty List",
+      "url": "https://notritter.itch.io/santas-naughty-list",
+      "author": "notRitter",
+      "author_url": "https://notritter.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MjA4NjQyLnBuZw==/315x250%23c/4pODuz.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/244089/santas-christmas-giveaway-100-off",
+      "expires": "2026-12-26T05:00:00.000Z",
+      "expires_raw": "2026-12-26T05:00:00Z"
+    },
+    {
       "id": "5672706",
       "title": "Infernal Balloon",
       "url": "https://atomgames-astudio.itch.io/infernal-balloon",
@@ -30,6 +43,19 @@
       "sale_url": "https://itch.io/s/243864/infernal-sale",
       "expires": "2027-01-01T20:16:00.000Z",
       "expires_raw": "2027-01-01T20:16:00Z"
+    },
+    {
+      "id": "5609397",
+      "title": "Winter Redress [DEMO]",
+      "url": "https://snoman-games.itch.io/winter-redress",
+      "author": "snoman",
+      "author_url": "https://snoman-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MjUyMjA0LnBuZw==/315x250%23c/Cq5Kjy.png",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/243760/help-me-reach-the-goal",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5669529",
@@ -641,19 +667,6 @@
       "sale_url": "https://itch.io/s/229596/going-3d-horror-",
       "expires": "2027-01-15T06:50:00.000Z",
       "expires_raw": "2027-01-15T06:50:00Z"
-    },
-    {
-      "id": "5511959",
-      "title": "The Twelve-Hundred Trials of Heracles",
-      "url": "https://nickel57.itch.io/twelvehundred-trials",
-      "author": "Nickel57",
-      "author_url": "https://nickel57.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNDg3OTQ4LnBuZw==/315x250%23c/KFswPY.png",
-      "genre": "Action",
-      "blurb": "Greek mythology microgame mania!",
-      "sale_url": "https://itch.io/s/242013/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5511194",
@@ -3178,6 +3191,19 @@
       "expires_raw": "2026-12-31T17:59:00Z"
     },
     {
+      "id": "4003439",
+      "title": "Game Pack 4 in 1",
+      "url": "https://nan618.itch.io/4-in-1",
+      "author": "nan618",
+      "author_url": "https://nan618.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI0MDM3MTU5LnBuZw==/315x250%23c/56N1i%2B.png",
+      "genre": "Action",
+      "blurb": "4 pico-8 games",
+      "sale_url": "https://itch.io/s/244058/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "4021303",
       "title": "Fractured: Roadwood Stop",
       "url": "https://fenixapple.itch.io/fractured-roadwood-stop",
@@ -4502,71 +4528,6 @@
       "sale_url": "https://itch.io/s/240559/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2577979",
-      "title": "Beanman",
-      "url": "https://archimedean-gaming.itch.io/beanman",
-      "author": "Archimedean Gaming",
-      "author_url": "https://archimedean-gaming.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE1MzQ1MjU5LnBuZw==/315x250%23c/51C%2BWF.png",
-      "genre": "Platformer",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/149951/free-100-off-sale",
-      "expires": "2027-02-28T11:05:00.000Z",
-      "expires_raw": "2027-02-28T11:05:00Z"
-    },
-    {
-      "id": "2574427",
-      "title": "Astraeus - Path of the Chosen",
-      "url": "https://emmanuel-rosas.itch.io/astraeus",
-      "author": "Emmanuel Rosas",
-      "author_url": "https://emmanuel-rosas.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE1MzI2NTc5LnBuZw==/315x250%23c/mNOxU0.png",
-      "genre": "Role Playing",
-      "blurb": "Restore the balance among stars and planets.",
-      "sale_url": "https://itch.io/s/242725/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2551358",
-      "title": "Return to the Backrooms",
-      "url": "https://saltario.itch.io/backrooms",
-      "author": "Saltario Games",
-      "author_url": "https://saltario.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE1Mjc2MzEyLnBuZw==/315x250%23c/lCIRzt.png",
-      "genre": "Survival",
-      "blurb": "If you're not careful enough, you have a chace to fall out from reality and find yourself in The Backrooms",
-      "sale_url": "https://itch.io/s/233900/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2563320",
-      "title": "Color Brothers",
-      "url": "https://muneersbehat.itch.io/color-brothers1",
-      "author": "MuneerSbehat",
-      "author_url": "https://muneersbehat.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE1MjUzOTMyLnBuZw==/315x250%23c/gmXQEu.png",
-      "genre": "Adventure",
-      "blurb": "Six brothers and one sister. sister Dodo was kidnapped by CLOUD enemy. try to save her.",
-      "sale_url": "https://itch.io/s/168207/black-friday-creator-day-2025",
-      "expires": "2026-12-31T06:00:00.000Z",
-      "expires_raw": "2026-12-31T06:00:00Z"
-    },
-    {
-      "id": "1898509",
-      "title": "Lunch Time.",
-      "url": "https://onedanband.itch.io/lunch-time",
-      "author": "onedanband",
-      "author_url": "https://onedanband.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzExMTU4ODc4LmpwZw==/315x250%23c/%2BPhmU%2B.jpg",
-      "genre": "Role Playing",
-      "blurb": "A short lunch-based point-and-click RPG for Playdate.",
-      "sale_url": "https://itch.io/s/178520/free-lunch",
-      "expires": "2027-01-09T19:22:00.000Z",
-      "expires_raw": "2027-01-09T19:22:00Z"
     }
   ]
 }

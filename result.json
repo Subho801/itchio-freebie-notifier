@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-20T11:16:28.047Z",
+  "scraped_at": "2026-12-20T16:14:08.551Z",
   "pages_scraped": 200,
-  "total_found": 340,
+  "total_found": 331,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -89,7 +89,7 @@
       "url": "https://mxdcode.itch.io/santas-rule",
       "author": "Mxd Studio",
       "author_url": "https://mxdcode.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MjQ1ODM4LnBuZw==/315x250%23c/g50Yjh.png",
+      "image": "https://img.itch.zone/aW1nLzM0MzI1NTQzLnBuZw==/315x250%23c/iHG9Fv.png",
       "genre": "Action",
       "blurb": null,
       "sale_url": "https://itch.io/s/243380/santas-rule",
@@ -209,7 +209,7 @@
       "image": "https://img.itch.zone/aW1nLzM0MDk3ODc3LnBuZw==/315x250%23c/22GwMz.png",
       "genre": null,
       "blurb": "Tiny pixel cats that nap, play and share boxes on your desktop. Offline, no tracking.",
-      "sale_url": "https://itch.io/s/240366/winter-sale-2026",
+      "sale_url": "https://itch.io/s/244457/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -498,6 +498,19 @@
       "sale_url": "https://itch.io/s/241633/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5569961",
+      "title": "Arcade",
+      "url": "https://prionstudios.itch.io/arcade",
+      "author": "PrionStudios",
+      "author_url": "https://prionstudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNjQ0MzQ3LmpwZw==/315x250%23c/qDhWCe.jpg",
+      "genre": null,
+      "blurb": "6 Games - 2 Multiplayer: Snake & Pong",
+      "sale_url": "https://itch.io/s/239267/arcade-releasechristmas-special",
+      "expires": "2026-12-26T22:59:00.000Z",
+      "expires_raw": "2026-12-26T22:59:00Z"
     },
     {
       "id": "5413684",
@@ -929,19 +942,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5145615",
-      "title": "I'm Not A Customer",
-      "url": "https://palesignal.itch.io/im-not-a-costumer",
-      "author": "PaleSignal",
-      "author_url": "https://palesignal.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyODg1Njc4LmdpZg==/315x250%23c/Chu5xg.gif",
-      "genre": "Survival",
-      "blurb": "Survive encounters with humanoid creatures disguised as customers.",
-      "sale_url": "https://itch.io/s/225573/100-off",
-      "expires": "2026-12-20T13:00:00.000Z",
-      "expires_raw": "2026-12-20T13:00:00Z"
-    },
-    {
       "id": "5455571",
       "title": "¡Gallinas a la Fuga!",
       "url": "https://kaluca-games.itch.io/gallinas-a-la-fuga",
@@ -1265,19 +1265,6 @@
       "sale_url": "https://itch.io/s/232271/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5334512",
-      "title": "SHENX CREATOR",
-      "url": "https://theo-tgames.itch.io/shenx-creator",
-      "author": "Theo T’GAMES",
-      "author_url": "https://theo-tgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMDY2OTczLnBuZw==/315x250%23c/BA54yM.png",
-      "genre": "Platformer",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/216221/promoo-da-semana-shenx-creator",
-      "expires": "2026-12-20T14:03:00.000Z",
-      "expires_raw": "2026-12-20T14:03:00Z"
     },
     {
       "id": "5333758",
@@ -4320,110 +4307,6 @@
       "sale_url": "https://itch.io/s/216010/bob-the-killer-100-off-sale-2026",
       "expires": "2026-12-31T22:00:00.000Z",
       "expires_raw": "2026-12-31T22:00:00Z"
-    },
-    {
-      "id": "2798790",
-      "title": "A bunker from the Second World War..",
-      "url": "https://bineuron.itch.io/a-bunker-from-the-second-world-war",
-      "author": "BiNeuron",
-      "author_url": "https://bineuron.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE2NzA4OTg1LnBuZw==/315x250%23c/1flKqZ.png",
-      "genre": null,
-      "blurb": "Horror Indie-Game",
-      "sale_url": "https://itch.io/s/200276/sales-horror-games",
-      "expires": "2026-12-30T21:30:00.000Z",
-      "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "2784159",
-      "title": "ONCE UPON AN ISLAND",
-      "url": "https://bineuron.itch.io/once-upon-an-island",
-      "author": "BiNeuron",
-      "author_url": "https://bineuron.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIxMzE0MjE4LnBuZw==/315x250%23c/KTKvBK.png",
-      "genre": null,
-      "blurb": "HORROR INDIE-GAME",
-      "sale_url": "https://itch.io/s/200276/sales-horror-games",
-      "expires": "2026-12-30T21:30:00.000Z",
-      "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "2776568",
-      "title": "Text Trivia Pro - Casual Brain Quiz Game",
-      "url": "https://ahsanmakesgames.itch.io/text-trivia-pro",
-      "author": "Ahsan Makes Games",
-      "author_url": "https://ahsanmakesgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMzYwMzExLmpwZw==/315x250%23c/s9BSjB.jpg",
-      "genre": "Educational",
-      "blurb": "A fun yet challenging trivia game.",
-      "sale_url": "https://itch.io/s/242438/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2740827",
-      "title": "Żmij Wyvern",
-      "url": "https://soowekgames.itch.io/mij-wyvern",
-      "author": "SoowekGames",
-      "author_url": "https://soowekgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE2MzUyOTYyLnBuZw==/315x250%23c/Hx29vi.png",
-      "genre": "Adventure",
-      "blurb": "Discover story of Czersk's wyvern",
-      "sale_url": "https://itch.io/s/233892/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2722462",
-      "title": "The Dreadful Journey 2 Game & Ebook",
-      "url": "https://my-hauger.itch.io/the-dreadful-journey-2",
-      "author": "M.Y. Hauger",
-      "author_url": "https://my-hauger.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE2MjMzODM4LmpwZw==/315x250%23c/VA17Ku.jpg",
-      "genre": "Visual Novel",
-      "blurb": "A sequel to The Dreadful Journey",
-      "sale_url": "https://itch.io/s/218613/holiday-sale",
-      "expires": "2027-01-17T08:00:00.000Z",
-      "expires_raw": "2027-01-17T08:00:00Z"
-    },
-    {
-      "id": "2722217",
-      "title": "First or Second",
-      "url": "https://bineuron.itch.io/first-or-second",
-      "author": "BiNeuron",
-      "author_url": "https://bineuron.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE2MjMyMTM2LnBuZw==/315x250%23c/ByyZuq.png",
-      "genre": "Simulation",
-      "blurb": "Horror Indie-Game",
-      "sale_url": "https://itch.io/s/200276/sales-horror-games",
-      "expires": "2026-12-30T21:30:00.000Z",
-      "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "2704961",
-      "title": "BLACKMAN IN THE DARK",
-      "url": "https://bineuron.itch.io/blackman-in-the-dark",
-      "author": "BiNeuron",
-      "author_url": "https://bineuron.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIxMzE0MDkzLnBuZw==/315x250%23c/fUKqvF.png",
-      "genre": null,
-      "blurb": "HORROR SHORT GAME",
-      "sale_url": "https://itch.io/s/200276/sales-horror-games",
-      "expires": "2026-12-30T21:30:00.000Z",
-      "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "2680770",
-      "title": "Cherophobia",
-      "url": "https://worsteventgames.itch.io/cherophobia",
-      "author": "Worst Event Games",
-      "author_url": "https://worsteventgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE1OTgwMjk2LmpwZw==/315x250%23c/OIQ5Ad.jpg",
-      "genre": "Adventure",
-      "blurb": "​You find yourself stranded in a forest after your car breaks down.",
-      "sale_url": "https://itch.io/s/229700/dog-ate-fund-raising",
-      "expires": "2026-12-25T14:19:00.000Z",
-      "expires_raw": "2026-12-25T14:19:00Z"
     }
   ]
 }

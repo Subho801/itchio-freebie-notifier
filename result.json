@@ -1,10 +1,36 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-20T23:28:28.456Z",
+  "scraped_at": "2026-12-21T02:27:54.891Z",
   "pages_scraped": 200,
-  "total_found": 320,
+  "total_found": 323,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5506038",
+      "title": "Snow Plowers",
+      "url": "https://kjgamesstudio.itch.io/snow-plowers",
+      "author": "KJ Games",
+      "author_url": "https://kjgamesstudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0Mzc4NzY1LnBuZw==/315x250%23c/QJBiMH.png",
+      "genre": "Simulation",
+      "blurb": "Clear the streets",
+      "sale_url": "https://itch.io/s/244943/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5687617",
+      "title": "Class of '26: We're So Cooked",
+      "url": "https://rushplayofficial.itch.io/class-of-26-were-so-cooked",
+      "author": "RushPlay",
+      "author_url": "https://rushplayofficial.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0Mzc4MzUyLnBuZw==/315x250%23c/rJPHty.png",
+      "genre": "Visual Novel",
+      "blurb": "Your future is bright. Unfortunately, that's because it's on fire.",
+      "sale_url": "https://itch.io/s/244940/free-game-launch-week-sale",
+      "expires": "2027-01-03T04:59:00.000Z",
+      "expires_raw": "2027-01-03T04:59:00Z"
+    },
     {
       "id": "5684602",
       "title": "Airport Baggage Manager",
@@ -392,6 +418,32 @@
       "genre": "Shooter",
       "blurb": "A first-person extraction shooter: grab Glint, fight mercenaries and monsters, and escape the mudflow.",
       "sale_url": "https://itch.io/s/244605/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5502094",
+      "title": "MELISA",
+      "url": "https://redcap-games.itch.io/melisa",
+      "author": "Red Cap Games",
+      "author_url": "https://redcap-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MTQ2NjY3LnBuZw==/315x250%23c/IpGjZf.png",
+      "genre": "Adventure",
+      "blurb": "It's just a wax figure. Right? | Free Demo",
+      "sale_url": "https://itch.io/s/241728/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5596541",
+      "title": "Bullet Sorting",
+      "url": "https://breakday.itch.io/bullet-sorting",
+      "author": "breakday",
+      "author_url": "https://breakday.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzODIzOTQ2LnBuZw==/315x250%23c/ZIe%2BVM.png",
+      "genre": "Puzzle",
+      "blurb": "Sort bullets, fill magazines, and clear the crate in this satisfying 3D physics-based puzzle game.",
+      "sale_url": "https://itch.io/s/234714/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1887,6 +1939,19 @@
       "genre": "Action",
       "blurb": null,
       "sale_url": "https://itch.io/s/242095/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5087095",
+      "title": "Hybris: The Hundred Floors",
+      "url": "https://henergyque.itch.io/hybris-the-hundred-floors",
+      "author": "Henergyque",
+      "author_url": "https://henergyque.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwNTg0MTQ2LnBuZw==/315x250%23c/TkkZ0Q.png",
+      "genre": "Role Playing",
+      "blurb": "Climb a hundred floors of Greek myth. Every floor a fight. Every reward a choice. One life.",
+      "sale_url": "https://itch.io/s/236120/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -4136,32 +4201,6 @@
       "genre": "Adventure",
       "blurb": "Honor the soul, face the forces of hell.",
       "sale_url": "https://itch.io/s/241990/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2965381",
-      "title": "APEX PATH",
-      "url": "https://lvpusher.itch.io/apex-path",
-      "author": "LVpusher",
-      "author_url": "https://lvpusher.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxODI5NDUyLnBuZw==/315x250%23c/bBP3YK.png",
-      "genre": "Simulation",
-      "blurb": "Build a driver. Survive F2. Earn your F1 seat. Make it last.",
-      "sale_url": "https://itch.io/s/215992/early-access-launch-free-for-2-months",
-      "expires": "2027-01-04T20:37:00.000Z",
-      "expires_raw": "2027-01-04T20:37:00Z"
-    },
-    {
-      "id": "2975963",
-      "title": "FRACTURED PSYCHE (PC & Android)",
-      "url": "https://batpan-games.itch.io/fractured-psyche",
-      "author": "BATPAN GAMES",
-      "author_url": "https://batpan-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5NTE4NzUyLnBuZw==/315x250%23c/hvqTLj.png",
-      "genre": "Adventure",
-      "blurb": "Do you dare to play this psychological Horror game",
-      "sale_url": "https://itch.io/s/241994/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     }

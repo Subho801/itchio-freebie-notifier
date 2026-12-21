@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-21T02:27:54.891Z",
+  "scraped_at": "2026-12-21T09:23:21.652Z",
   "pages_scraped": 200,
-  "total_found": 323,
+  "total_found": 325,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "id": "5687617",
-      "title": "Class of '26: We're So Cooked",
+      "title": "(FREE GAME) Class of '26: We're So Cooked",
       "url": "https://rushplayofficial.itch.io/class-of-26-were-so-cooked",
       "author": "RushPlay",
       "author_url": "https://rushplayofficial.itch.io/",
@@ -430,7 +430,7 @@
       "image": "https://img.itch.zone/aW1nLzM0MTQ2NjY3LnBuZw==/315x250%23c/IpGjZf.png",
       "genre": "Adventure",
       "blurb": "It's just a wax figure. Right? | Free Demo",
-      "sale_url": "https://itch.io/s/241728/winter-sale-2026",
+      "sale_url": "https://itch.io/s/241728/help-bring-melisa-to-life-support-a-solo-developer",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -535,6 +535,32 @@
       "genre": "Adventure",
       "blurb": "un juego cozy de gatitos",
       "sale_url": "https://itch.io/s/239654/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5581561",
+      "title": "UNWELCOME",
+      "url": "https://hollowbyte-studios.itch.io/unwelcome",
+      "author": "Hollowbyte Studios",
+      "author_url": "https://hollowbyte-studios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNzAzOTU2LnBuZw==/315x250%23c/ssXwg%2B.png",
+      "genre": "Survival",
+      "blurb": "Something is wrong. Something doesn't belong. An unsettling atmosphere where the unknown lurks around every corner.",
+      "sale_url": "https://itch.io/s/245143/christmas-sale",
+      "expires": "2026-12-28T07:15:00.000Z",
+      "expires_raw": "2026-12-28T07:15:00Z"
+    },
+    {
+      "id": "5519515",
+      "title": "Half Thawed [Early Access]",
+      "url": "https://quietfrost-games-studio.itch.io/half-thawed",
+      "author": "Chaitany Builds",
+      "author_url": "https://quietfrost-games-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzNjY4ODk3LnBuZw==/315x250%23c/LbucLA.png",
+      "genre": "Survival",
+      "blurb": "Thaw the survivors. Burn the ones that aren't.",
+      "sale_url": "https://itch.io/s/232887/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1683,15 +1709,15 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5202274",
-      "title": "Nordion Life: a Second Dimension of Science",
-      "url": "https://doubleint-software.itch.io/nordion-life-a-second-dimension-of-science",
-      "author": "DoubleInt Software",
-      "author_url": "https://doubleint-software.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNDAyMTgwLnBuZw==/315x250%23c/JB0Jmo.png",
+      "id": "5188658",
+      "title": "Scavenger Girl Simlator",
+      "url": "https://sawara-mayagame.itch.io/scavenger-girl-simlator",
+      "author": "sAwAra",
+      "author_url": "https://sawara-mayagame.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMTM3Nzg5LmdpZg==/315x250%23c/ZKkbJ%2F.gif",
       "genre": "Simulation",
-      "blurb": "Voxel life sim with 118 elements, flight, horses and a war",
-      "sale_url": "https://itch.io/s/232382/nordion-lights",
+      "blurb": "Looter Management Sim with Girl",
+      "sale_url": "https://itch.io/s/245139/scavenge-for-half-price",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },

@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-21T19:21:22.583Z",
+  "scraped_at": "2026-12-22T01:35:12.616Z",
   "pages_scraped": 200,
-  "total_found": 344,
+  "total_found": 345,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -1522,9 +1522,9 @@
       "image": "https://img.itch.zone/aW1nLzMzMTY5Mjc4LnBuZw==/315x250%23c/VeQEfU.png",
       "genre": "Strategy",
       "blurb": "Run a country in a World that is doomed to Eternal Struggle. An organically simulated open-source grand strategy game.",
-      "sale_url": "https://itch.io/s/235031/deal-or-force-giveaway-continuation-part-5",
-      "expires": "2026-12-21T21:00:00.000Z",
-      "expires_raw": "2026-12-21T21:00:00Z"
+      "sale_url": "https://itch.io/s/244125/deal-or-force-giveaway-continuation-part-6",
+      "expires": "2026-12-28T21:00:00.000Z",
+      "expires_raw": "2026-12-28T21:00:00Z"
     },
     {
       "id": "5299706",
@@ -1670,19 +1670,6 @@
       "expires_raw": "2026-12-11T22:55:00Z"
     },
     {
-      "id": "5256860",
-      "title": "Worldstate",
-      "url": "https://zvenyyy.itch.io/worldstate",
-      "author": "zvenyyy",
-      "author_url": "https://zvenyyy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MDM3MjkwLnBuZw==/315x250%23c/kOKB3Z.png",
-      "genre": "Strategy",
-      "blurb": "Build your nation. Grow your economy. Command your military. Conquer the world.",
-      "sale_url": "https://itch.io/s/243481/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "4393279",
       "title": "Snowpine Strangers: FREE DEMO",
       "url": "https://fenixapple.itch.io/snowpine-strangers-demo",
@@ -1798,6 +1785,32 @@
       "sale_url": "https://itch.io/s/245139/scavenge-for-half-price",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5197060",
+      "title": "Moonlit Balloon",
+      "url": "https://tansoft.itch.io/moonlit-balloon",
+      "author": "Tansoft",
+      "author_url": "https://tansoft.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMjI1NjkzLmpwZw==/315x250%23c/6qerJo.jpg",
+      "genre": "Action",
+      "blurb": "Halloween Sale -50%! Pilot a balloon through 12 towns, bomb bandits, beat 4 bosses. Now $3.49",
+      "sale_url": "https://itch.io/s/245609/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5205595",
+      "title": "Leucanthemum Eyes: Reprise",
+      "url": "https://kuraishimi.itch.io/leucanthemum-eyes-reprise",
+      "author": "Kuraishimi",
+      "author_url": "https://kuraishimi.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMTU5MTAxLnBuZw==/315x250%23c/POj5vX.png",
+      "genre": "Adventure",
+      "blurb": "Escape from the sewer complex.",
+      "sale_url": "https://itch.io/s/223211/ongoing-dreadworld-2026",
+      "expires": null,
+      "expires_raw": null
     },
     {
       "id": "5199289",

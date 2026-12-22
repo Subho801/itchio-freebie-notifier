@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-22T15:28:48.416Z",
+  "scraped_at": "2026-12-22T20:58:33.302Z",
   "pages_scraped": 200,
-  "total_found": 351,
+  "total_found": 350,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5708972",
+      "title": "Crystal Shooter",
+      "url": "https://snailatelier.itch.io/crystal-shooter",
+      "author": "Snail Atelier",
+      "author_url": "https://snailatelier.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NTE3MjIzLmdpZg==/315x250%23c/B0hzEP.gif",
+      "genre": "Shooter",
+      "blurb": "Dodge, Shoot, Survive. How High Can You Score?",
+      "sale_url": "https://itch.io/s/246424/-winter-sale-crystal-shooter-is-100-off",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5706873",
       "title": "ليزر تاج AR",
@@ -13,7 +26,7 @@
       "author_url": "https://ayham-saleh.itch.io/",
       "image": "https://img.itch.zone/aW1nLzM0NTAxNjAzLnBuZw==/315x250%23c/g4kefo.png",
       "genre": null,
-      "blurb": "ليزر تاج بالواقع المعزز بين موبايلين على نفس الواي فاي",
+      "blurb": "ليزر تاج بالواقع المعزز، من ٢ لـ ٢٥ لاعب في غرفة واحدة",
       "sale_url": "https://itch.io/s/246195/-",
       "expires": "2026-12-22T22:00:00.000Z",
       "expires_raw": "2026-12-22T22:00:00Z"
@@ -30,6 +43,45 @@
       "sale_url": "https://itch.io/s/246164/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5700348",
+      "title": "Junket",
+      "url": "https://dodo-hammer.itch.io/junket",
+      "author": "Dodo-Hammer",
+      "author_url": "https://dodo-hammer.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NTM0OTA4LnBuZw==/315x250%23c/R2E1u8.png",
+      "genre": "Adventure",
+      "blurb": "An old blue car, 100 km of road, and a friend waiting by the sea.",
+      "sale_url": "https://itch.io/s/246527/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5684331",
+      "title": "Pop the Factory",
+      "url": "https://rexvaga.itch.io/pop-the-factory",
+      "author": "RexVaga",
+      "author_url": "https://rexvaga.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MzU1ODIxLnBuZw==/315x250%23c/DN4d9r.png",
+      "genre": "Simulation",
+      "blurb": "The bubble-wrap line ran all weekend. Time to pop your way in.",
+      "sale_url": "https://itch.io/s/246314/pop-the-factory-crush-the-cans-giveaway",
+      "expires": "2026-12-29T15:48:00.000Z",
+      "expires_raw": "2026-12-29T15:48:00Z"
+    },
+    {
+      "id": "5684328",
+      "title": "Crush the Cans",
+      "url": "https://rexvaga.itch.io/crush-the-cans",
+      "author": "RexVaga",
+      "author_url": "https://rexvaga.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MzU1NTM0LnBuZw==/315x250%23c/AOORot.png",
+      "genre": "Simulation",
+      "blurb": "Clear the depot one can, one cart, and one bale at a time.",
+      "sale_url": "https://itch.io/s/246314/pop-the-factory-crush-the-cans-giveaway",
+      "expires": "2026-12-29T15:48:00.000Z",
+      "expires_raw": "2026-12-29T15:48:00Z"
     },
     {
       "id": "5690729",
@@ -167,7 +219,7 @@
       "url": "https://s0per-neko7.itch.io/leskov",
       "author": "s0per_neko7",
       "author_url": "https://s0per-neko7.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MjUzMjA5LnBuZw==/315x250%23c/Qwl8mJ.png",
+      "image": "https://img.itch.zone/aW1nLzM0NTE2MzAwLnBuZw==/315x250%23c/68nFKe.png",
       "genre": "Adventure",
       "blurb": "make your live",
       "sale_url": "https://itch.io/s/243492/winter-sale-2026",
@@ -1280,19 +1332,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5416313",
-      "title": "Logic cube",
-      "url": "https://kiwi-game333.itch.io/logic-cube",
-      "author": "Kiwi Game",
-      "author_url": "https://kiwi-game333.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNjI4MjEwLnBuZw==/315x250%23c/UxtkpI.png",
-      "genre": "Puzzle",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/224341/logic-cube",
-      "expires": "2026-12-09T06:48:00.000Z",
-      "expires_raw": "2026-12-09T06:48:00Z"
-    },
-    {
       "id": "5415156",
       "title": "Slaphouse",
       "url": "https://ningiyoo.itch.io/slaphouse",
@@ -2043,6 +2082,19 @@
       "genre": "Strategy",
       "blurb": "A grim war between ducks and geese for control of a forgotten pond.",
       "sale_url": "https://itch.io/s/232832/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5170700",
+      "title": "OFFLINE",
+      "url": "https://blobdev-g.itch.io/offline",
+      "author": "BlobDev",
+      "author_url": "https://blobdev-g.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwOTY0ODczLnBuZw==/315x250%23c/DrhzPI.png",
+      "genre": "Survival",
+      "blurb": "A survival atmospheric horror game.",
+      "sale_url": "https://itch.io/s/246391/offline-winter-sale",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -4502,71 +4554,6 @@
       "sale_url": "https://itch.io/s/232688/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3478784",
-      "title": "Road of Despair",
-      "url": "https://blackdevgames.itch.io/road-of-despair",
-      "author": "BLACKDEV GAMES",
-      "author_url": "https://blackdevgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIwNzU0MjI5LnBuZw==/315x250%23c/Ac74Oh.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/246042/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3461134",
-      "title": "The end of Childhood",
-      "url": "https://xeniaexe.itch.io/the-end-of-childhood",
-      "author": "xenia.exe",
-      "author_url": "https://xeniaexe.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIxMjA3NjcwLnBuZw==/315x250%23c/aNxiAd.png",
-      "genre": "Visual Novel",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/235551/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3458073",
-      "title": "RUSTY KNIGHT: HARDMODE",
-      "url": "https://bineuron.itch.io/rusty-knight-hardmode-pc-mobile",
-      "author": "BiNeuron",
-      "author_url": "https://bineuron.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIxMzE0MTQ5LmpwZw==/315x250%23c/rG6UMt.jpg",
-      "genre": "Platformer",
-      "blurb": "2D-PLATFORMER",
-      "sale_url": "https://itch.io/s/200276/sales-horror-games",
-      "expires": "2026-12-30T21:30:00.000Z",
-      "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "1981260",
-      "title": "Bellfall",
-      "url": "https://kyaniteheart.itch.io/bellfall",
-      "author": "Kyanite Heart",
-      "author_url": "https://kyaniteheart.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzEyNDQyMjUzLmpwZw==/315x250%23c/9a9JXT.jpg",
-      "genre": "Visual Novel",
-      "blurb": "two girls try to escape the floating city of Bellfall",
-      "sale_url": "https://itch.io/s/243515/kyeanite-heart-winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3432916",
-      "title": "Fragment",
-      "url": "https://snailspace.itch.io/fragment",
-      "author": "Snail’s Pace",
-      "author_url": "https://snailspace.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIwNDgyODEzLnBuZw==/315x250%23c/vCDi9z.png",
-      "genre": "Role Playing",
-      "blurb": "A game about healing a creative heart.",
-      "sale_url": "https://itch.io/s/225480/fragment-free-campaign-2026",
-      "expires": "2026-12-31T08:00:00.000Z",
-      "expires_raw": "2026-12-31T08:00:00Z"
     }
   ]
 }

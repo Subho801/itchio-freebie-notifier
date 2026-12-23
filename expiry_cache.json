@@ -3774,5 +3774,21 @@
   "https://itch.io/s/246391/offline-winter-sale": {
     "raw": "2027-01-05T18:00:00Z",
     "iso": "2027-01-05T18:00:00.000Z"
+  },
+  "https://itch.io/s/233747/athanode-winter-sale-2026": {
+    "raw": "2027-01-08T18:00:00Z",
+    "iso": "2027-01-08T18:00:00.000Z"
+  },
+  "https://itch.io/s/244107/deadzone-lauch-sale": {
+    "raw": "2026-12-26T03:45:00Z",
+    "iso": "2026-12-26T03:45:00.000Z"
+  },
+  "https://itch.io/s/244182/fat-boy-rush-realease-sale": {
+    "raw": "2026-12-26T06:55:00Z",
+    "iso": "2026-12-26T06:55:00.000Z"
+  },
+  "https://itch.io/s/244598/new-year": {
+    "raw": "2026-12-27T21:00:00Z",
+    "iso": "2026-12-27T21:00:00.000Z"
   }
 }

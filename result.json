@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-23T14:50:41.745Z",
+  "scraped_at": "2026-12-23T20:17:27.546Z",
   "pages_scraped": 200,
-  "total_found": 345,
+  "total_found": 343,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -108,6 +108,19 @@
       "sale_url": "https://itch.io/s/246314/pop-the-factory-crush-the-cans-giveaway",
       "expires": "2026-12-29T15:48:00.000Z",
       "expires_raw": "2026-12-29T15:48:00Z"
+    },
+    {
+      "id": "5693491",
+      "title": "Million Mushrooms",
+      "url": "https://oncedev-studio.itch.io/million-mushrooms",
+      "author": "OnceDev Studio",
+      "author_url": "https://oncedev-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NDE0MzIwLmpwZw==/315x250%23c/oZGGbE.jpg",
+      "genre": "Simulation",
+      "blurb": "Pick One, Reach A Million",
+      "sale_url": "https://itch.io/s/247308/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5690729",
@@ -443,9 +456,9 @@
       "image": "https://img.itch.zone/aW1nLzM0MTEyMDI4LnBuZw==/315x250%23c/OUY4nl.png",
       "genre": "Adventure",
       "blurb": null,
-      "sale_url": "https://itch.io/s/239591/winter-sale-2026",
-      "expires": "2026-12-23T18:14:00.000Z",
-      "expires_raw": "2026-12-23T18:14:00Z"
+      "sale_url": "https://itch.io/s/239806/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5531918",
@@ -557,7 +570,7 @@
       "url": "https://adsl468314-prog.itch.io/sky-girls-diner-pc",
       "author": "adsl468314-prog",
       "author_url": "https://adsl468314-prog.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTY5OTI5LnBuZw==/315x250%23c/Osc0dm.png",
+      "image": "https://img.itch.zone/aW1nLzM0NjM1MDcyLnBuZw==/315x250%23c/5RP%2FaE.png",
       "genre": "Simulation",
       "blurb": "Run a riverside food stall, fight shoppers in card battles, date five girls. 20 hours.",
       "sale_url": "https://itch.io/s/235724/free-for-a-limited-time-",
@@ -717,6 +730,19 @@
       "genre": "Adventure",
       "blurb": "un juego cozy de gatitos",
       "sale_url": "https://itch.io/s/239654/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5585196",
+      "title": "L7-MDH",
+      "url": "https://loweswer.itch.io/l7-mdh",
+      "author": "studio RAMZUR",
+      "author_url": "https://loweswer.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzODY5MDU2LnBuZw==/315x250%23c/L5OREQ.png",
+      "genre": "Simulation",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/247253/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1683,6 +1709,19 @@
       "expires_raw": "2026-12-27T00:15:00Z"
     },
     {
+      "id": "5327862",
+      "title": "TripodDawn",
+      "url": "https://loweswer.itch.io/tripoddawn",
+      "author": "studio RAMZUR",
+      "author_url": "https://loweswer.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDE5ODQzLnBuZw==/315x250%23c/525uIa.png",
+      "genre": "Action",
+      "blurb": "A neon top-down arena shooter — survive escalating waves, fight bosses every 5 waves, and dash with i-frames.",
+      "sale_url": "https://itch.io/s/247253/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5318752",
       "title": "Crumbzina",
       "url": "https://crumbzina.itch.io/crumbzina",
@@ -2263,7 +2302,7 @@
       "image": "https://img.itch.zone/aW1nLzMwODY3MzEzLnBuZw==/315x250%23c/TnBSCl.png",
       "genre": "Adventure",
       "blurb": "\"The deeper you explore, the more they remember.\"",
-      "sale_url": "https://itch.io/s/243939/winter-sale-2026",
+      "sale_url": "https://itch.io/s/247308/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -3202,19 +3241,6 @@
       "sale_url": "https://itch.io/s/227277/winter-sales",
       "expires": "2027-01-01T08:00:00.000Z",
       "expires_raw": "2027-01-01T08:00:00Z"
-    },
-    {
-      "id": "4686020",
-      "title": "Immaginification",
-      "url": "https://theeagle-games.itch.io/immaginification",
-      "author": "TheEagle Games",
-      "author_url": "https://theeagle-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3OTM4MTg4LnBuZw==/315x250%23c/3lLJML.png",
-      "genre": "Platformer",
-      "blurb": "Who doesn't love hand drawings? Everyone loves th- wait...you don't like them!?",
-      "sale_url": "https://itch.io/s/207885/immaginification",
-      "expires": "2026-12-23T18:00:00.000Z",
-      "expires_raw": "2026-12-23T18:00:00Z"
     },
     {
       "id": "4682219",
@@ -4437,58 +4463,6 @@
       "sale_url": "https://itch.io/s/236271/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3300092",
-      "title": "Phantomware 0",
-      "url": "https://eiryudev.itch.io/phantomware",
-      "author": "Eiryu",
-      "author_url": "https://eiryudev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzE5ODgwODU3LmdpZg==/315x250%23c/TRv94H.gif",
-      "genre": "Adventure",
-      "blurb": "Phantomware is a psycho-thriller where a mysterious virus traps you in a digital nightmare that bleeds into reality.",
-      "sale_url": "https://itch.io/s/153767/lumimoth-itchio-sale",
-      "expires": "2026-11-27T18:29:00.000Z",
-      "expires_raw": "2026-11-27T18:29:00Z"
-    },
-    {
-      "id": "3683740",
-      "title": "Thunder Defenders Star Heroes",
-      "url": "https://greygames1000.itch.io/thunder-defenders-star-heroes",
-      "author": "Grey Games",
-      "author_url": "https://greygames1000.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIxOTE3ODc5LnBuZw==/315x250%23c/Dnvl65.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/243035/thunder-defenders-100-free-",
-      "expires": "2026-12-25T23:52:00.000Z",
-      "expires_raw": "2026-12-25T23:52:00Z"
-    },
-    {
-      "id": "3676729",
-      "title": "The Wolfman",
-      "url": "https://thelonegamedev.itch.io/the-wolfman",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3Mzc1NDk1LmdpZg==/315x250%23c/oFYf7T.gif",
-      "genre": null,
-      "blurb": "He always sees you",
-      "sale_url": "https://itch.io/s/179994/horror-game-bundle",
-      "expires": "2026-12-24T22:43:00.000Z",
-      "expires_raw": "2026-12-24T22:43:00Z"
-    },
-    {
-      "id": "3668942",
-      "title": "The Cave’s Secrets",
-      "url": "https://thelonegamedev.itch.io/the-caves-secrets",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1Mjk5NTgyLmdpZg==/315x250%23c/pQo0i3.gif",
-      "genre": null,
-      "blurb": "Stop before its to late",
-      "sale_url": "https://itch.io/s/179994/horror-game-bundle",
-      "expires": "2026-12-24T22:43:00.000Z",
-      "expires_raw": "2026-12-24T22:43:00Z"
     }
   ]
 }

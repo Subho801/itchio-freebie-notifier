@@ -1,10 +1,36 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-23T20:17:27.546Z",
+  "scraped_at": "2026-12-24T00:26:49.447Z",
   "pages_scraped": 200,
-  "total_found": 343,
+  "total_found": 337,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5727500",
+      "title": "Arenaline",
+      "url": "https://kikinndev.itch.io/arenaline",
+      "author": "KikinnDev",
+      "author_url": "https://kikinndev.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjQ5NjM5LnBuZw==/315x250%23c/bxUEsF.png",
+      "genre": "Strategy",
+      "blurb": "You're running on pure adrenaline.",
+      "sale_url": "https://itch.io/s/247434/arenaline",
+      "expires": "2027-01-03T23:00:00.000Z",
+      "expires_raw": "2027-01-03T23:00:00Z"
+    },
+    {
+      "id": "5723094",
+      "title": "FLY HIGH — Competitive Anime Volleyball",
+      "url": "https://canorus999.itch.io/fly-high-competitive-anime-volleyball",
+      "author": "Black Garden Game Studio",
+      "author_url": "https://canorus999.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjE5NjIzLnBuZw==/315x250%23c/HSQ%2Ft2.png",
+      "genre": "Sports",
+      "blurb": "First version playable now: anime volleyball — spike, block and dive in 6v6 indoor, 2v2 beach and ranked matches.",
+      "sale_url": "https://itch.io/s/247427/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "4169047",
       "title": "That Christmas Night",
@@ -1291,19 +1317,6 @@
       "sale_url": "https://itch.io/s/240801/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5455571",
-      "title": "¡Gallinas a la Fuga!",
-      "url": "https://kaluca-games.itch.io/gallinas-a-la-fuga",
-      "author": "Kaluca Games",
-      "author_url": "https://kaluca-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyODgyMDk5LmpwZw==/315x250%23c/WBYx8h.jpg",
-      "genre": "Action",
-      "blurb": "Escóndete entre las gallinas o atrápalas a todas · Hide among the hens or catch them all",
-      "sale_url": "https://itch.io/s/243229/juego-completo-gratis-claim-the-full-game-free",
-      "expires": "2026-12-28T04:59:00.000Z",
-      "expires_raw": "2026-12-28T04:59:00Z"
     },
     {
       "id": "5455175",
@@ -3126,6 +3139,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "3748143",
+      "title": "The Lost Apartment",
+      "url": "https://sdevscares.itch.io/the-lost-apartment",
+      "author": "SDevScares",
+      "author_url": "https://sdevscares.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png",
+      "genre": "Adventure",
+      "blurb": "Photo-Realistic Bodycam Horror Game In An Apartment.",
+      "sale_url": "https://itch.io/s/232470/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "4734047",
       "title": "the gas station shift",
       "url": "https://alex-creator.itch.io/the-gas-station-shift67",
@@ -3148,19 +3174,6 @@
       "genre": "Action",
       "blurb": null,
       "sale_url": "https://itch.io/s/243305/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4727325",
-      "title": "Kapi Online",
-      "url": "https://otaviokmkm.itch.io/kapi-online",
-      "author": "otaviokmkm",
-      "author_url": "https://otaviokmkm.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MDczNjUyLnBuZw==/315x250%23c/Qqdw6j.png",
-      "genre": "Action",
-      "blurb": "2DMMORPG",
-      "sale_url": "https://itch.io/s/239874/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -3293,19 +3306,6 @@
       "sale_url": "https://itch.io/s/240174/mando37-winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4657077",
-      "title": "Terminal X",
-      "url": "https://sossinaydev.itch.io/terminal-x",
-      "author": "sossinayDev",
-      "author_url": "https://sossinaydev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MzU3Nzc2LnBuZw==/315x250%23c/yfAujb.png",
-      "genre": "Simulation",
-      "blurb": "A nice little spaceport simulation",
-      "sale_url": "https://itch.io/s/244736/terminal-x-early-bird",
-      "expires": "2026-12-23T23:00:00.000Z",
-      "expires_raw": "2026-12-23T23:00:00Z"
     },
     {
       "id": "4331854",
@@ -4383,84 +4383,6 @@
       "genre": "Platformer",
       "blurb": "A 2d platformer where you are a brave skeleton trying to find your way out of the dark black hole you fell into.",
       "sale_url": "https://itch.io/s/240868/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3765569",
-      "title": "Burnt",
-      "url": "https://sleepycatstudio.itch.io/burnt",
-      "author": "SleepyCatStudio",
-      "author_url": "https://sleepycatstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyNDYzNTk0LnBuZw==/315x250%23c/bmFhXb.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/228886/black-friday-2026",
-      "expires": "2026-12-17T21:59:00.000Z",
-      "expires_raw": "2026-12-17T21:59:00Z"
-    },
-    {
-      "id": "3765475",
-      "title": "the xythorite protocol dev mode",
-      "url": "https://nyxline-interactive.itch.io/test",
-      "author": "Nyxline Interactive",
-      "author_url": "https://nyxline-interactive.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyNDEzMDAxLnBuZw==/315x250%23c/W7QZJN.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/241088/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "2090471",
-      "title": "Courting Death",
-      "url": "https://jennahveer.itch.io/courting-death",
-      "author": "jennahveer",
-      "author_url": "https://jennahveer.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIzMDc0MDE2LmpwZw==/315x250%23c/Co0cMq.jpg",
-      "genre": "Visual Novel",
-      "blurb": "Dating while Doomed by the Narrative",
-      "sale_url": "https://itch.io/s/239411/winter-promotion-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3732247",
-      "title": "tiny boatball!",
-      "url": "https://sacemakesgame.itch.io/tiny-boatball",
-      "author": "SaceMakesGame",
-      "author_url": "https://sacemakesgame.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyMjc1MDEwLnBuZw==/315x250%23c/PouQJU.png",
-      "genre": "Sports",
-      "blurb": "aquarium football!! 🚣⚽",
-      "sale_url": "https://itch.io/s/236715/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3703391",
-      "title": "Devil's Gamble",
-      "url": "https://feuercoiler.itch.io/devils-gamble",
-      "author": "FeuerCoiler",
-      "author_url": "https://feuercoiler.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyMTM2NzU3LnBuZw==/315x250%23c/G%2FLxce.png",
-      "genre": "Puzzle",
-      "blurb": "small puzzle game with psychological horror elements",
-      "sale_url": "https://itch.io/s/235496/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3688330",
-      "title": "TAUPITO",
-      "url": "https://umanlutin.itch.io/taupito",
-      "author": "UManLutin",
-      "author_url": "https://umanlutin.itch.io/",
-      "image": null,
-      "genre": "Adventure",
-      "blurb": "Une aventure Taupesque",
-      "sale_url": "https://itch.io/s/236271/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     }

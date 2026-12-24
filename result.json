@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-24T14:20:07.148Z",
+  "scraped_at": "2026-12-24T20:02:14.642Z",
   "pages_scraped": 200,
-  "total_found": 333,
+  "total_found": 332,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5741178",
+      "title": "The Sublevel",
+      "url": "https://evilogre.itch.io/the-sublevel",
+      "author": "evilogre",
+      "author_url": "https://evilogre.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NzQ3MTk3LnBuZw==/315x250%23c/tvqEG0.png",
+      "genre": "Survival",
+      "blurb": "Gather soul fragments, dodge falling cages and hide from a walking TV in two chapters of pixel art survival horror.",
+      "sale_url": "https://itch.io/s/248177/merry-christmas",
+      "expires": "2027-01-01T19:31:00.000Z",
+      "expires_raw": "2027-01-01T19:31:00Z"
+    },
     {
       "id": "5736236",
       "title": "Realistic Car Simulator",
@@ -80,6 +93,19 @@
       "genre": "Platformer",
       "blurb": null,
       "sale_url": "https://itch.io/s/247783/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5723751",
+      "title": "Cursed Stream",
+      "url": "https://rashedfr.itch.io/cursed-stream",
+      "author": "rash",
+      "author_url": "https://rashedfr.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjIzMzUxLnBuZw==/315x250%23c/KQimXW.png",
+      "genre": null,
+      "blurb": "a normal streamer living in a abnormal house",
+      "sale_url": "https://itch.io/s/248150/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -171,19 +197,6 @@
       "genre": "Simulation",
       "blurb": "Run a cozy seaside bakery, invent your own pastries and watch regulars come back for their favorites.",
       "sale_url": "https://itch.io/s/246164/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5700348",
-      "title": "Junket",
-      "url": "https://dodo-hammer.itch.io/junket",
-      "author": "Sush",
-      "author_url": "https://dodo-hammer.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NTM0OTA4LnBuZw==/315x250%23c/R2E1u8.png",
-      "genre": "Adventure",
-      "blurb": "An old blue car, 100 km of road, and a friend waiting by the sea.",
-      "sale_url": "https://itch.io/s/246527/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1353,9 +1366,9 @@
       "image": "https://img.itch.zone/aW1nLzMyOTc3MjY4LnBuZw==/315x250%23c/0ndv1L.png",
       "genre": "Role Playing",
       "blurb": "A dark pixel-art RPG where every choice has consequences, and not every ending is truly the end.",
-      "sale_url": "https://itch.io/s/227497/black-friday-2026",
-      "expires": "2026-12-24T18:00:00.000Z",
-      "expires_raw": "2026-12-24T18:00:00Z"
+      "sale_url": "https://itch.io/s/243351/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5466688",
@@ -1402,7 +1415,7 @@
       "url": "https://ros-studio.itch.io/legend-of-the-cave",
       "author": "ROS studio",
       "author_url": "https://ros-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyOTE2MDg4LnBuZw==/315x250%23c/qPc2Sk.png",
+      "image": "https://img.itch.zone/aW1nLzM0NzQ0MTMzLnBuZw==/315x250%23c/LVhxcG.png",
       "genre": "Puzzle",
       "blurb": "A cave-painting adventure. Solve puzzles, fight  and uncover hidden paths on your way to daylight.",
       "sale_url": "https://itch.io/s/243526/winter-sale-2026",
@@ -1655,6 +1668,19 @@
       "sale_url": "https://itch.io/s/243507/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5026054",
+      "title": "Boom and Block",
+      "url": "https://archer-87.itch.io/boom-and-block",
+      "author": "Archer",
+      "author_url": "https://archer-87.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwMDkyOTc3LnBuZw==/315x250%23c/Jovz6l.png",
+      "genre": "Action",
+      "blurb": "Crack the grid, clear the drones, find the portal. A neon synthwave bomber with a campaign, an editor and online versus.",
+      "sale_url": "https://itch.io/s/246631/winter-sale-2026",
+      "expires": "2026-12-26T18:00:00.000Z",
+      "expires_raw": "2026-12-26T18:00:00Z"
     },
     {
       "id": "5401530",
@@ -3464,6 +3490,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "4657077",
+      "title": "Terminal X",
+      "url": "https://sossinaydev.itch.io/terminal-x",
+      "author": "sossinayDev",
+      "author_url": "https://sossinaydev.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MzU3Nzc2LnBuZw==/315x250%23c/yfAujb.png",
+      "genre": "Simulation",
+      "blurb": "A nice little spaceport simulation",
+      "sale_url": "https://itch.io/s/246865/christmas-sale",
+      "expires": "2026-12-31T23:00:00.000Z",
+      "expires_raw": "2026-12-31T23:00:00Z"
+    },
+    {
       "id": "4331854",
       "title": "MiniColonyAdventures – Build, Expand & Survive",
       "url": "https://gamebuegar.itch.io/colonyadventure",
@@ -4281,58 +4320,6 @@
       "sale_url": "https://itch.io/s/238708/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4000578",
-      "title": "Euli Beuli COLLECTION",
-      "url": "https://roega.itch.io/euli-beuli-collection",
-      "author": "ROEGA™",
-      "author_url": "https://roega.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIzODU4NDI5LnBuZw==/315x250%23c/plwNuN.png",
-      "genre": "Platformer",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/240096/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3846548",
-      "title": "Something Around",
-      "url": "https://pumpkingkitty.itch.io/something-around",
-      "author": "pumpkingkitty",
-      "author_url": "https://pumpkingkitty.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NTYxNjU3LnBuZw==/315x250%23c/1%2F4DeW.png",
-      "genre": null,
-      "blurb": "A Short Horror Experience with PSX and VHS Style",
-      "sale_url": "https://itch.io/s/161883/something-around-for-free",
-      "expires": "2030-10-15T15:19:00.000Z",
-      "expires_raw": "2030-10-15T15:19:00Z"
-    },
-    {
-      "id": "3990679",
-      "title": "Echoes of Freedom",
-      "url": "https://thelonegamedev.itch.io/echos-of-freedom",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3Mzc1MTYxLmdpZg==/315x250%23c/xs%2Fsg7.gif",
-      "genre": "Shooter",
-      "blurb": "“Hold the line. Don’t give them an inch.”",
-      "sale_url": "https://itch.io/s/185134/historical-games",
-      "expires": "2026-12-25T21:30:00.000Z",
-      "expires_raw": "2026-12-25T21:30:00Z"
-    },
-    {
-      "id": "3974217",
-      "title": "escalation X",
-      "url": "https://sokilua.itch.io/escalation",
-      "author": "IroniX studio",
-      "author_url": "https://sokilua.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNTM1NDM5LnBuZw==/315x250%23c/IBBWTl.png",
-      "genre": "Strategy",
-      "blurb": "Survive fierce battles, command your squad, and outthink the enemy in a dark world where strategy decides everything.",
-      "sale_url": "https://itch.io/s/198563/free-esclation-demo-act-1",
-      "expires": "2027-01-17T09:35:00.000Z",
-      "expires_raw": "2027-01-17T09:35:00Z"
     }
   ]
 }

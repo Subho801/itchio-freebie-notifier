@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-24T00:26:49.447Z",
+  "scraped_at": "2026-12-24T06:33:24.668Z",
   "pages_scraped": 200,
-  "total_found": 337,
+  "total_found": 341,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -69,6 +69,19 @@
       "sale_url": "https://itch.io/s/246780/early-access-launch-sale",
       "expires": "2027-01-11T04:28:00.000Z",
       "expires_raw": "2027-01-11T04:28:00Z"
+    },
+    {
+      "id": "5708939",
+      "title": "Spin Rally",
+      "url": "https://topspin-games.itch.io/spin-rally",
+      "author": "Topspin Games",
+      "author_url": "https://topspin-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjEyOTk1LnBuZw==/315x250%23c/Q7hYui.png",
+      "genre": "Sports",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/247523/help-get-spin-rally-on-steam",
+      "expires": "2027-01-11T00:00:00.000Z",
+      "expires_raw": "2027-01-11T00:00:00Z"
     },
     {
       "id": "5708972",
@@ -602,19 +615,6 @@
       "sale_url": "https://itch.io/s/235724/free-for-a-limited-time-",
       "expires": "2027-01-14T15:34:00.000Z",
       "expires_raw": "2027-01-14T15:34:00Z"
-    },
-    {
-      "id": "5601811",
-      "title": "Flawdread 98",
-      "url": "https://kuraishimi.itch.io/flawdread-98",
-      "author": "Kuraishimi",
-      "author_url": "https://kuraishimi.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTA4NDAxLnBuZw==/315x250%23c/%2B7oJul.png",
-      "genre": "Action",
-      "blurb": "Survive a horde with a Thompson.",
-      "sale_url": "https://itch.io/s/245789/flawdread-98-winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5597533",
@@ -2099,6 +2099,19 @@
       "expires_raw": null
     },
     {
+      "id": "5206087",
+      "title": "Holdnaught",
+      "url": "https://fountainfortress.itch.io/holdnaught",
+      "author": "Fountain Fortress",
+      "author_url": "https://fountainfortress.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMTkwODk2LnBuZw==/315x250%23c/DzP1Sy.png",
+      "genre": "Action",
+      "blurb": "An ambitious first-person-bludgeoner and fast-paced survival arena",
+      "sale_url": "https://itch.io/s/220485/holdnaught-the-gift-of-suffering",
+      "expires": "2026-12-30T05:59:00.000Z",
+      "expires_raw": "2026-12-30T05:59:00Z"
+    },
+    {
       "id": "5199289",
       "title": "Castle Clash",
       "url": "https://comix-studios.itch.io/castle-clash",
@@ -2108,19 +2121,6 @@
       "genre": "Adventure",
       "blurb": null,
       "sale_url": "https://itch.io/s/245346/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5199709",
-      "title": "P I N E K I N",
-      "url": "https://sacemakesgame.itch.io/pinekin",
-      "author": "SaceMakesGame",
-      "author_url": "https://sacemakesgame.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMzY2OTE2LnBuZw==/315x250%23c/6ZMYUc.png",
-      "genre": "Adventure",
-      "blurb": "a silly little adventure with some seriously tough fights 🌲🗡️",
-      "sale_url": "https://itch.io/s/236715/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -4383,6 +4383,58 @@
       "genre": "Platformer",
       "blurb": "A 2d platformer where you are a brave skeleton trying to find your way out of the dark black hole you fell into.",
       "sale_url": "https://itch.io/s/240868/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "3765569",
+      "title": "Burnt",
+      "url": "https://sleepycatstudio.itch.io/burnt",
+      "author": "SleepyCatStudio",
+      "author_url": "https://sleepycatstudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIyNDYzNTk0LnBuZw==/315x250%23c/bmFhXb.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/228886/black-friday-2026",
+      "expires": "2026-12-17T21:59:00.000Z",
+      "expires_raw": "2026-12-17T21:59:00Z"
+    },
+    {
+      "id": "3765475",
+      "title": "the xythorite protocol dev mode",
+      "url": "https://nyxline-interactive.itch.io/test",
+      "author": "Nyxline Interactive",
+      "author_url": "https://nyxline-interactive.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIyNDEzMDAxLnBuZw==/315x250%23c/W7QZJN.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/241088/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "2090471",
+      "title": "Courting Death",
+      "url": "https://jennahveer.itch.io/courting-death",
+      "author": "jennahveer",
+      "author_url": "https://jennahveer.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIzMDc0MDE2LmpwZw==/315x250%23c/Co0cMq.jpg",
+      "genre": "Visual Novel",
+      "blurb": "Dating while Doomed by the Narrative",
+      "sale_url": "https://itch.io/s/239411/winter-promotion-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "3703391",
+      "title": "Devil's Gamble",
+      "url": "https://feuercoiler.itch.io/devils-gamble",
+      "author": "FeuerCoiler",
+      "author_url": "https://feuercoiler.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzIyMTM2NzU3LnBuZw==/315x250%23c/G%2FLxce.png",
+      "genre": "Puzzle",
+      "blurb": "small puzzle game with psychological horror elements",
+      "sale_url": "https://itch.io/s/235496/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     }

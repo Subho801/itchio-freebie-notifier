@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-24T20:02:14.642Z",
+  "scraped_at": "2026-12-25T00:07:48.785Z",
   "pages_scraped": 200,
-  "total_found": 332,
+  "total_found": 329,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -149,17 +149,17 @@
       "expires_raw": "2026-12-27T10:00:00Z"
     },
     {
-      "id": "5716080",
-      "title": "CEO Survivor",
-      "url": "https://hammamb.itch.io/ceo-survivor",
-      "author": "HammamB",
-      "author_url": "https://hammamb.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NTY4Mjk3LnBuZw==/315x250%23c/eQl4kY.png",
-      "genre": "Action",
-      "blurb": "Run away from paparazzi, your angry wife, and the government while keeping your company's valuation high.",
-      "sale_url": "https://itch.io/s/246780/early-access-launch-sale",
-      "expires": "2027-01-11T04:28:00.000Z",
-      "expires_raw": "2027-01-11T04:28:00Z"
+      "id": "5712544",
+      "title": "My Christmas",
+      "url": "https://lisinszkylaci.itch.io/my-christmas",
+      "author": "LisinszkyLaci",
+      "author_url": "https://lisinszkylaci.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NTQyNTg3LnBuZw==/315x250%23c/%2BPRk3i.png",
+      "genre": "Simulation",
+      "blurb": "A cozy Christmas adventure – 24 days, a snowy little town and Hazel, your cat.",
+      "sale_url": "https://itch.io/s/246846/my-christmas-free-for-the-holidays",
+      "expires": "2026-12-26T22:59:00.000Z",
+      "expires_raw": "2026-12-26T22:59:00Z"
     },
     {
       "id": "5708939",
@@ -1878,6 +1878,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5323420",
+      "title": "Dungeon Quest",
+      "url": "https://pro2500.itch.io/dungeon-quest",
+      "author": "pro2500",
+      "author_url": "https://pro2500.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxOTkxODk0LnBuZw==/315x250%23c/CxD1g1.png",
+      "genre": "Interactive Fiction",
+      "blurb": "The website for the tracker.",
+      "sale_url": "https://itch.io/s/216986/christmas",
+      "expires": "2026-12-31T23:09:00.000Z",
+      "expires_raw": "2026-12-31T23:09:00Z"
+    },
+    {
       "id": "5318752",
       "title": "Crumbzina",
       "url": "https://crumbzina.itch.io/crumbzina",
@@ -3100,19 +3113,6 @@
       "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
-      "id": "4766348",
-      "title": "Toymakers Doll",
-      "url": "https://thelonegamedev.itch.io/toymakers-doll",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4OTEyOTI1LmdpZg==/315x250%23c/%2F659KW.gif",
-      "genre": null,
-      "blurb": "Stay alert, because the house hides more than one mystery, and not every decision leads to the same ending.",
-      "sale_url": "https://itch.io/s/179994/horror-game-bundle",
-      "expires": "2026-12-24T22:43:00.000Z",
-      "expires_raw": "2026-12-24T22:43:00Z"
-    },
-    {
       "id": "4650396",
       "title": "DIRE ECHO",
       "url": "https://truegamesstudio.itch.io/dire-echo",
@@ -3589,9 +3589,9 @@
       "image": "https://img.itch.zone/aW1nLzMxMjU4MDUxLmdpZg==/315x250%23c/PwGKuS.gif",
       "genre": "Simulation",
       "blurb": "You entered the simulation. It didn’t let you leave.",
-      "sale_url": "https://itch.io/s/215502/last-friday-full-release-sale",
-      "expires": "2026-11-18T22:59:00.000Z",
-      "expires_raw": "2026-11-18T22:59:00Z"
+      "sale_url": "https://itch.io/s/233360/last-friday-winter-sale",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "4554926",
@@ -3631,19 +3631,6 @@
       "sale_url": "https://itch.io/s/234751/wakiantechs-christmas-gift-to-you",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4525257",
-      "title": "Buzzed & Brainless",
-      "url": "https://thelonegamedev.itch.io/alchol-is-free",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3Mzc1NjkxLmdpZg==/315x250%23c/kgR6AB.gif",
-      "genre": "Survival",
-      "blurb": "A new virus has emerged you have to face it with a gun and a bottle",
-      "sale_url": "https://itch.io/s/179994/horror-game-bundle",
-      "expires": "2026-12-24T22:43:00.000Z",
-      "expires_raw": "2026-12-24T22:43:00Z"
     },
     {
       "id": "4463439",
@@ -3761,19 +3748,6 @@
       "sale_url": "https://itch.io/s/179797/claim-collection-2026",
       "expires": "2027-01-15T07:00:00.000Z",
       "expires_raw": "2027-01-15T07:00:00Z"
-    },
-    {
-      "id": "4407428",
-      "title": "Rat Life",
-      "url": "https://thelonegamedev.itch.io/rat-life",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2MjY1NTYxLnBuZw==/315x250%23c/To%2BdVo.png",
-      "genre": "Platformer",
-      "blurb": "​You are a hungry, hungry rat! Collect all the breadcrumbs to fill your belly.",
-      "sale_url": "https://itch.io/s/179994/horror-game-bundle",
-      "expires": "2026-12-24T22:43:00.000Z",
-      "expires_raw": "2026-12-24T22:43:00Z"
     },
     {
       "id": "4405770",
@@ -4073,19 +4047,6 @@
       "sale_url": "https://itch.io/s/179271/silent-still-3-prologue-100-off-for-280-years",
       "expires": "2306-06-28T11:05:00.000Z",
       "expires_raw": "2306-06-28T11:05:00Z"
-    },
-    {
-      "id": "4227332",
-      "title": "Mine Cleaners",
-      "url": "https://thelonegamedev.itch.io/mine-cleaners",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3Mzc1NTg0LmdpZg==/315x250%23c/kYtk4L.gif",
-      "genre": "Survival",
-      "blurb": "Clean the field",
-      "sale_url": "https://itch.io/s/179994/horror-game-bundle",
-      "expires": "2026-12-24T22:43:00.000Z",
-      "expires_raw": "2026-12-24T22:43:00Z"
     },
     {
       "id": "4176905",

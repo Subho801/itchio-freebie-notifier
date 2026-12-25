@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-25T19:05:17.259Z",
+  "scraped_at": "2026-12-25T23:25:11.724Z",
   "pages_scraped": 200,
-  "total_found": 319,
+  "total_found": 315,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -539,19 +539,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5642752",
-      "title": "Chrome Knuckle",
-      "url": "https://mikeyoflegend.itch.io/chrome-knuckle",
-      "author": "MikeyofLegend",
-      "author_url": "https://mikeyoflegend.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MDkzMzgwLnBuZw==/315x250%23c/2eTy6u.png",
-      "genre": "Fighting",
-      "blurb": "A 2D arcade fighting game with big, breakable robot arms. Fight your way from the scrapyard to prime time TV.",
-      "sale_url": "https://itch.io/s/233485/100-off-sass-arcade-prototype-bundle",
-      "expires": "2026-12-31T18:00:00.000Z",
-      "expires_raw": "2026-12-31T18:00:00Z"
-    },
-    {
       "id": "5635383",
       "title": "PexiePets",
       "url": "https://zerowatts.itch.io/pexiepets",
@@ -589,19 +576,6 @@
       "sale_url": "https://itch.io/s/239806/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5632996",
-      "title": "Operation Overkill: Grenades of Liberty",
-      "url": "https://mikeyoflegend.itch.io/operation-overkill-grenades-of-liberty",
-      "author": "MikeyofLegend",
-      "author_url": "https://mikeyoflegend.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MDQ1ODQyLnBuZw==/315x250%23c/NObVIH.png",
-      "genre": "Strategy",
-      "blurb": "A real-time strategy game set in a World War 2 that has gone completely off the rails.",
-      "sale_url": "https://itch.io/s/233485/100-off-sass-arcade-prototype-bundle",
-      "expires": "2026-12-31T18:00:00.000Z",
-      "expires_raw": "2026-12-31T18:00:00Z"
     },
     {
       "id": "5531918",
@@ -1033,19 +1007,6 @@
       "expires_raw": "2026-12-31T22:59:00Z"
     },
     {
-      "id": "5543854",
-      "title": "Slipstream Relay",
-      "url": "https://rexvaga.itch.io/slipstream-relay",
-      "author": "RexVaga",
-      "author_url": "https://rexvaga.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTk0MDM1LmpwZw==/315x250%23c/NGcV7b.jpg",
-      "genre": "Racing",
-      "blurb": "First-person drone time trials through boathouses, freight yards, and canyons.",
-      "sale_url": "https://itch.io/s/242887/slipstream-relay-holiday-giveaway",
-      "expires": "2026-12-25T20:22:00.000Z",
-      "expires_raw": "2026-12-25T20:22:00Z"
-    },
-    {
       "id": "5538950",
       "title": "BrainDead Wrestling",
       "url": "https://braindeadgames.itch.io/braindead-wrestling",
@@ -1163,6 +1124,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5513112",
+      "title": "You Better Watch Out!",
+      "url": "https://mystictomomochi.itch.io/you-better-watch-out",
+      "author": "mystictomomochi",
+      "author_url": "https://mystictomomochi.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzODUzOTcwLnBuZw==/315x250%23c/YPHjNR.png",
+      "genre": "Shooter",
+      "blurb": "A short Christmas themed FPS tower defence game.",
+      "sale_url": "https://itch.io/s/248972/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5439094",
       "title": "Astra Legends",
       "url": "https://comix-studios.itch.io/astra-legends",
@@ -1187,19 +1161,6 @@
       "sale_url": "https://itch.io/s/229418/k-kampanyas-snrl-sre-cretsiz",
       "expires": "2026-12-31T20:59:00.000Z",
       "expires_raw": "2026-12-31T20:59:00Z"
-    },
-    {
-      "id": "5494342",
-      "title": "Blank Relish 2",
-      "url": "https://keyrif.itch.io/blankrelish2",
-      "author": "Keyrif",
-      "author_url": "https://keyrif.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMjI5Nzk5LnBuZw==/315x250%23c/5IWm4V.png",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/229404/blank-relish-2",
-      "expires": "2026-12-25T22:32:00.000Z",
-      "expires_raw": "2026-12-25T22:32:00Z"
     },
     {
       "id": "5508215",
@@ -2437,19 +2398,6 @@
       "expires_raw": "2027-01-05T21:00:00Z"
     },
     {
-      "id": "5161604",
-      "title": "Seventy Steps",
-      "url": "https://digitaldro.itch.io/seventy-steps",
-      "author": "Digital Dro",
-      "author_url": "https://digitaldro.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NzkyMTM0LmdpZg==/315x250%23c/ajtGFh.gif",
-      "genre": "Role Playing",
-      "blurb": "Lovecraftian open-world soulslike in retro 3D. 47 bosses, local co-op, and a mind you can lose. Free demo.",
-      "sale_url": "https://itch.io/s/248444/seventy-steps-20-is-out-",
-      "expires": "2026-12-31T23:00:00.000Z",
-      "expires_raw": "2026-12-31T23:00:00Z"
-    },
-    {
       "id": "5156062",
       "title": "The Walls Remember",
       "url": "https://oncedev-studio.itch.io/the-walls-remembre",
@@ -2669,19 +2617,6 @@
       "sale_url": "https://itch.io/s/171242/rose-and-cross",
       "expires": "2026-12-31T15:18:00.000Z",
       "expires_raw": "2026-12-31T15:18:00Z"
-    },
-    {
-      "id": "5081731",
-      "title": "The Civilization Beneath",
-      "url": "https://thelonegamedev.itch.io/the-civilization-beneath",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNDYzNTc1LmdpZg==/315x250%23c/S4x0es.gif",
-      "genre": "Educational",
-      "blurb": "Journey to a coastal Minoan settlement , where life continues beneath the shadow of a magnificent palace.",
-      "sale_url": "https://itch.io/s/185134/historical-games",
-      "expires": "2026-12-25T21:30:00.000Z",
-      "expires_raw": "2026-12-25T21:30:00Z"
     },
     {
       "id": "5053439",
@@ -3126,6 +3061,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "4810132",
+      "title": "DCFM: International Football Edition",
+      "url": "https://digitalcrypt.itch.io/dcfm-ife",
+      "author": "Digital Crypt",
+      "author_url": "https://digitalcrypt.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4Njg2OTczLnBuZw==/315x250%23c/kuuKTu.png",
+      "genre": "Sports",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/248919/winter-sale-2026",
+      "expires": "2026-12-26T00:00:00.000Z",
+      "expires_raw": "2026-12-26T00:00:00Z"
+    },
+    {
       "id": "4805293",
       "title": "Little Hands Heavy Things",
       "url": "https://lunor-studios.itch.io/little-handsheavy-things",
@@ -3174,6 +3122,19 @@
       "genre": "Rhythm",
       "blurb": "an rhythm game",
       "sale_url": "https://itch.io/s/244851/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "4767418",
+      "title": "King of The Moon",
+      "url": "https://ash-dragon-studios.itch.io/king-of-the-moon",
+      "author": "Ash Dragon Studios",
+      "author_url": "https://ash-dragon-studios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4NDI1NDAwLnBuZw==/315x250%23c/yV0R3k.png",
+      "genre": "Platformer",
+      "blurb": "A bite-sized game about a soda can jumping to the Moon.",
+      "sale_url": "https://itch.io/s/248977/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -3904,19 +3865,6 @@
       "sale_url": "https://itch.io/s/234149/hellbound-winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4323765",
-      "title": "WW1 Demo",
-      "url": "https://thelonegamedev.itch.io/ww1-demo",
-      "author": "TheLoneGameDev",
-      "author_url": "https://thelonegamedev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3Mzc2NDE2LmdpZg==/315x250%23c/pSSkME.gif",
-      "genre": "Role Playing",
-      "blurb": "A short atmospheric horror demo set on the Western Front of World War I.",
-      "sale_url": "https://itch.io/s/185134/historical-games",
-      "expires": "2026-12-25T21:30:00.000Z",
-      "expires_raw": "2026-12-25T21:30:00Z"
     },
     {
       "id": "3951915",

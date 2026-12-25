@@ -1,10 +1,62 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-25T05:49:52.219Z",
+  "scraped_at": "2026-12-25T12:43:13.268Z",
   "pages_scraped": 200,
-  "total_found": 319,
+  "total_found": 323,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5645975",
+      "title": "<synth:bonfire>",
+      "url": "https://closuu.itch.io/synth-bonfire",
+      "author": "qobble",
+      "author_url": "https://closuu.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0Njc1OTM3LmdpZg==/315x250%23c/OK1P%2Bp.gif",
+      "genre": "Role Playing",
+      "blurb": "ill's adventure!",
+      "sale_url": "https://itch.io/s/248664/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5748136",
+      "title": "Capybara Bathtubs",
+      "url": "https://sarn1.itch.io/capybara-bathtubs",
+      "author": "SaRn",
+      "author_url": "https://sarn1.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0Nzk4ODY4LmpwZw==/315x250%23c/lfC8jA.jpg",
+      "genre": "Puzzle",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/248611/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5748216",
+      "title": "Apex Swell 3D",
+      "url": "https://heropro16.itch.io/apex-swell-3d",
+      "author": "Heropro16",
+      "author_url": "https://heropro16.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0ODAxODg1LnBuZw==/315x250%23c/FEDgYR.png",
+      "genre": "Sports",
+      "blurb": "Carve endless golden-hour barrels, launch off wave lips, and unlock custom boards in 3D.",
+      "sale_url": "https://itch.io/s/243688/winter-sale-2026-heropro16",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5747942",
+      "title": "Qorvathis An Umbral Isometry of the Vanishing Lattice",
+      "url": "https://loweswer.itch.io/qorvathis-an-umbral-isometry-of-the-vanishing-lattice",
+      "author": "studio RAMZUR",
+      "author_url": "https://loweswer.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0Nzk4ODEwLnBuZw==/315x250%23c/V46rsz.png",
+      "genre": "Role Playing",
+      "blurb": "An Umbral Isometry of the Vanishing Lattice",
+      "sale_url": "https://itch.io/s/248531/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5741178",
       "title": "The Sublevel",
@@ -66,7 +118,7 @@
       "image": "https://img.itch.zone/aW1nLzM0Njk5NTEzLnBuZw==/315x250%23c/bqBAHQ.png",
       "genre": "Strategy",
       "blurb": null,
-      "sale_url": "https://itch.io/s/247803/winter-sale-2026",
+      "sale_url": "https://itch.io/s/248531/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -79,7 +131,7 @@
       "image": "https://img.itch.zone/aW1nLzM0Njk5Mjc2LnBuZw==/315x250%23c/c0qIdA.png",
       "genre": "Shooter",
       "blurb": null,
-      "sale_url": "https://itch.io/s/247797/winter-sale-2026",
+      "sale_url": "https://itch.io/s/248531/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -92,7 +144,7 @@
       "image": "https://img.itch.zone/aW1nLzM0Njk1NTg0LnBuZw==/315x250%23c/rw%2FEaz.png",
       "genre": "Platformer",
       "blurb": null,
-      "sale_url": "https://itch.io/s/247783/winter-sale-2026",
+      "sale_url": "https://itch.io/s/248531/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -108,6 +160,19 @@
       "sale_url": "https://itch.io/s/248150/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5726074",
+      "title": "The Hole Pays",
+      "url": "https://bageltigistudios.itch.io/the-hole-pays",
+      "author": "Bageltigistudios",
+      "author_url": "https://bageltigistudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjQ0ODMxLnBuZw==/315x250%23c/wDwN%2Fy.png",
+      "genre": "Simulation",
+      "blurb": "Spin lucky wheels, toss your loot into the hole and get paid. A chill first-person farm game.",
+      "sale_url": "https://itch.io/s/247787/new-year-sale",
+      "expires": "2027-01-24T08:43:00.000Z",
+      "expires_raw": "2027-01-24T08:43:00Z"
     },
     {
       "id": "5723094",
@@ -435,19 +500,6 @@
       "expires_raw": "2026-12-26T16:01:00Z"
     },
     {
-      "id": "5658215",
-      "title": "Solve",
-      "url": "https://light-inspiration-studio.itch.io/solve",
-      "author": "Light Inspiration Studio",
-      "author_url": "https://light-inspiration-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MTkzMDcwLnBuZw==/315x250%23c/NGKA60.png",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/242546/1-week-sale",
-      "expires": "2026-12-25T12:00:00.000Z",
-      "expires_raw": "2026-12-25T12:00:00Z"
-    },
-    {
       "id": "5634207",
       "title": "Project Cubo",
       "url": "https://theparadoxak.itch.io/project-cubo",
@@ -587,6 +639,19 @@
       "genre": "Simulation",
       "blurb": null,
       "sale_url": "https://itch.io/s/245894/winter-launch-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5617874",
+      "title": "HADAL ECHO",
+      "url": "https://brouzb.itch.io/hadal-echo",
+      "author": "BroUzb",
+      "author_url": "https://brouzb.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTM2Njg4LnBuZw==/315x250%23c/dMDeE1.png",
+      "genre": "Action",
+      "blurb": "Hunt prey, devour ships, discover lost pirate treasures, and evolve into the most feared predator of the deep ocean.",
+      "sale_url": "https://itch.io/s/248514/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -768,7 +833,7 @@
       "image": "https://img.itch.zone/aW1nLzMzODY5MDU2LnBuZw==/315x250%23c/L5OREQ.png",
       "genre": "Simulation",
       "blurb": null,
-      "sale_url": "https://itch.io/s/247253/winter-sale-2026",
+      "sale_url": "https://itch.io/s/248531/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1314,7 +1379,7 @@
       "image": "https://img.itch.zone/aW1nLzM0NzQ0MTMzLnBuZw==/315x250%23c/LVhxcG.png",
       "genre": "Puzzle",
       "blurb": "A cave-painting adventure. Solve puzzles, fight  and uncover hidden paths on your way to daylight.",
-      "sale_url": "https://itch.io/s/243526/winter-sale-2026",
+      "sale_url": "https://itch.io/s/248511/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1730,7 +1795,7 @@
       "image": "https://img.itch.zone/aW1nLzMyMDE5ODQzLnBuZw==/315x250%23c/525uIa.png",
       "genre": "Action",
       "blurb": "A neon top-down arena shooter — survive escalating waves, fight bosses every 5 waves, and dash with i-frames.",
-      "sale_url": "https://itch.io/s/247253/winter-sale-2026",
+      "sale_url": "https://itch.io/s/248531/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1941,19 +2006,6 @@
       "sale_url": "https://itch.io/s/217064/ward-09-the-last-patient-is-free-for-winter",
       "expires": "2026-12-31T18:29:00.000Z",
       "expires_raw": "2026-12-31T18:29:00Z"
-    },
-    {
-      "id": "5263487",
-      "title": "Baba",
-      "url": "https://light-inspiration-studio.itch.io/baba",
-      "author": "Light Inspiration Studio",
-      "author_url": "https://light-inspiration-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNTcwODcwLnBuZw==/315x250%23c/ZAye2s.png",
-      "genre": "Survival",
-      "blurb": "Hide-and-Seek",
-      "sale_url": "https://itch.io/s/242546/1-week-sale",
-      "expires": "2026-12-25T12:00:00.000Z",
-      "expires_raw": "2026-12-25T12:00:00Z"
     },
     {
       "id": "4947041",
@@ -2351,7 +2403,7 @@
       "url": "https://digitaldro.itch.io/seventy-steps",
       "author": "Digital Dro",
       "author_url": "https://digitaldro.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTk2ODI5LmdpZg==/315x250%23c/chJAnO.gif",
+      "image": "https://img.itch.zone/aW1nLzM0NzkyMTM0LmdpZg==/315x250%23c/ajtGFh.gif",
       "genre": "Role Playing",
       "blurb": "Lovecraftian Open-World Souls-Like In Retro 3D",
       "sale_url": "https://itch.io/s/248444/seventy-steps-20-is-out-",
@@ -2524,6 +2576,19 @@
       "genre": "Strategy",
       "blurb": "Build your defenses and protect the digital world from waves of viruses.",
       "sale_url": "https://itch.io/s/238347/winter-sale-",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5084250",
+      "title": "Flight Coomander",
+      "url": "https://techno-ghandi.itch.io/flight-coomander",
+      "author": "Techno_Ghandi",
+      "author_url": "https://techno-ghandi.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwNDY0ODIxLnBuZw==/315x250%23c/nXT3Hr.png",
+      "genre": "Action",
+      "blurb": "War.  War never changes.  Not even for pigeons.",
+      "sale_url": "https://itch.io/s/248591/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -2708,19 +2773,6 @@
       "sale_url": "https://itch.io/s/233710/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4972695",
-      "title": "Levov School",
-      "url": "https://light-inspiration-studio.itch.io/levov-school",
-      "author": "Light Inspiration Studio",
-      "author_url": "https://light-inspiration-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5NzYyNjUzLnBuZw==/315x250%23c/%2FglPFL.png",
-      "genre": "Survival",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/242546/1-week-sale",
-      "expires": "2026-12-25T12:00:00.000Z",
-      "expires_raw": "2026-12-25T12:00:00Z"
     },
     {
       "id": "3097525",
@@ -2968,6 +3020,19 @@
       "sale_url": "https://itch.io/s/216681/100-sale",
       "expires": "2026-11-22T10:57:00.000Z",
       "expires_raw": "2026-11-22T10:57:00Z"
+    },
+    {
+      "id": "4845096",
+      "title": "Unlocking",
+      "url": "https://techno-ghandi.itch.io/unlocking",
+      "author": "Techno_Ghandi",
+      "author_url": "https://techno-ghandi.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI4OTM1MTQyLmpwZw==/315x250%23c/9EBgU4.jpg",
+      "genre": "Puzzle",
+      "blurb": "Narrative driven puzzle game",
+      "sale_url": "https://itch.io/s/248591/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "4844569",
@@ -3465,7 +3530,7 @@
     },
     {
       "id": "4554926",
-      "title": "3d FPS Kaboom Tactical: Secret of Mist",
+      "title": "3D FPS Kaboom Tactical: Secret of Mist",
       "url": "https://architectofnexus.itch.io/kaboom-tactical",
       "author": "Architect of nexus",
       "author_url": "https://architectofnexus.itch.io/",
@@ -3499,6 +3564,19 @@
       "genre": "Simulation",
       "blurb": "Physics-Based N64 Trash Simulator",
       "sale_url": "https://itch.io/s/234751/wakiantechs-christmas-gift-to-you",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "4524683",
+      "title": "The Sucan",
+      "url": "https://techno-ghandi.itch.io/the-sucan",
+      "author": "Techno_Ghandi",
+      "author_url": "https://techno-ghandi.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI2OTg1ODk3LnBuZw==/315x250%23c/%2BvU14Y.png",
+      "genre": null,
+      "blurb": "A third person stealth game with light horror vibes.",
+      "sale_url": "https://itch.io/s/248591/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -4123,32 +4201,6 @@
       "genre": null,
       "blurb": "Snake-by-Yukandhan",
       "sale_url": "https://itch.io/s/245887/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4021303",
-      "title": "Fractured: Roadwood Stop",
-      "url": "https://fenixapple.itch.io/fractured-roadwood-stop",
-      "author": "Fenixapple",
-      "author_url": "https://fenixapple.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMzExNDQwLnBuZw==/315x250%23c/UL7Y1f.png",
-      "genre": "Simulation",
-      "blurb": "Psychological episodic horror that exposes the true nightmare of our world",
-      "sale_url": "https://itch.io/s/240854/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3967501",
-      "title": "Prisma Road",
-      "url": "https://anriot.itch.io/prisma-road",
-      "author": "Anriot",
-      "author_url": "https://anriot.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIzNjU4ODMxLnBuZw==/315x250%23c/Wq%2F6nF.png",
-      "genre": "Platformer",
-      "blurb": "A 2d platformer that takes place on a land full of history and forgotten treasures",
-      "sale_url": "https://itch.io/s/238708/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     }

@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-25T23:25:11.724Z",
+  "scraped_at": "2026-12-26T03:15:28.933Z",
   "pages_scraped": 200,
-  "total_found": 315,
+  "total_found": 319,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5758100",
+      "title": "Underspin",
+      "url": "https://madi-games.itch.io/underspin",
+      "author": "Madi Games",
+      "author_url": "https://madi-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0ODcxOTI2LnBuZw==/315x250%23c/eGZavH.png",
+      "genre": "Fighting",
+      "blurb": "Duel with spinning tops that carry a world inside.",
+      "sale_url": "https://itch.io/s/249027/underspin-winter-launch-free-until-january-7",
+      "expires": "2027-01-08T05:59:00.000Z",
+      "expires_raw": "2027-01-08T05:59:00Z"
+    },
     {
       "id": "5645975",
       "title": "<synth:bonfire>",
@@ -288,6 +301,19 @@
       "genre": "Simulation",
       "blurb": "Run a cozy seaside bakery, invent your own pastries and watch regulars come back for their favorites.",
       "sale_url": "https://itch.io/s/246164/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5700348",
+      "title": "Junket",
+      "url": "https://dodo-hammer.itch.io/junket",
+      "author": "Sush",
+      "author_url": "https://dodo-hammer.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NTM0OTA4LnBuZw==/315x250%23c/R2E1u8.png",
+      "genre": "Adventure",
+      "blurb": "An old blue car, an island, and a medicine for Grandma that only the city has.",
+      "sale_url": "https://itch.io/s/246527/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -602,6 +628,19 @@
       "sale_url": "https://itch.io/s/241649/holiday-sale",
       "expires": "2027-01-02T00:30:00.000Z",
       "expires_raw": "2027-01-02T00:30:00Z"
+    },
+    {
+      "id": "5626110",
+      "title": "DON'T LET HIM POOP",
+      "url": "https://forsakenmike.itch.io/dont-let-him-poop",
+      "author": "ForsakenMike",
+      "author_url": "https://forsakenmike.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MDkyMjMyLnBuZw==/315x250%23c/c7DZXo.png",
+      "genre": "Simulation",
+      "blurb": "HE POOPS YOU ARE DEAD",
+      "sale_url": "https://itch.io/s/249024/sale-100-off",
+      "expires": "2026-12-27T00:41:00.000Z",
+      "expires_raw": "2026-12-27T00:41:00Z"
     },
     {
       "id": "5620622",
@@ -1072,6 +1111,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5531009",
+      "title": "Wintergate Zero",
+      "url": "https://gamerockerz-ai.itch.io/wintergate-zero",
+      "author": "GameRockerz AI",
+      "author_url": "https://gamerockerz-ai.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0ODc3OTI3LmdpZg==/315x250%23c/%2BddZ3e.gif",
+      "genre": "Adventure",
+      "blurb": "An Exit 8-style 1980s midnight winter carnival horror loop. Spot 46 anomalies—or don't make it past Gate 0.",
+      "sale_url": "https://itch.io/s/249092/wintergate-zero-new-year-100-off-giveaway-until-jan-1",
+      "expires": "2027-01-01T18:29:00.000Z",
+      "expires_raw": "2027-01-01T18:29:00Z"
+    },
+    {
       "id": "5523982",
       "title": "Tacacos",
       "url": "https://jericowalang.itch.io/tacacos",
@@ -1398,11 +1450,11 @@
     },
     {
       "id": "5451925",
-      "title": "Timer Revolver",
+      "title": "Timer Roulette",
       "url": "https://shi-django.itch.io/13s-man",
       "author": "Django",
       "author_url": "https://shi-django.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMDQ0NjI0LmpwZw==/315x250%23c/0nisQh.jpg",
+      "image": "https://img.itch.zone/aW1nLzM0ODc1NTY5LnBuZw==/315x250%23c/8rQG6B.png",
       "genre": "Shooter",
       "blurb": "13 seconds. No clocks. Just guts.",
       "sale_url": "https://itch.io/s/247958/winter-sale-2026",
@@ -2147,6 +2199,19 @@
       "genre": "Simulation",
       "blurb": "Looter Management Sim with Girl",
       "sale_url": "https://itch.io/s/245139/scavenge-for-half-price",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5211274",
+      "title": "Terminal: The Brain Founding",
+      "url": "https://virtualsat-studio.itch.io/terminal-the-brain-founding",
+      "author": "VirtualSat Studio",
+      "author_url": "https://virtualsat-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMjI2NDY4LnBuZw==/315x250%23c/j8FqkL.png",
+      "genre": "Platformer",
+      "blurb": "A mind-bending computer adventure filled with terminals, glitches, and a possible love story...",
+      "sale_url": "https://itch.io/s/249013/terminal-the-brain-founding-is-free",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -3061,19 +3126,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "4810132",
-      "title": "DCFM: International Football Edition",
-      "url": "https://digitalcrypt.itch.io/dcfm-ife",
-      "author": "Digital Crypt",
-      "author_url": "https://digitalcrypt.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4Njg2OTczLnBuZw==/315x250%23c/kuuKTu.png",
-      "genre": "Sports",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/248919/winter-sale-2026",
-      "expires": "2026-12-26T00:00:00.000Z",
-      "expires_raw": "2026-12-26T00:00:00Z"
-    },
-    {
       "id": "4805293",
       "title": "Little Hands Heavy Things",
       "url": "https://lunor-studios.itch.io/little-handsheavy-things",
@@ -3672,19 +3724,6 @@
       "expires_raw": "2031-12-06T18:05:00Z"
     },
     {
-      "id": "4417312",
-      "title": "Poubelle City",
-      "url": "https://rono-ok.itch.io/poubelle-city",
-      "author": "Rono_Ok",
-      "author_url": "https://rono-ok.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2MzI0NjEwLnBuZw==/315x250%23c/IffHrU.png",
-      "genre": "Visual Novel",
-      "blurb": "Come discover the wonderful city that is Poubelle City.",
-      "sale_url": "https://itch.io/s/235273/winter-sale-2026",
-      "expires": "2026-12-26T00:00:00.000Z",
-      "expires_raw": "2026-12-26T00:00:00Z"
-    },
-    {
       "id": "4410204",
       "title": "Block Ace",
       "url": "https://whatnotstudios.itch.io/block-ace",
@@ -3722,6 +3761,19 @@
       "sale_url": "https://itch.io/s/244040/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "4393463",
+      "title": "Duskhold",
+      "url": "https://forsakenmike.itch.io/duskhold",
+      "author": "ForsakenMike",
+      "author_url": "https://forsakenmike.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNTg0OTE2LnBuZw==/315x250%23c/qy1iQB.png",
+      "genre": "Strategy",
+      "blurb": "Descend into the dungeon. How far can you go?",
+      "sale_url": "https://itch.io/s/249023/sale",
+      "expires": "2027-01-01T00:39:00.000Z",
+      "expires_raw": "2027-01-01T00:39:00Z"
     },
     {
       "id": "4392729",

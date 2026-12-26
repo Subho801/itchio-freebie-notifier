@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-26T20:13:54.887Z",
+  "scraped_at": "2026-12-26T23:43:07.950Z",
   "pages_scraped": 200,
-  "total_found": 316,
+  "total_found": 314,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -123,19 +123,6 @@
       "expires_raw": "2027-01-01T19:31:00Z"
     },
     {
-      "id": "5735324",
-      "title": "Christmas '04",
-      "url": "https://cold-borscht-studios.itch.io/christmas-04",
-      "author": "Cold Borscht Studios",
-      "author_url": "https://cold-borscht-studios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NzA2NDM4LmdpZg==/315x250%23c/wwjd03.gif",
-      "genre": "Adventure",
-      "blurb": "It's Christmas Eve, 2004. You're home alone, and someone knows it.",
-      "sale_url": "https://itch.io/s/248850/christmas-04-release-sale",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5736236",
       "title": "Realistic Car Simulator",
       "url": "https://heropro16.itch.io/realistic-car-simulator",
@@ -247,8 +234,8 @@
       "author_url": "https://canorus999.itch.io/",
       "image": "https://img.itch.zone/aW1nLzM0NjE5NjIzLnBuZw==/315x250%23c/HSQ%2Ft2.png",
       "genre": "Sports",
-      "blurb": "0.4.0 The Lobby Update is live: anime volleyball — spike, block and dive in 6v6 indoor, 2v2 beach and ranked play.",
-      "sale_url": "https://itch.io/s/248864/winter-sale-2026",
+      "blurb": "0.5.0 is live: anime volleyball — spike, block and dive in 6v6 indoor, 2v2 beach and ranked online matches.",
+      "sale_url": "https://itch.io/s/249923/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -277,19 +264,6 @@
       "sale_url": "https://itch.io/s/246978/xmas-gift",
       "expires": "2026-12-27T10:00:00.000Z",
       "expires_raw": "2026-12-27T10:00:00Z"
-    },
-    {
-      "id": "5712544",
-      "title": "My Christmas",
-      "url": "https://lisinszkylaci.itch.io/my-christmas",
-      "author": "LisinszkyLaci",
-      "author_url": "https://lisinszkylaci.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NTQyNTg3LnBuZw==/315x250%23c/%2BPRk3i.png",
-      "genre": "Simulation",
-      "blurb": "A cozy Christmas adventure – 24 days, a snowy little town and Hazel, your cat.",
-      "sale_url": "https://itch.io/s/246846/my-christmas-free-for-the-holidays",
-      "expires": "2026-12-26T22:59:00.000Z",
-      "expires_raw": "2026-12-26T22:59:00Z"
     },
     {
       "id": "5708939",
@@ -459,19 +433,6 @@
       "sale_url": "https://itch.io/s/244182/fat-boy-rush-realease-sale",
       "expires": "2026-12-26T06:55:00.000Z",
       "expires_raw": "2026-12-26T06:55:00Z"
-    },
-    {
-      "id": "5672980",
-      "title": "Suck the Cream",
-      "url": "https://rexvaga.itch.io/suck-the-cream",
-      "author": "RexVaga",
-      "author_url": "https://rexvaga.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0Mjg1MTQ3LmpwZw==/315x250%23c/HW57ZZ.jpg",
-      "genre": "Simulation",
-      "blurb": "Vacuum a factory-sized ice cream spill, sort the flavors, and upgrade your gear.",
-      "sale_url": "https://itch.io/s/243879/suck-the-cream-free-launch-week",
-      "expires": "2026-12-26T20:37:00.000Z",
-      "expires_raw": "2026-12-26T20:37:00Z"
     },
     {
       "id": "5658847",
@@ -1787,6 +1748,19 @@
       "expires_raw": "2027-01-04T16:00:00Z"
     },
     {
+      "id": "5344535",
+      "title": "Vigília",
+      "url": "https://znego.itch.io/vigilia",
+      "author": "zNego",
+      "author_url": "https://znego.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMTMzOTM0LmpwZw==/315x250%23c/8hCa4X.jpg",
+      "genre": "Survival",
+      "blurb": "Investigue três locais assombrados, reúna evidências e descubra o que está caçando você.",
+      "sale_url": "https://itch.io/s/247911/viglia-com-100-de-desconto-por-30-dias",
+      "expires": "2027-01-24T12:25:00.000Z",
+      "expires_raw": "2027-01-24T12:25:00Z"
+    },
+    {
       "id": "5348598",
       "title": "Fainted Memories - The Third Line",
       "url": "https://elacior.itch.io/faintedmemories",
@@ -2575,9 +2549,9 @@
       "image": "https://img.itch.zone/aW1nLzMyOTM3MTc4LnBuZw==/315x250%23c/pEV6jZ.png",
       "genre": "Role Playing",
       "blurb": "Open-world 2D pixel-art pirate action MMORPG. Explore 7 East Blue islands, 19 fighting styles, Devil Fruits & crews.",
-      "sale_url": "https://itch.io/s/229460/one-piece-mmorpg-game",
-      "expires": "2026-12-26T22:00:00.000Z",
-      "expires_raw": "2026-12-26T22:00:00Z"
+      "sale_url": "https://itch.io/s/237057/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5129443",

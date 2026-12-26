@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-26T16:19:34.235Z",
+  "scraped_at": "2026-12-26T20:13:54.887Z",
   "pages_scraped": 200,
-  "total_found": 321,
+  "total_found": 316,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -69,19 +69,6 @@
       "sale_url": "https://itch.io/s/248664/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5749562",
-      "title": "The Secrets of The Forbidden Chamber: Ultimate edition",
-      "url": "https://random-game-studios.itch.io/the-secrets-of-the-forbidden-chamber-ultimate-edition",
-      "author": "Random game studios",
-      "author_url": "https://random-game-studios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0ODA5NTg3LnBuZw==/315x250%23c/miqnTz.png",
-      "genre": "Adventure",
-      "blurb": "The Secrets of The Forbidden Chamber: Ultimate edition is the continuation of the base game.",
-      "sale_url": "https://itch.io/s/248862/launch-promotion-2026",
-      "expires": "2026-12-26T18:15:00.000Z",
-      "expires_raw": "2026-12-26T18:15:00Z"
     },
     {
       "id": "5748136",
@@ -687,7 +674,7 @@
       "url": "https://forsakenmike.itch.io/dont-let-him-poop",
       "author": "ForsakenMike",
       "author_url": "https://forsakenmike.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MDkyMjMyLnBuZw==/315x250%23c/c7DZXo.png",
+      "image": "https://img.itch.zone/aW1nLzM0OTQ1NDg5LnBuZw==/315x250%23c/YE58L2.png",
       "genre": "Simulation",
       "blurb": "HE POOPS YOU ARE DEAD",
       "sale_url": "https://itch.io/s/249024/sale-100-off",
@@ -1436,19 +1423,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5136095",
-      "title": "MEstri",
-      "url": "https://mestrigames.itch.io/mestri",
-      "author": "MEstriGames",
-      "author_url": "https://mestrigames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyOTI5OTczLnBuZw==/315x250%23c/lqJGg4.png",
-      "genre": "Simulation",
-      "blurb": "Cozy Chaos",
-      "sale_url": "https://itch.io/s/244891/winter-sale-2026",
-      "expires": "2026-12-26T18:00:00.000Z",
-      "expires_raw": "2026-12-26T18:00:00Z"
-    },
-    {
       "id": "5460720",
       "title": "Dohyo - Road to Taizan",
       "url": "https://braindeadgames.itch.io/dohyo-road-to-taizan",
@@ -1720,19 +1694,6 @@
       "sale_url": "https://itch.io/s/243507/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5026054",
-      "title": "Boom and Block",
-      "url": "https://archer-87.itch.io/boom-and-block",
-      "author": "Archer",
-      "author_url": "https://archer-87.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwMDkyOTc3LnBuZw==/315x250%23c/Jovz6l.png",
-      "genre": "Action",
-      "blurb": "Crack the grid, clear the drones, find the portal. A neon synthwave bomber with a campaign, an editor and online versus.",
-      "sale_url": "https://itch.io/s/246631/winter-sale-2026",
-      "expires": "2026-12-26T18:00:00.000Z",
-      "expires_raw": "2026-12-26T18:00:00Z"
     },
     {
       "id": "5401530",
@@ -2136,19 +2097,6 @@
       "sale_url": "https://itch.io/s/217064/ward-09-the-last-patient-is-free-for-winter",
       "expires": "2026-12-31T18:29:00.000Z",
       "expires_raw": "2026-12-31T18:29:00Z"
-    },
-    {
-      "id": "5264792",
-      "title": "PlanomallyA7",
-      "url": "https://davdion.itch.io/planomallya7",
-      "author": "DavdioN",
-      "author_url": "https://davdion.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNTc5MjU3LnBuZw==/315x250%23c/asoEHI.png",
-      "genre": "Adventure",
-      "blurb": "A first-person anomaly horror game set aboard a mysterious aircraft. where you have to find what is strange.",
-      "sale_url": "https://itch.io/s/248791/winter-sale-2026",
-      "expires": "2026-12-26T18:00:00.000Z",
-      "expires_raw": "2026-12-26T18:00:00Z"
     },
     {
       "id": "4947041",
@@ -3763,19 +3711,6 @@
       "expires_raw": "2026-12-31T22:00:00Z"
     },
     {
-      "id": "4485250",
-      "title": "Sari-Saring Katha (Myth Store Simulator)",
-      "url": "https://jzurc.itch.io/sari-saring-katha",
-      "author": "jzurc",
-      "author_url": "https://jzurc.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NzAxNjg5LnBuZw==/315x250%23c/SMrAz4.png",
-      "genre": "Strategy",
-      "blurb": "Uncover the mystery of your neighbors... and create a bustling sari-sari store!",
-      "sale_url": "https://itch.io/s/240075/1000-downloads-special-100-off-sari-saring-katha",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "4427988",
       "title": "ChoronosCityAİDetective",
       "url": "https://gamebuegar.itch.io/choronoscityadetective",
@@ -3846,7 +3781,7 @@
       "url": "https://forsakenmike.itch.io/duskhold",
       "author": "ForsakenMike",
       "author_url": "https://forsakenmike.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNTg0OTE2LnBuZw==/315x250%23c/qy1iQB.png",
+      "image": "https://img.itch.zone/aW1nLzM0OTQ1NDE5LnBuZw==/315x250%23c/gpphwg.png",
       "genre": "Strategy",
       "blurb": "Descend into the dungeon. How far can you go?",
       "sale_url": "https://itch.io/s/249023/sale",

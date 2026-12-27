@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-27T02:54:57.002Z",
+  "scraped_at": "2026-12-27T09:43:43.879Z",
   "pages_scraped": 200,
-  "total_found": 309,
+  "total_found": 301,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -422,19 +422,6 @@
       "expires_raw": "2026-12-27T18:29:00Z"
     },
     {
-      "id": "5677010",
-      "title": "FAT BOY RUSH",
-      "url": "https://noobix-games.itch.io/fat-boy-rush",
-      "author": "NOOBIX GAMES",
-      "author_url": "https://noobix-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MzEyMjgyLnBuZw==/315x250%23c/wl261%2F.png",
-      "genre": "Action",
-      "blurb": "Run, collect burgers and unlock the coolest drip in this fast arcade game!",
-      "sale_url": "https://itch.io/s/244182/fat-boy-rush-realease-sale",
-      "expires": "2026-12-26T06:55:00.000Z",
-      "expires_raw": "2026-12-26T06:55:00Z"
-    },
-    {
       "id": "5658847",
       "title": "Santa's Naughty List",
       "url": "https://notritter.itch.io/santas-naughty-list",
@@ -511,19 +498,6 @@
       "sale_url": "https://itch.io/s/243380/santas-rule",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5655602",
-      "title": "DEADZONE",
-      "url": "https://noobix-games.itch.io/deadzone",
-      "author": "NOOBIX GAMES",
-      "author_url": "https://noobix-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MTc1OTI4LnBuZw==/315x250%23c/nJjMNX.png",
-      "genre": "Action",
-      "blurb": "\"ENTER THE DEADZONE. FIGHT THE UNDEAD. FEAR NOTHING. SURVIVE EVERYTHING.\" 🔥",
-      "sale_url": "https://itch.io/s/244107/deadzone-lauch-sale",
-      "expires": "2026-12-26T03:45:00.000Z",
-      "expires_raw": "2026-12-26T03:45:00Z"
     },
     {
       "id": "5665749",
@@ -1850,19 +1824,6 @@
       "sale_url": "https://itch.io/s/232022/dec-sale-new",
       "expires": "2027-01-01T21:14:00.000Z",
       "expires_raw": "2027-01-01T21:14:00Z"
-    },
-    {
-      "id": "5312574",
-      "title": "Mosslight Hollow",
-      "url": "https://epicurusgames.itch.io/mosslight-hollow",
-      "author": "Eppie",
-      "author_url": "https://epicurusgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxOTU0Nzk3LmdpZg==/315x250%23c/Uwxumr.gif",
-      "genre": "Simulation",
-      "blurb": "Build a cozy woodland colony. Grow food, forge friendships, and defend the home you make.",
-      "sale_url": "https://itch.io/s/224224/mosslight-hollow-holiday-giveaway",
-      "expires": "2026-12-27T07:00:00.000Z",
-      "expires_raw": "2026-12-27T07:00:00Z"
     },
     {
       "id": "4551771",
@@ -3956,71 +3917,6 @@
       "sale_url": "https://itch.io/s/179271/silent-still-3-prologue-100-off-for-280-years",
       "expires": "2306-06-28T11:05:00.000Z",
       "expires_raw": "2306-06-28T11:05:00Z"
-    },
-    {
-      "id": "4176905",
-      "title": "Zem",
-      "url": "https://whatnotstudios.itch.io/zem",
-      "author": "Whatnot",
-      "author_url": "https://whatnotstudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI0OTkxNTQ0LmdpZg==/315x250%23c/gFKKar.gif",
-      "genre": "Puzzle",
-      "blurb": "Place blocks to help Zem make it to the exit!",
-      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
-      "expires": "2027-01-15T07:00:00.000Z",
-      "expires_raw": "2027-01-15T07:00:00Z"
-    },
-    {
-      "id": "4183434",
-      "title": "NIGHTBELL",
-      "url": "https://truegamesstudio.itch.io/nightbell",
-      "author": "TrueGamesStudio",
-      "author_url": "https://truegamesstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI0OTMzODg3LnBuZw==/315x250%23c/iJbE6Y.png",
-      "genre": "Adventure",
-      "blurb": "Nightbell is a first-person Christmas Eve horror.",
-      "sale_url": "https://itch.io/s/190809/100-sale",
-      "expires": "2026-12-31T14:57:00.000Z",
-      "expires_raw": "2026-12-31T14:57:00Z"
-    },
-    {
-      "id": "4184028",
-      "title": "Rogeria Escape",
-      "url": "https://xanderx555.itch.io/rogeria-escape",
-      "author": "ROGER (Xander-X)",
-      "author_url": "https://xanderx555.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI0OTQxMDU3LnBuZw==/315x250%23c/qFweXj.png",
-      "genre": "Shooter",
-      "blurb": "FPS , Sci-fi.",
-      "sale_url": "https://itch.io/s/244693/rogeria-escape-xmas",
-      "expires": "2027-01-12T18:10:00.000Z",
-      "expires_raw": "2027-01-12T18:10:00Z"
-    },
-    {
-      "id": "4121458",
-      "title": "The Gifts Of Kindness",
-      "url": "https://my-hauger.itch.io/the-gifts-of-kindness",
-      "author": "M.Y. Hauger",
-      "author_url": "https://my-hauger.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNDE0NjgxLmpwZw==/315x250%23c/sBI1eY.jpg",
-      "genre": "Interactive Fiction",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/218613/holiday-sale",
-      "expires": "2027-01-17T08:00:00.000Z",
-      "expires_raw": "2027-01-17T08:00:00Z"
-    },
-    {
-      "id": "3738075",
-      "title": "Whispers of who I was",
-      "url": "https://m1mo0.itch.io/whispers-of-who-i-was",
-      "author": "M1mo0",
-      "author_url": "https://m1mo0.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyMzI1Njg0LnBuZw==/315x250%23c/k4vo4c.png",
-      "genre": "Adventure",
-      "blurb": "Find elliot and uncover the truth",
-      "sale_url": "https://itch.io/s/240459/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     }
   ]
 }

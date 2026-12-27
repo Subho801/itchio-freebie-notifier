@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-26T23:43:07.950Z",
+  "scraped_at": "2026-12-27T02:54:57.002Z",
   "pages_scraped": 200,
-  "total_found": 314,
+  "total_found": 309,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -630,19 +630,6 @@
       "expires_raw": "2027-01-02T00:30:00Z"
     },
     {
-      "id": "5626110",
-      "title": "DON'T LET HIM POOP",
-      "url": "https://forsakenmike.itch.io/dont-let-him-poop",
-      "author": "ForsakenMike",
-      "author_url": "https://forsakenmike.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0OTQ1NDg5LnBuZw==/315x250%23c/YE58L2.png",
-      "genre": "Simulation",
-      "blurb": "HE POOPS YOU ARE DEAD",
-      "sale_url": "https://itch.io/s/249024/sale-100-off",
-      "expires": "2026-12-27T00:41:00.000Z",
-      "expires_raw": "2026-12-27T00:41:00Z"
-    },
-    {
       "id": "5620622",
       "title": "3d fps Frontline Warriors Ghost of Dead Battleground",
       "url": "https://architectofnexus.itch.io/frontline-warriors",
@@ -745,19 +732,6 @@
       "sale_url": "https://itch.io/s/235724/free-for-a-limited-time-",
       "expires": "2027-01-14T15:34:00.000Z",
       "expires_raw": "2027-01-14T15:34:00Z"
-    },
-    {
-      "id": "5601811",
-      "title": "Flawdread 98",
-      "url": "https://kuraishimi.itch.io/flawdread-98",
-      "author": "Kuraishimi",
-      "author_url": "https://kuraishimi.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTA4NDAxLnBuZw==/315x250%23c/%2B7oJul.png",
-      "genre": "Action",
-      "blurb": "Survive a horde with a Thompson.",
-      "sale_url": "https://itch.io/s/245789/flawdread-98-winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5597533",
@@ -1618,19 +1592,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5408825",
-      "title": "Tunnel Rat",
-      "url": "https://slaughtergamesstudio.itch.io/tunnel-rat",
-      "author": "SlaughterGamesStudio",
-      "author_url": "https://slaughtergamesstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNTg5OTczLmdpZg==/315x250%23c/C8P2HI.gif",
-      "genre": "Adventure",
-      "blurb": "Trapped in the Vietcong tunnels. Something is crawling in the dark.",
-      "sale_url": "https://itch.io/s/229147/100-sale",
-      "expires": "2026-12-26T23:53:00.000Z",
-      "expires_raw": "2026-12-26T23:53:00Z"
-    },
-    {
       "id": "5410858",
       "title": "Alien Z",
       "url": "https://comix-studios.itch.io/alien-z",
@@ -1837,19 +1798,6 @@
       "sale_url": "https://itch.io/s/240650/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5331559",
-      "title": "DelveWright",
-      "url": "https://selodev.itch.io/delvewright",
-      "author": "selodev",
-      "author_url": "https://selodev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMDQ2NzA3LnBuZw==/315x250%23c/HNNV98.png",
-      "genre": "Role Playing",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/231754/enjoy-delvewright-on-me-happy-holidays",
-      "expires": "2026-12-27T00:15:00.000Z",
-      "expires_raw": "2026-12-27T00:15:00Z"
     },
     {
       "id": "5327862",
@@ -2305,19 +2253,6 @@
       "sale_url": "https://itch.io/s/246866/flash-sale",
       "expires": "2027-01-23T07:08:00.000Z",
       "expires_raw": "2027-01-23T07:08:00Z"
-    },
-    {
-      "id": "5163894",
-      "title": "Syntra",
-      "url": "https://2druin.itch.io/syntra",
-      "author": "2DRuin",
-      "author_url": "https://2druin.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNDMxMDQ5LnBuZw==/315x250%23c/V7iDTT.png",
-      "genre": "Action",
-      "blurb": "Master sword-and-shield combat, collect powerful relics and conquer five corrupted dungeons.",
-      "sale_url": "https://itch.io/s/216595/syntra-100-free-through-christmas",
-      "expires": "2026-12-26T23:59:00.000Z",
-      "expires_raw": "2026-12-26T23:59:00Z"
     },
     {
       "id": "5190995",

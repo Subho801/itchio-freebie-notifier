@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-27T16:42:02.350Z",
+  "scraped_at": "2026-12-27T21:00:43.196Z",
   "pages_scraped": 200,
-  "total_found": 305,
+  "total_found": 303,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5788206",
+      "title": "Auren",
+      "url": "https://pauls-games-studio.itch.io/auren",
+      "author": "PAUL'S GAMES STUDIO",
+      "author_url": "https://pauls-games-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MDcyNzkyLnBuZw==/315x250%23c/aUA5Qx.png",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/250546/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5778491",
       "title": "TWELVEFOLD",
@@ -17,6 +30,19 @@
       "sale_url": "https://itch.io/s/250172/twelvefold-early-access-launch-sale",
       "expires": "2027-01-10T12:01:00.000Z",
       "expires_raw": "2027-01-10T12:01:00Z"
+    },
+    {
+      "id": "5772934",
+      "title": "Dead Signal",
+      "url": "https://semleven.itch.io/dead-signal",
+      "author": "SemLeven",
+      "author_url": "https://semleven.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0OTY3NzI2LnBuZw==/315x250%23c/AP5ZqN.png",
+      "genre": null,
+      "blurb": null,
+      "sale_url": "https://itch.io/s/250585/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5771849",
@@ -46,13 +72,13 @@
     },
     {
       "id": "5759660",
-      "title": "RELAXING SNOW CLEANING",
+      "title": "Snowbank Shift",
       "url": "https://halfcab.itch.io/relaxing-snow-cleaning",
       "author": "halfcab",
       "author_url": "https://halfcab.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0ODc5NTI4LnBuZw==/315x250%23c/BAi9Q2.png",
+      "image": "https://img.itch.zone/aW1nLzM1MDY4NjgyLnBuZw==/315x250%23c/swRYVI.png",
       "genre": null,
-      "blurb": null,
+      "blurb": "Start with mittens. Clear a snowed-in village, unlock powerful machinery, and tackle a million litres of snow.",
       "sale_url": "https://itch.io/s/249072/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
@@ -240,6 +266,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5732296",
+      "title": "Neurowire",
+      "url": "https://madi-games.itch.io/neurowire",
+      "author": "Madi Games",
+      "author_url": "https://madi-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NzQzODI3LmpwZw==/315x250%23c/sQ%2B9xt.jpg",
+      "genre": "Action",
+      "blurb": "Hack. Hide. Survive the night.",
+      "sale_url": "https://itch.io/s/247979/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5723751",
       "title": "Cursed Stream",
       "url": "https://rashedfr.itch.io/cursed-stream",
@@ -420,19 +459,6 @@
       "sale_url": "https://itch.io/s/233747/athanode-winter-sale-2026",
       "expires": "2027-01-08T18:00:00.000Z",
       "expires_raw": "2027-01-08T18:00:00Z"
-    },
-    {
-      "id": "5684602",
-      "title": "Airport Baggage Manager",
-      "url": "https://hollow-hill.itch.io/airport-baggage-manager",
-      "author": "Hollow Hill",
-      "author_url": "https://hollow-hill.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MzU3MDk0LnBuZw==/315x250%23c/oPwPee.png",
-      "genre": "Puzzle",
-      "blurb": "Build conveyor routes, sort luggage and race the departure board in a miniature airport.",
-      "sale_url": "https://itch.io/s/244731/airport-baggage-manager-launch-sale",
-      "expires": "2026-12-27T18:29:00.000Z",
-      "expires_raw": "2026-12-27T18:29:00Z"
     },
     {
       "id": "5658847",
@@ -1333,13 +1359,13 @@
     },
     {
       "id": "5466688",
-      "title": "Neo Pool MD Mega drive / SEGA Genesis Online Multiplayer / DLC V1.1.0",
+      "title": "Neo Pool MD Mega drive / SEGA Genesis Online Multiplayer / DLC V1.2.0",
       "url": "https://tss-homebrew-studios.itch.io/neo-pool-md-megadrive-sega-genesis",
       "author": "TSS Homebrew Studios",
       "author_url": "https://tss-homebrew-studios.itch.io/",
       "image": "https://img.itch.zone/aW1nLzMyOTU3NTc3LnBuZw==/315x250%23c/vvVYbd.png",
       "genre": "Sports",
-      "blurb": "Online Pool With MD-Link Open Source Pico W adapter",
+      "blurb": "Online Pool With MD-Link Open Source Pico W adapter - NEW FREE Adapter Test Rom",
       "sale_url": "https://itch.io/s/235606/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
@@ -1631,19 +1657,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5383241",
-      "title": "Trial 46-B",
-      "url": "https://omgarby.itch.io/trial-46-b",
-      "author": "OMGarby",
-      "author_url": "https://omgarby.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMDU2OTY5LnBuZw==/315x250%23c/6YsZzn.png",
-      "genre": null,
-      "blurb": "One cell against an endless outbreak. Upgrade, mutate, survive the swarm.",
-      "sale_url": "https://itch.io/s/238532/winter-sale",
-      "expires": "2027-01-07T20:13:00.000Z",
-      "expires_raw": "2027-01-07T20:13:00Z"
-    },
-    {
       "id": "5337265",
       "title": "IslandBar",
       "url": "https://andresantoniosantisteban.itch.io/islandbar",
@@ -1759,19 +1772,6 @@
       "sale_url": "https://itch.io/s/247911/viglia-com-100-de-desconto-por-30-dias",
       "expires": "2027-01-24T12:25:00.000Z",
       "expires_raw": "2027-01-24T12:25:00Z"
-    },
-    {
-      "id": "5348598",
-      "title": "Fainted Memories - The Third Line",
-      "url": "https://elacior.itch.io/faintedmemories",
-      "author": "Elacior",
-      "author_url": "https://elacior.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMjA2OTEwLnBuZw==/315x250%23c/gZjdXR.png",
-      "genre": null,
-      "blurb": "The last night shift at a small radio station. Whatever you do, don't answer line three.",
-      "sale_url": "https://itch.io/s/231436/fainted-memories-the-third-line",
-      "expires": "2026-12-27T20:30:00.000Z",
-      "expires_raw": "2026-12-27T20:30:00Z"
     },
     {
       "id": "5033626",
@@ -2394,6 +2394,19 @@
       "genre": "Survival",
       "blurb": "A survival atmospheric horror game.",
       "sale_url": "https://itch.io/s/246391/offline-winter-sale",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5162456",
+      "title": "CONPLAN Z",
+      "url": "https://maxmakes.itch.io/conplan-z",
+      "author": "MaxMakes",
+      "author_url": "https://maxmakes.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwOTU1MTExLnBuZw==/315x250%23c/i75R3F.png",
+      "genre": "Simulation",
+      "blurb": "Build a camp, keep your survivors alive, and hold out against the undead horde.",
+      "sale_url": "https://itch.io/s/242046/conplan-z-free-winter-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -3930,45 +3943,6 @@
       "sale_url": "https://itch.io/s/232632/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4257820",
-      "title": "Dodge",
-      "url": "https://yukandhank.itch.io/dodge",
-      "author": "Yukandhan",
-      "author_url": "https://yukandhank.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1NjkxMjA4LnBuZw==/315x250%23c/GAPWpn.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/245887/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4250592",
-      "title": "The Final Death",
-      "url": "https://yukandhank.itch.io/the-final-death",
-      "author": "Yukandhan",
-      "author_url": "https://yukandhank.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1MzIzOTI3LnBuZw==/315x250%23c/l7qGxW.png",
-      "genre": "Survival",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/245887/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4223882",
-      "title": "Silent Still 3",
-      "url": "https://solitarystudios.itch.io/silent-still-3",
-      "author": "SolitaryStudios",
-      "author_url": "https://solitarystudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1MTY3NjA5LmpwZw==/315x250%23c/3h0WMu.jpg",
-      "genre": "Simulation",
-      "blurb": "A Sleep Paralysis Horror Experience",
-      "sale_url": "https://itch.io/s/179271/silent-still-3-prologue-100-off-for-280-years",
-      "expires": "2306-06-28T11:05:00.000Z",
-      "expires_raw": "2306-06-28T11:05:00Z"
     }
   ]
 }

@@ -1,10 +1,36 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-27T09:43:43.879Z",
+  "scraped_at": "2026-12-27T16:42:02.350Z",
   "pages_scraped": 200,
-  "total_found": 301,
+  "total_found": 305,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5778491",
+      "title": "TWELVEFOLD",
+      "url": "https://stoneseok.itch.io/twelvefold",
+      "author": "stone.seok",
+      "author_url": "https://stoneseok.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MDEyMzEzLnBuZw==/315x250%23c/VcwFVX.png",
+      "genre": "Action",
+      "blurb": "Raise an army in a war between 12 factions. Hold the gate for 15 seconds to keep what you earn.",
+      "sale_url": "https://itch.io/s/250172/twelvefold-early-access-launch-sale",
+      "expires": "2027-01-10T12:01:00.000Z",
+      "expires_raw": "2027-01-10T12:01:00Z"
+    },
+    {
+      "id": "5771849",
+      "title": "Throne Of Blood",
+      "url": "https://therow201.itch.io/throne-of-blood",
+      "author": "RoIndie - Studio",
+      "author_url": "https://therow201.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0OTc2NDY3LnBuZw==/315x250%23c/Zy%2Bvp4.png",
+      "genre": "Action",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/250350/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5760959",
       "title": "Tide Craft",
@@ -251,19 +277,6 @@
       "sale_url": "https://itch.io/s/233352/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5713864",
-      "title": "Fliegeralarm AGA",
-      "url": "https://fliegeralarm-games.itch.io/fliegeralarm-aga",
-      "author": "Fliegeralarm Games",
-      "author_url": "https://fliegeralarm-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NTU0OTM0LnBuZw==/315x250%23c/DVAM17.png",
-      "genre": "Action",
-      "blurb": "PC Port for Amiga AGA of Fliegeralarm from STEAM",
-      "sale_url": "https://itch.io/s/246978/xmas-gift",
-      "expires": "2026-12-27T10:00:00.000Z",
-      "expires_raw": "2026-12-27T10:00:00Z"
     },
     {
       "id": "5708939",
@@ -1683,6 +1696,58 @@
       "expires_raw": "2027-01-04T16:00:00Z"
     },
     {
+      "id": "5361418",
+      "title": "TRACE//LOCK",
+      "url": "https://gam3t3ch.itch.io/tracelock",
+      "author": "Gam3t3ch Electronics",
+      "author_url": "https://gam3t3ch.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMjU3MTQ3LmpwZw==/315x250%23c/l7qQAX.jpg",
+      "genre": "Puzzle",
+      "blurb": "Cut through infected circuit boards before your probe runs out of charge.",
+      "sale_url": "https://itch.io/s/250384/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5361413",
+      "title": "TOSTEM",
+      "url": "https://gam3t3ch.itch.io/tostem",
+      "author": "Gam3t3ch Electronics",
+      "author_url": "https://gam3t3ch.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMjU3MjU5LmpwZw==/315x250%23c/UINF8W.jpg",
+      "genre": "Fighting",
+      "blurb": "A retro arcade fighter starring inventors and pioneers of computing.",
+      "sale_url": "https://itch.io/s/250384/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5361411",
+      "title": "Shattered Signal",
+      "url": "https://gam3t3ch.itch.io/shattered-signal",
+      "author": "Gam3t3ch Electronics",
+      "author_url": "https://gam3t3ch.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMjU3MzkwLmpwZw==/315x250%23c/TUAAQC.jpg",
+      "genre": "Strategy",
+      "blurb": "Command squads, capture Astral Verge, and hold the relay against rival factions.",
+      "sale_url": "https://itch.io/s/250384/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5361417",
+      "title": "Zero Sunrise",
+      "url": "https://gam3t3ch.itch.io/zero-sunrise",
+      "author": "Gam3t3ch Electronics",
+      "author_url": "https://gam3t3ch.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMjU3MjM1LmpwZw==/315x250%23c/HG0shn.jpg",
+      "genre": "Shooter",
+      "blurb": "An arcade space shooter where catching enemy fire powers your counterattack.",
+      "sale_url": "https://itch.io/s/250384/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5344535",
       "title": "Vigília",
       "url": "https://znego.itch.io/vigilia",
@@ -2461,19 +2526,6 @@
       "sale_url": "https://itch.io/s/235749/sleep-in-fear-winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5123723",
-      "title": "A Night Alone",
-      "url": "https://boshuaproductions.itch.io/a-night-alone",
-      "author": "Boshua",
-      "author_url": "https://boshuaproductions.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNjczNDgyLnBuZw==/315x250%23c/icE4ho.png",
-      "genre": "Survival",
-      "blurb": "Immersive Horror Home Invasion",
-      "sale_url": "https://itch.io/s/203936/christmas-sale",
-      "expires": "2026-12-27T14:00:00.000Z",
-      "expires_raw": "2026-12-27T14:00:00Z"
     },
     {
       "id": "4520220",
@@ -3478,7 +3530,7 @@
     },
     {
       "id": "4554926",
-      "title": "3D FPS KABOOM THE FRONT LINE COMMANDO",
+      "title": "3D FPS Kaboom Tactical: Secret of Mist",
       "url": "https://architectofnexus.itch.io/kaboom-tactical",
       "author": "Architect of nexus",
       "author_url": "https://architectofnexus.itch.io/",

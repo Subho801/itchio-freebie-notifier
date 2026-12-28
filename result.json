@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-28T00:48:04.353Z",
+  "scraped_at": "2026-12-28T07:29:14.712Z",
   "pages_scraped": 200,
-  "total_found": 300,
+  "total_found": 295,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -17,19 +17,6 @@
       "sale_url": "https://itch.io/s/250546/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5778491",
-      "title": "TWELVEFOLD",
-      "url": "https://stoneseok.itch.io/twelvefold",
-      "author": "stone.seok",
-      "author_url": "https://stoneseok.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MDEyMzEzLnBuZw==/315x250%23c/VcwFVX.png",
-      "genre": "Action",
-      "blurb": "Raise an army in a war between 12 factions. Hold the gate for 15 seconds to keep what you earn.",
-      "sale_url": "https://itch.io/s/250172/twelvefold-early-access-launch-sale",
-      "expires": "2027-01-10T12:01:00.000Z",
-      "expires_raw": "2027-01-10T12:01:00Z"
     },
     {
       "id": "5748639",
@@ -290,6 +277,19 @@
       "sale_url": "https://itch.io/s/248150/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5725313",
+      "title": "Thronehex",
+      "url": "https://kosonm.itch.io/thronehex",
+      "author": "KOSON ASSETS",
+      "author_url": "https://kosonm.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjM0ODk2LnBuZw==/315x250%23c/wSaMme.png",
+      "genre": "Strategy",
+      "blurb": "Turn-based kingdom strategy on hexagons, out of old Romanian fairy tales. Ride, build, besiege, take the throne.",
+      "sale_url": "https://itch.io/s/251064/a-new-years-gift-thronehex-is-free-until-january-7",
+      "expires": "2027-01-07T21:59:00.000Z",
+      "expires_raw": "2027-01-07T21:59:00Z"
     },
     {
       "id": "5723094",
@@ -890,19 +890,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5581561",
-      "title": "UNWELCOME",
-      "url": "https://hollowbyte-studios.itch.io/unwelcome",
-      "author": "Hollowbyte Studios",
-      "author_url": "https://hollowbyte-studios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNzAzOTU2LnBuZw==/315x250%23c/ssXwg%2B.png",
-      "genre": "Survival",
-      "blurb": "Something is wrong. Something doesn't belong. An unsettling atmosphere where the unknown lurks around every corner.",
-      "sale_url": "https://itch.io/s/245143/christmas-sale",
-      "expires": "2026-12-28T07:15:00.000Z",
-      "expires_raw": "2026-12-28T07:15:00Z"
-    },
-    {
       "id": "5519515",
       "title": "Half Thawed [Early Access]",
       "url": "https://quietfrost-games-studio.itch.io/half-thawed",
@@ -1345,6 +1332,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5136095",
+      "title": "MEstri",
+      "url": "https://mestrigames.itch.io/mestri",
+      "author": "MEstriGames",
+      "author_url": "https://mestrigames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyOTI5OTczLnBuZw==/315x250%23c/lqJGg4.png",
+      "genre": "Simulation",
+      "blurb": "Cozy Chaos",
+      "sale_url": "https://itch.io/s/251031/greenhouse-update",
+      "expires": "2027-01-01T18:00:00.000Z",
+      "expires_raw": "2027-01-01T18:00:00Z"
+    },
+    {
       "id": "5460720",
       "title": "Dohyo - Road to Taizan",
       "url": "https://braindeadgames.itch.io/dohyo-road-to-taizan",
@@ -1398,7 +1398,7 @@
     },
     {
       "id": "5451925",
-      "title": "Timer Roulette",
+      "title": "13s Man",
       "url": "https://shi-django.itch.io/13s-man",
       "author": "Django",
       "author_url": "https://shi-django.itch.io/",
@@ -2372,6 +2372,19 @@
       "expires_raw": "2026-12-31T11:03:00Z"
     },
     {
+      "id": "5176678",
+      "title": "WELCOME HOME.exe",
+      "url": "https://rookiero.itch.io/welcome-home",
+      "author": "ROOKIERO",
+      "author_url": "https://rookiero.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMDAxODM4LnBuZw==/315x250%23c/P34rH%2B.png",
+      "genre": "Adventure",
+      "blurb": "A pixel-art about the neighbours in apartment 201, and the cost of being kept safe",
+      "sale_url": "https://itch.io/s/251126/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "3697219",
       "title": "de citri natura",
       "url": "https://nalio.itch.io/de-citri-natura",
@@ -2812,6 +2825,19 @@
       "sale_url": "https://itch.io/s/239411/winter-promotion-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "4992808",
+      "title": "Silent Decay",
+      "url": "https://xevorastudio.itch.io/silent-decay",
+      "author": "XevoraStudio",
+      "author_url": "https://xevorastudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzI5ODg4MjMyLnBuZw==/315x250%23c/BroL97.png",
+      "genre": "Survival",
+      "blurb": "First-person indie psychological horror game",
+      "sale_url": "https://itch.io/s/250162/winter-sale-2026",
+      "expires": "2027-01-01T18:00:00.000Z",
+      "expires_raw": "2027-01-01T18:00:00Z"
     },
     {
       "id": "4927425",
@@ -3813,97 +3839,6 @@
       "sale_url": "https://itch.io/s/240902/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4332731",
-      "title": "What Happened to Squad 7",
-      "url": "https://bluescarfgames.itch.io/what-happened-to-squad-7",
-      "author": "BlueScarfGames",
-      "author_url": "https://bluescarfgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NTg3ODM4LnBuZw==/315x250%23c/YGsdti.png",
-      "genre": "Visual Novel",
-      "blurb": "\"What Happened to Squad 7\" the Mystery Military Visual Novel",
-      "sale_url": "https://itch.io/s/236833/blue-scarf-games-winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4331491",
-      "title": "CULT OF FLIES",
-      "url": "https://alexander-wiseman.itch.io/cult-of-flies",
-      "author": "ALEXANDER",
-      "author_url": "https://alexander-wiseman.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2MjE2MDcxLnBuZw==/315x250%23c/jMPyFb.png",
-      "genre": "Adventure",
-      "blurb": "After the death of your grandmother, strange events occur and unravel the secret of her suicide.",
-      "sale_url": "https://itch.io/s/234363/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4329907",
-      "title": "Оторопевшее Соучастие",
-      "url": "https://felderbach.itch.io/otoropevsheesouchastie",
-      "author": "felderbach",
-      "author_url": "https://felderbach.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1ODUxNDE3LnBuZw==/315x250%23c/kPIHKJ.png",
-      "genre": "Adventure",
-      "blurb": "холодное и нет...",
-      "sale_url": "https://itch.io/s/242523/winter-sale",
-      "expires": "2027-01-04T22:00:00.000Z",
-      "expires_raw": "2027-01-04T22:00:00Z"
-    },
-    {
-      "id": "3466380",
-      "title": "Hellbound: Reign of El Diablo",
-      "url": "https://sodafrizz-og.itch.io/hellbound",
-      "author": "SodaFrizz",
-      "author_url": "https://sodafrizz-og.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3ODEzMTIwLnBuZw==/315x250%23c/6N6EHO.png",
-      "genre": "Visual Novel",
-      "blurb": "Zyne was a mob boss. Now he’s hellbound.",
-      "sale_url": "https://itch.io/s/234149/hellbound-winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3951915",
-      "title": "The Lost Painter",
-      "url": "https://ravenhome.itch.io/the-lost-painter",
-      "author": "Ravenhome",
-      "author_url": "https://ravenhome.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1NzkxNzIyLmdpZg==/315x250%23c/HxNm%2FS.gif",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/232022/dec-sale-new",
-      "expires": "2027-01-01T21:14:00.000Z",
-      "expires_raw": "2027-01-01T21:14:00Z"
-    },
-    {
-      "id": "2928801",
-      "title": "Apartment №202",
-      "url": "https://boxer-gaming.itch.io/apartment-202",
-      "author": "Boxer Gaming",
-      "author_url": "https://boxer-gaming.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyOTg1MTMyLnBuZw==/315x250%23c/3DE%2FDo.png",
-      "genre": "Adventure",
-      "blurb": "Some doors should never be opened",
-      "sale_url": "https://itch.io/s/216681/100-sale",
-      "expires": "2026-11-22T10:57:00.000Z",
-      "expires_raw": "2026-11-22T10:57:00Z"
-    },
-    {
-      "id": "4314628",
-      "title": "Sleep Demon",
-      "url": "https://ravenhome.itch.io/sleep-demon",
-      "author": "Ravenhome",
-      "author_url": "https://ravenhome.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1Nzc3NzgyLmdpZg==/315x250%23c/6B7hrp.gif",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/232022/dec-sale-new",
-      "expires": "2027-01-01T21:14:00.000Z",
-      "expires_raw": "2027-01-01T21:14:00Z"
     }
   ]
 }

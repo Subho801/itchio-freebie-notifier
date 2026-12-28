@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-27T21:00:43.196Z",
+  "scraped_at": "2026-12-28T00:48:04.353Z",
   "pages_scraped": 200,
-  "total_found": 303,
+  "total_found": 300,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -32,6 +32,19 @@
       "expires_raw": "2027-01-10T12:01:00Z"
     },
     {
+      "id": "5748639",
+      "title": "City Gunner",
+      "url": "https://klovak.itch.io/city-gunner",
+      "author": "Klovak",
+      "author_url": "https://klovak.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0OTA2OTUzLnBuZw==/315x250%23c/zHyILW.png",
+      "genre": "Shooter",
+      "blurb": "Drift hard, shoot straight, and don't run out of gas.",
+      "sale_url": "https://itch.io/s/250649/city-gunner-free-early-access",
+      "expires": "2027-01-10T18:00:00.000Z",
+      "expires_raw": "2027-01-10T18:00:00Z"
+    },
+    {
       "id": "5772934",
       "title": "Dead Signal",
       "url": "https://semleven.itch.io/dead-signal",
@@ -41,19 +54,6 @@
       "genre": null,
       "blurb": null,
       "sale_url": "https://itch.io/s/250585/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5771849",
-      "title": "Throne Of Blood",
-      "url": "https://therow201.itch.io/throne-of-blood",
-      "author": "RoIndie - Studio",
-      "author_url": "https://therow201.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0OTc2NDY3LnBuZw==/315x250%23c/Zy%2Bvp4.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/250350/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -271,7 +271,7 @@
       "url": "https://madi-games.itch.io/neurowire",
       "author": "Madi Games",
       "author_url": "https://madi-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NzQzODI3LmpwZw==/315x250%23c/sQ%2B9xt.jpg",
+      "image": "https://img.itch.zone/aW1nLzM1MTAwNDkyLmdpZg==/315x250%23c/G9pIfR.gif",
       "genre": "Action",
       "blurb": "Hack. Hide. Survive the night.",
       "sale_url": "https://itch.io/s/247979/winter-sale-2026",
@@ -942,19 +942,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5569961",
-      "title": "Arcade",
-      "url": "https://prionstudios.itch.io/arcade",
-      "author": "PrionStudios",
-      "author_url": "https://prionstudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNjQ0MzQ3LmpwZw==/315x250%23c/qDhWCe.jpg",
-      "genre": null,
-      "blurb": "6 Games - 2 Multiplayer: Snake & Pong",
-      "sale_url": "https://itch.io/s/239267/arcade-releasechristmas-special",
-      "expires": "2026-12-26T22:59:00.000Z",
-      "expires_raw": "2026-12-26T22:59:00Z"
-    },
-    {
       "id": "5566642",
       "title": "Blade Slash",
       "url": "https://bix-studios.itch.io/blade-slash",
@@ -1057,19 +1044,6 @@
       "sale_url": "https://itch.io/s/240650/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5536895",
-      "title": "Property Party: Real Estate Board Game - Emlak Oyunu",
-      "url": "https://alabig.itch.io/property-party-real-estate-board-game-emlak-oyunu",
-      "author": "Alabig",
-      "author_url": "https://alabig.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNDI4NDY5LnBuZw==/315x250%23c/qWi2jH.png",
-      "genre": "Strategy",
-      "blurb": "Buy properties, bankrupt your friends! Up to 8 players via LAN/Radmin, local hotseat, or smart bots.",
-      "sale_url": "https://itch.io/s/244598/new-year",
-      "expires": "2026-12-27T21:00:00.000Z",
-      "expires_raw": "2026-12-27T21:00:00Z"
     },
     {
       "id": "5335454",
@@ -1837,6 +1811,45 @@
       "sale_url": "https://itch.io/s/240650/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5330875",
+      "title": "Where the Raven Flies",
+      "url": "https://raveniron.itch.io/where-the-raven-flies",
+      "author": "Raven Iron Games",
+      "author_url": "https://raveniron.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDQyNTAxLnBuZw==/315x250%23c/RdeSZX.png",
+      "genre": "Action",
+      "blurb": "Carry the king's dispatches past archers, gates and trebuchets. A medieval courier flight adventure.",
+      "sale_url": "https://itch.io/s/217202/welcome-to-raven-iron",
+      "expires": "2027-01-04T23:45:00.000Z",
+      "expires_raw": "2027-01-04T23:45:00Z"
+    },
+    {
+      "id": "5330853",
+      "title": "Tanks Anyway",
+      "url": "https://raveniron.itch.io/tanks-anyway",
+      "author": "Raven Iron Games",
+      "author_url": "https://raveniron.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDQyNzE0LmpwZw==/315x250%23c/EoHYDj.jpg",
+      "genre": "Action",
+      "blurb": "A turn-based 3D tank artillery comedy. We appreciate your visit. Please hold still.",
+      "sale_url": "https://itch.io/s/217202/welcome-to-raven-iron",
+      "expires": "2027-01-04T23:45:00.000Z",
+      "expires_raw": "2027-01-04T23:45:00Z"
+    },
+    {
+      "id": "5330883",
+      "title": "Roadblock Rodeo",
+      "url": "https://raveniron.itch.io/roadblock-rodeo",
+      "author": "Raven Iron Games",
+      "author_url": "https://raveniron.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDQyNzQ0LnBuZw==/315x250%23c/aZsUUL.png",
+      "genre": "Racing",
+      "blurb": "Steal a car and shake every cop in a neon 80s night city. A street-level chase game.",
+      "sale_url": "https://itch.io/s/217202/welcome-to-raven-iron",
+      "expires": "2027-01-04T23:45:00.000Z",
+      "expires_raw": "2027-01-04T23:45:00Z"
     },
     {
       "id": "5327862",
@@ -2892,19 +2905,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "4914514",
-      "title": "Monster (S)mash",
-      "url": "https://dorngertzer.itch.io/monster-smash",
-      "author": "Dorngertzer",
-      "author_url": "https://dorngertzer.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMjg5NTEyLnBuZw==/315x250%23c/7lqblT.png",
-      "genre": "Card Game",
-      "blurb": "Monster colony showdown strategy card game",
-      "sale_url": "https://itch.io/s/218068/early-development-sale",
-      "expires": "2027-01-01T06:40:00.000Z",
-      "expires_raw": "2027-01-01T06:40:00Z"
-    },
-    {
       "id": "4956215",
       "title": "Legend of Kiara Dragon revival",
       "url": "https://liyn-lyran.itch.io/legend-of-kiara-dragon-revival",
@@ -3904,45 +3904,6 @@
       "sale_url": "https://itch.io/s/232022/dec-sale-new",
       "expires": "2027-01-01T21:14:00.000Z",
       "expires_raw": "2027-01-01T21:14:00Z"
-    },
-    {
-      "id": "4300884",
-      "title": "Funni Sport Games",
-      "url": "https://yukandhank.itch.io/funni-sport-games",
-      "author": "Yukandhan",
-      "author_url": "https://yukandhank.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1NjUyODI0LnBuZw==/315x250%23c/cW7R90.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/245887/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4293458",
-      "title": "Venus_Trinity",
-      "url": "https://dtrnc.itch.io/venus-trintity",
-      "author": "dtrnc",
-      "author_url": "https://dtrnc.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1NjA1NTQxLnBuZw==/315x250%23c/Ej4m4a.png",
-      "genre": "Simulation",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/244233/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4264696",
-      "title": "NineLives",
-      "url": "https://abidzzz.itch.io/ninelives",
-      "author": "Abid",
-      "author_url": "https://abidzzz.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI1NTE1NTc3LnBuZw==/315x250%23c/4Gk%2FdS.png",
-      "genre": "Platformer",
-      "blurb": "A fast, chaotic platformer where a cat survives pure nonsense with skill alone.",
-      "sale_url": "https://itch.io/s/232632/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     }
   ]
 }

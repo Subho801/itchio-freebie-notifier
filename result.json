@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-29T01:48:23.465Z",
+  "scraped_at": "2026-12-29T08:53:43.746Z",
   "pages_scraped": 200,
-  "total_found": 317,
+  "total_found": 313,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5815340",
+      "title": "Falling Legend: The Game",
+      "url": "https://falling-legend.itch.io/falling-legend-the-game",
+      "author": "Falling Legend",
+      "author_url": "https://falling-legend.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MjUyODExLnBuZw==/315x250%23c/JqkSMI.png",
+      "genre": "Platformer",
+      "blurb": "Jump, dodge, collect music notes, and explore neon worlds powered by original Falling Legend music!",
+      "sale_url": "https://itch.io/s/252013/falling-legend-launch-celebration",
+      "expires": "2027-01-06T05:59:00.000Z",
+      "expires_raw": "2027-01-06T05:59:00Z"
+    },
     {
       "id": "5810608",
       "title": "Tank Islands — Offline Edition",
@@ -1384,6 +1397,19 @@
       "expires_raw": "2027-02-18T12:25:00Z"
     },
     {
+      "id": "5523549",
+      "title": "Steel Wake",
+      "url": "https://chokdeegame.itch.io/steel-wake",
+      "author": "chokdeegame",
+      "author_url": "https://chokdeegame.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzMzMxMDE1LnBuZw==/315x250%23c/ZPXODS.png",
+      "genre": "Shooter",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/239251/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5509488",
       "title": "Vigilia",
       "url": "https://mashiloo.itch.io/vigilia",
@@ -2604,6 +2630,19 @@
       "sale_url": "https://itch.io/s/245346/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "4679974",
+      "title": "Garage Sale Odyssey",
+      "url": "https://spoonweaver.itch.io/garage-sale-odyssey",
+      "author": "Spoonweaver",
+      "author_url": "https://spoonweaver.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxMTUwNzQ3LnBuZw==/315x250%23c/oLnko8.png",
+      "genre": "Simulation",
+      "blurb": "A game where you go to garage sales.",
+      "sale_url": "https://itch.io/s/207799/garage-sale",
+      "expires": "2030-10-19T15:11:00.000Z",
+      "expires_raw": "2030-10-19T15:11:00Z"
     },
     {
       "id": "4930141",
@@ -4034,97 +4073,6 @@
       "sale_url": "https://itch.io/s/216010/bob-the-killer-100-off-sale-2026",
       "expires": "2026-12-31T22:00:00.000Z",
       "expires_raw": "2026-12-31T22:00:00Z"
-    },
-    {
-      "id": "4427988",
-      "title": "ChoronosCityAİDetective",
-      "url": "https://gamebuegar.itch.io/choronoscityadetective",
-      "author": "GameBuegar",
-      "author_url": "https://gamebuegar.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2Mzg0OTA1LnBuZw==/315x250%23c/8y2Wow.png",
-      "genre": "Strategy",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/197030/im-offering-a-discount-on-my-game",
-      "expires": "2026-12-30T17:50:00.000Z",
-      "expires_raw": "2026-12-30T17:50:00Z"
-    },
-    {
-      "id": "4425433",
-      "title": "Haunt Watch",
-      "url": "https://blackdevgames.itch.io/haunt-watch",
-      "author": "BLACKDEV GAMES",
-      "author_url": "https://blackdevgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2MzY5Njc2LnBuZw==/315x250%23c/hb7k0D.png",
-      "genre": null,
-      "blurb": null,
-      "sale_url": "https://itch.io/s/195389/gift-key-for-haunt-watch",
-      "expires": "2031-12-06T18:05:00.000Z",
-      "expires_raw": "2031-12-06T18:05:00Z"
-    },
-    {
-      "id": "4410204",
-      "title": "Block Ace",
-      "url": "https://whatnotstudios.itch.io/block-ace",
-      "author": "Whatnot",
-      "author_url": "https://whatnotstudios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2MjgxMTMzLnBuZw==/315x250%23c/DwyWxx.png",
-      "genre": "Shooter",
-      "blurb": "Pilot your fighter ship to clear the falling blocks!",
-      "sale_url": "https://itch.io/s/179797/claim-collection-2026",
-      "expires": "2027-01-15T07:00:00.000Z",
-      "expires_raw": "2027-01-15T07:00:00Z"
-    },
-    {
-      "id": "4405770",
-      "title": "Lord of Chaos",
-      "url": "https://hexnut-studios.itch.io/lord-of-chaos",
-      "author": "Hexnut Studios",
-      "author_url": "https://hexnut-studios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3Nzc1Mjk3LnBuZw==/315x250%23c/GZMMek.png",
-      "genre": "Adventure",
-      "blurb": "You were never meant to leave. A PSX-style horror game.",
-      "sale_url": "https://itch.io/s/239855/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4359651",
-      "title": "Bunny's Quest",
-      "url": "https://friendlychickens.itch.io/bunnys-quest",
-      "author": "FriendlyChickens",
-      "author_url": "https://friendlychickens.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2MDc3ODg5LnBuZw==/315x250%23c/nM7Ecx.png",
-      "genre": "Action",
-      "blurb": "Guide Bunny through ever-changing mazes, outsmart dangerous enemies, and defend your turf!",
-      "sale_url": "https://itch.io/s/244040/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4393463",
-      "title": "Duskhold",
-      "url": "https://forsakenmike.itch.io/duskhold",
-      "author": "ForsakenMike",
-      "author_url": "https://forsakenmike.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0OTQ1NDE5LnBuZw==/315x250%23c/gpphwg.png",
-      "genre": "Strategy",
-      "blurb": "Descend into the dungeon. How far can you go?",
-      "sale_url": "https://itch.io/s/249023/sale",
-      "expires": "2027-01-01T00:39:00.000Z",
-      "expires_raw": "2027-01-01T00:39:00Z"
-    },
-    {
-      "id": "4392729",
-      "title": "Your City",
-      "url": "https://blackdevgames.itch.io/your-city",
-      "author": "BLACKDEV GAMES",
-      "author_url": "https://blackdevgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2MjE0OTkwLnBuZw==/315x250%23c/KIkkva.png",
-      "genre": "Simulation",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/246042/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     }
   ]
 }

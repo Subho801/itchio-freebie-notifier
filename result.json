@@ -1,35 +1,22 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-29T08:53:43.746Z",
+  "scraped_at": "2026-12-29T16:55:47.093Z",
   "pages_scraped": 200,
-  "total_found": 313,
+  "total_found": 308,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
-      "id": "5815340",
-      "title": "Falling Legend: The Game",
-      "url": "https://falling-legend.itch.io/falling-legend-the-game",
-      "author": "Falling Legend",
-      "author_url": "https://falling-legend.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MjUyODExLnBuZw==/315x250%23c/JqkSMI.png",
-      "genre": "Platformer",
-      "blurb": "Jump, dodge, collect music notes, and explore neon worlds powered by original Falling Legend music!",
-      "sale_url": "https://itch.io/s/252013/falling-legend-launch-celebration",
-      "expires": "2027-01-06T05:59:00.000Z",
-      "expires_raw": "2027-01-06T05:59:00Z"
-    },
-    {
-      "id": "5810608",
-      "title": "Tank Islands — Offline Edition",
-      "url": "https://prostyjarechy.itch.io/tank-islands-offline",
-      "author": "ProstyjaRechy",
-      "author_url": "https://prostyjarechy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
-      "genre": "Strategy",
-      "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
-      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
+      "id": "5821266",
+      "title": "Actuarially, What Have I Learned!(PC)",
+      "url": "https://teddy-he.itch.io/actuarially-what-have-i-learnedpc",
+      "author": "Teddy_He",
+      "author_url": "https://teddy-he.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1Mjk0MzY5LmpwZw==/315x250%23c/MGn%2Fvr.jpg",
+      "genre": "Simulation",
+      "blurb": "You made it into actuarial science. Congratulations. The hard part is only just beginning…",
+      "sale_url": "https://itch.io/s/252348/launch-celebration-100-off",
+      "expires": "2027-01-01T11:59:00.000Z",
+      "expires_raw": "2027-01-01T11:59:00Z"
     },
     {
       "id": "5810609",
@@ -45,15 +32,15 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5809050",
-      "title": "The Last Snowball Warrior",
-      "url": "https://zqskk007.itch.io/the-last-snowball-warrior",
-      "author": "zqskk007",
-      "author_url": "https://zqskk007.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MjA5NjM4LnBuZw==/315x250%23c/YeH3El.png",
-      "genre": "Action",
-      "blurb": "Snowball Fun! Dodge the green team, grab six power-ups and beat the Snow King. A solo, offline snowball fight.",
-      "sale_url": "https://itch.io/s/251873/winter-sale-2026",
+      "id": "5810608",
+      "title": "Tank Islands — Offline Edition",
+      "url": "https://prostyjarechy.itch.io/tank-islands-offline",
+      "author": "ProstyjaRechy",
+      "author_url": "https://prostyjarechy.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
+      "genre": "Strategy",
+      "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
+      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -129,7 +116,7 @@
       "author": "PAUL'S GAMES STUDIO",
       "author_url": "https://pauls-games-studio.itch.io/",
       "image": "https://img.itch.zone/aW1nLzM1MjA3MjMwLmdpZg==/315x250%23c/2GTE%2BK.gif",
-      "genre": "Adventure",
+      "genre": "Role Playing",
       "blurb": "Ride through a kingdom caught in a repeating day and uncover a third ending in this PS1-inspired adventure.",
       "sale_url": "https://itch.io/s/250546/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
@@ -214,6 +201,19 @@
       "expires_raw": "2027-01-08T05:59:00Z"
     },
     {
+      "id": "5753953",
+      "title": "Apex GP",
+      "url": "https://vermithorgamaes.itch.io/apex-gp",
+      "author": "Vermithor Games",
+      "author_url": "https://vermithorgamaes.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0ODM4OTgzLmpwZw==/315x250%23c/0LzGk1.jpg",
+      "genre": "Racing",
+      "blurb": "3D open-wheel motorsport racing with 8 circuits, pit stops, championship mode, and live multiplayer.",
+      "sale_url": "https://itch.io/s/252481/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5750444",
       "title": "Maqlob",
       "url": "https://takya.itch.io/maqlob",
@@ -277,19 +277,6 @@
       "sale_url": "https://itch.io/s/248531/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5741178",
-      "title": "Soul Deletion",
-      "url": "https://evilogre.itch.io/soul-deletion",
-      "author": "evilogre",
-      "author_url": "https://evilogre.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0OTI4NDY5LnBuZw==/315x250%23c/E2vaj%2B.png",
-      "genre": "Survival",
-      "blurb": "Gather soul fragments, dodge falling cages and hide from a walking TV in two chapters of pixel art survival horror.",
-      "sale_url": "https://itch.io/s/248177/merry-christmas",
-      "expires": "2027-01-01T19:31:00.000Z",
-      "expires_raw": "2027-01-01T19:31:00Z"
     },
     {
       "id": "5736236",
@@ -485,32 +472,6 @@
       "sale_url": "https://itch.io/s/246164/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5684331",
-      "title": "Pop the Factory",
-      "url": "https://rexvaga.itch.io/pop-the-factory",
-      "author": "RexVaga",
-      "author_url": "https://rexvaga.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MzU1ODIxLnBuZw==/315x250%23c/DN4d9r.png",
-      "genre": "Simulation",
-      "blurb": "The bubble-wrap line ran all weekend. Time to pop your way in.",
-      "sale_url": "https://itch.io/s/246314/pop-the-factory-crush-the-cans-giveaway",
-      "expires": "2026-12-29T15:48:00.000Z",
-      "expires_raw": "2026-12-29T15:48:00Z"
-    },
-    {
-      "id": "5684328",
-      "title": "Crush the Cans",
-      "url": "https://rexvaga.itch.io/crush-the-cans",
-      "author": "RexVaga",
-      "author_url": "https://rexvaga.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MzU1NTM0LnBuZw==/315x250%23c/AOORot.png",
-      "genre": "Simulation",
-      "blurb": "Clear the depot one can, one cart, and one bale at a time.",
-      "sale_url": "https://itch.io/s/246314/pop-the-factory-crush-the-cans-giveaway",
-      "expires": "2026-12-29T15:48:00.000Z",
-      "expires_raw": "2026-12-29T15:48:00Z"
     },
     {
       "id": "5693491",
@@ -1163,19 +1124,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5581561",
-      "title": "UNWELCOME",
-      "url": "https://hollowbyte-studios.itch.io/unwelcome",
-      "author": "Hollowbyte Studios",
-      "author_url": "https://hollowbyte-studios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNzAzOTU2LnBuZw==/315x250%23c/ssXwg%2B.png",
-      "genre": "Survival",
-      "blurb": "Something is wrong. Something doesn't belong. An unsettling atmosphere where the unknown lurks around every corner.",
-      "sale_url": "https://itch.io/s/251401/new-years-sale",
-      "expires": "2027-01-04T13:45:00.000Z",
-      "expires_raw": "2027-01-04T13:45:00Z"
-    },
-    {
       "id": "5519515",
       "title": "Half Thawed [Early Access]",
       "url": "https://quietfrost-games-studio.itch.io/half-thawed",
@@ -1691,7 +1639,7 @@
       "image": "https://img.itch.zone/aW1nLzMzMjE5NjA3LnBuZw==/315x250%23c/ZdW25p.png",
       "genre": null,
       "blurb": "A pshycological liminal horror game about ending your shift",
-      "sale_url": "https://itch.io/s/240801/winter-sale-2026",
+      "sale_url": "https://itch.io/s/240801/the-broken-elevator-free-for-winter-sale",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -4060,19 +4008,6 @@
       "sale_url": "https://itch.io/s/239743/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4352757",
-      "title": "Bob the Killer 2",
-      "url": "https://sanersstudio.itch.io/bobthekiller2-classic",
-      "author": "Saners Studio™",
-      "author_url": "https://sanersstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI2Nzg3ODEyLnBuZw==/315x250%23c/QS%2F%2FBv.png",
-      "genre": "Survival",
-      "blurb": "You are stuck in a factory and need to find keys to escape but there is someone else stuck there...",
-      "sale_url": "https://itch.io/s/216010/bob-the-killer-100-off-sale-2026",
-      "expires": "2026-12-31T22:00:00.000Z",
-      "expires_raw": "2026-12-31T22:00:00Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-29T22:33:29.263Z",
+  "scraped_at": "2026-12-30T02:58:56.284Z",
   "pages_scraped": 200,
   "total_found": 309,
   "stopped_reason": "max_pages_reached",
@@ -901,6 +901,19 @@
       "sale_url": "https://itch.io/s/239048/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5621048",
+      "title": "The UNLIT LINE",
+      "url": "https://infinitypulse-studio.itch.io/the-unlit-line",
+      "author": "infinitypulse-studio",
+      "author_url": "https://infinitypulse-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTU0NTA2LnBuZw==/315x250%23c/wLfEC6.png",
+      "genre": null,
+      "blurb": "Explore forgotten tunnels. Solve the machinery. Survive the dark.",
+      "sale_url": "https://itch.io/s/252202/winter-sale-2026",
+      "expires": "2026-12-31T19:00:00.000Z",
+      "expires_raw": "2026-12-31T19:00:00Z"
     },
     {
       "id": "5620345",
@@ -3111,19 +3124,6 @@
       "sale_url": "https://itch.io/s/246935/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5026944",
-      "title": "Century Strategist",
-      "url": "https://zvenyyy.itch.io/century-strategist",
-      "author": "zvenyyy",
-      "author_url": "https://zvenyyy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwMTg5MTcyLnBuZw==/315x250%23c/28Vo%2Fe.png",
-      "genre": "Strategy",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/245815/winter-sale-2026",
-      "expires": "2026-12-30T02:54:00.000Z",
-      "expires_raw": "2026-12-30T02:54:00Z"
     },
     {
       "id": "4879093",

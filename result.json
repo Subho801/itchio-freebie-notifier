@@ -1,10 +1,36 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-30T17:54:16.514Z",
+  "scraped_at": "2026-12-30T23:10:45.955Z",
   "pages_scraped": 200,
-  "total_found": 296,
+  "total_found": 289,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5851429",
+      "title": "MeadowDream",
+      "url": "https://hellbos.itch.io/meadow",
+      "author": "BossDev",
+      "author_url": "https://hellbos.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NDkzNDIxLnBuZw==/315x250%23c/oSnBGm.png",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/253644/beta-sale",
+      "expires": "2027-01-06T22:20:00.000Z",
+      "expires_raw": "2027-01-06T22:20:00Z"
+    },
+    {
+      "id": "5847613",
+      "title": "Bone Colletions",
+      "url": "https://braindeadgames.itch.io/bone-colletions",
+      "author": "BrainDead Games Studio",
+      "author_url": "https://braindeadgames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NDY1NDI1LnBuZw==/315x250%23c/Mvg%2Blk.png",
+      "genre": "Fighting",
+      "blurb": "Collect the Debt",
+      "sale_url": "https://itch.io/s/253488/bone-colletions-early-access-release-sale",
+      "expires": "2027-01-03T18:07:00.000Z",
+      "expires_raw": "2027-01-03T18:07:00Z"
+    },
     {
       "id": "5844234",
       "title": "Animal supermarket",
@@ -123,19 +149,6 @@
       "expires_raw": "2027-01-01T11:59:00Z"
     },
     {
-      "id": "5810608",
-      "title": "Tank Islands — Offline Edition",
-      "url": "https://prostyjarechy.itch.io/tank-islands-offline",
-      "author": "ProstyjaRechy",
-      "author_url": "https://prostyjarechy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
-      "genre": "Strategy",
-      "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
-      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5810609",
       "title": "Yolka Drive — Offline Edition",
       "url": "https://prostyjarechy.itch.io/yolka-drive-offline",
@@ -144,6 +157,19 @@
       "image": "https://img.itch.zone/aW1nLzM1MjIwNTY0LnBuZw==/315x250%23c/8FBI2u.png",
       "genre": "Racing",
       "blurb": "Carry a decorated Christmas tree through snowy traffic, even without an internet connection.",
+      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5810608",
+      "title": "Tank Islands — Offline Edition",
+      "url": "https://prostyjarechy.itch.io/tank-islands-offline",
+      "author": "ProstyjaRechy",
+      "author_url": "https://prostyjarechy.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
+      "genre": "Strategy",
+      "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
       "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
@@ -225,19 +251,6 @@
       "sale_url": "https://itch.io/s/250546/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5783944",
-      "title": "Nachtbahn",
-      "url": "https://motatodev.itch.io/nachtbahn",
-      "author": "MotatoDev",
-      "author_url": "https://motatodev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MzU1NDcxLmpwZw==/315x250%23c/Xv2V4U.jpg",
-      "genre": "Racing",
-      "blurb": "A motorcycle ride on the autobahn + time trials",
-      "sale_url": "https://itch.io/s/253405/100-off-sale",
-      "expires": "2026-12-30T22:00:00.000Z",
-      "expires_raw": "2026-12-30T22:00:00Z"
     },
     {
       "id": "5781349",
@@ -2164,19 +2177,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5333758",
-      "title": "Dark Signal",
-      "url": "https://rapth.itch.io/dark-signal",
-      "author": "Rapth",
-      "author_url": "https://rapth.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNTU2MzQ4LnBuZw==/315x250%23c/Wy7%2Fo7.png",
-      "genre": "Adventure",
-      "blurb": "Co-op Sci-fi Horror Game, that takes place in a space station orbiting a black hole",
-      "sale_url": "https://itch.io/s/228983/dark-signal-price-change",
-      "expires": "2026-12-30T21:00:00.000Z",
-      "expires_raw": "2026-12-30T21:00:00Z"
-    },
-    {
       "id": "5331912",
       "title": "Feeling Tanky",
       "url": "https://braindeadgames.itch.io/feeling-tanky",
@@ -2227,6 +2227,19 @@
       "sale_url": "https://itch.io/s/217202/welcome-to-raven-iron",
       "expires": "2027-01-04T23:45:00.000Z",
       "expires_raw": "2027-01-04T23:45:00Z"
+    },
+    {
+      "id": "5329827",
+      "title": "CraterFront: The Long Night",
+      "url": "https://mihosoft.itch.io/craterfront-the-long-night",
+      "author": "mihosoft",
+      "author_url": "https://mihosoft.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMyMDM0MzE5LnBuZw==/315x250%23c/1KoKaA.png",
+      "genre": "Strategy",
+      "blurb": "RTS game on the Moon! Build a lunar base, race the sunset, and keep the lights on while a rival commander closes in.",
+      "sale_url": "https://itch.io/s/253492/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5327862",
@@ -2487,19 +2500,6 @@
       "sale_url": "https://itch.io/s/217064/ward-09-the-last-patient-is-free-for-winter",
       "expires": "2026-12-31T18:29:00.000Z",
       "expires_raw": "2026-12-31T18:29:00Z"
-    },
-    {
-      "id": "4947041",
-      "title": "Until Midnight Pastry Shop",
-      "url": "https://quickedges.itch.io/until-midnight-pastry-shop",
-      "author": "Quick edges",
-      "author_url": "https://quickedges.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMjYwODMyLnBuZw==/315x250%23c/U1PA3w.png",
-      "genre": "Simulation",
-      "blurb": "Pastry Shop Job Simulator",
-      "sale_url": "https://itch.io/s/214032/until-midnight-pastry-shop-is-currently-free",
-      "expires": "2026-12-11T22:55:00.000Z",
-      "expires_raw": "2026-12-11T22:55:00Z"
     },
     {
       "id": "5256860",
@@ -3620,19 +3620,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "4745655",
-      "title": "They Live",
-      "url": "https://pamukdevstuffs.itch.io/they-live",
-      "author": "PamukDevStuff",
-      "author_url": "https://pamukdevstuffs.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5MDA2NDQxLmdpZg==/315x250%23c/%2FrpMjV.gif",
-      "genre": "Survival",
-      "blurb": "Rogue Lite Horror",
-      "sale_url": "https://itch.io/s/210495/they-live-also-in-halloween",
-      "expires": "2132-06-25T21:58:00.000Z",
-      "expires_raw": "2132-06-25T21:58:00Z"
-    },
-    {
       "id": "4712956",
       "title": "Hotdog Killer [Full Game]",
       "url": "https://imranaziz.itch.io/hotdogkiller",
@@ -3763,32 +3750,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "4694923",
-      "title": "The last drop of beer!",
-      "url": "https://bineuron.itch.io/the-last-drop-of-beer",
-      "author": "BiNeuron",
-      "author_url": "https://bineuron.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3OTc4OTg3LnBuZw==/315x250%23c/Yyq%2F1Z.png",
-      "genre": "Simulation",
-      "blurb": "Horror Game",
-      "sale_url": "https://itch.io/s/200276/sales-horror-games",
-      "expires": "2026-12-30T21:30:00.000Z",
-      "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
-      "id": "4694735",
-      "title": "Morgland",
-      "url": "https://bineuron.itch.io/morgland",
-      "author": "BiNeuron",
-      "author_url": "https://bineuron.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3OTc4MTA3LnBuZw==/315x250%23c/5ePcaC.png",
-      "genre": "Simulation",
-      "blurb": "Horror Game",
-      "sale_url": "https://itch.io/s/200276/sales-horror-games",
-      "expires": "2026-12-30T21:30:00.000Z",
-      "expires_raw": "2026-12-30T21:30:00Z"
-    },
-    {
       "id": "3995786",
       "title": "Hellbound 2: Ghost of El Diablo",
       "url": "https://sodafrizz-og.itch.io/hellbound-ghost-of-el-diablo",
@@ -3800,58 +3761,6 @@
       "sale_url": "https://itch.io/s/234149/hellbound-winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4689869",
-      "title": "Beat//Slicer",
-      "url": "https://xtremezero.itch.io/beat-slicer",
-      "author": "XtremeZero",
-      "author_url": "https://xtremezero.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MjYzMDM2LmdpZg==/315x250%23c/9BSzh9.gif",
-      "genre": "Rhythm",
-      "blurb": "Feel the rhythm and slice the beat!",
-      "sale_url": "https://itch.io/s/227277/winter-sales",
-      "expires": "2027-01-01T08:00:00.000Z",
-      "expires_raw": "2027-01-01T08:00:00Z"
-    },
-    {
-      "id": "4504538",
-      "title": "Without A Trace",
-      "url": "https://obsessiondev.itch.io/without-a-trace",
-      "author": "obsession",
-      "author_url": "https://obsessiondev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3OTA2ODQ1LnBuZw==/315x250%23c/%2FHM8Dw.png",
-      "genre": "Adventure",
-      "blurb": "A short PSX-style psychological horror game about a girl trapped in a strange liminal world.",
-      "sale_url": "https://itch.io/s/241879/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4673812",
-      "title": "Garden Bugs TD",
-      "url": "https://mando37.itch.io/garden-bugs",
-      "author": "Mando37",
-      "author_url": "https://mando37.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3ODUyMzc4LnBuZw==/315x250%23c/QDjCB%2F.png",
-      "genre": "Strategy",
-      "blurb": "Simple Plant & Bug Related Tower Defense",
-      "sale_url": "https://itch.io/s/240174/mando37-winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4657077",
-      "title": "Terminal X",
-      "url": "https://sossinaydev.itch.io/terminal-x",
-      "author": "sossinayDev",
-      "author_url": "https://sossinaydev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MzU3Nzc2LnBuZw==/315x250%23c/yfAujb.png",
-      "genre": "Simulation",
-      "blurb": "A nice little spaceport simulation",
-      "sale_url": "https://itch.io/s/246865/christmas-sale",
-      "expires": "2026-12-31T23:00:00.000Z",
-      "expires_raw": "2026-12-31T23:00:00Z"
     }
   ]
 }

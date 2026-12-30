@@ -1,10 +1,88 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-30T02:58:56.284Z",
+  "scraped_at": "2026-12-30T10:23:02.676Z",
   "pages_scraped": 200,
-  "total_found": 309,
+  "total_found": 308,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5837824",
+      "title": "Experience Windows 12 Pro .",
+      "url": "https://ahmedpro10.itch.io/windows12pro",
+      "author": "ahmedpro10",
+      "author_url": "https://ahmedpro10.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NDAyMjI2LnBuZw==/315x250%23c/UbRO7f.png",
+      "genre": "Simulation",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/253074/windows-12-free-for-limited-time",
+      "expires": "2027-01-02T07:08:00.000Z",
+      "expires_raw": "2027-01-02T07:08:00Z"
+    },
+    {
+      "id": "5837117",
+      "title": "Harbor to Horn: Sailing Simulator (Demo)",
+      "url": "https://theelchapo.itch.io/harbor-to-horn",
+      "author": "TheElChapo",
+      "author_url": "https://theelchapo.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1Mzk2ODYwLnBuZw==/315x250%23c/luwgDp.png",
+      "genre": "Simulation",
+      "blurb": "Sailing Simulator",
+      "sale_url": "https://itch.io/s/253043/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5827555",
+      "title": "SCRIPT KITTY: CITYHAWK",
+      "url": "https://callmeplayful.itch.io/cityhawk",
+      "author": "THE PLAYFUL UNiVERSE",
+      "author_url": "https://callmeplayful.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1Mzk3MjEwLmdpZg==/315x250%23c/2N%2BhGp.gif",
+      "genre": "Action",
+      "blurb": "You’re a cat on skates. Hook a van, swing through traffic, and meet your friends on the roof.",
+      "sale_url": "https://itch.io/s/252996/cityhawk-launch",
+      "expires": "2027-01-06T04:19:00.000Z",
+      "expires_raw": "2027-01-06T04:19:00Z"
+    },
+    {
+      "id": "5832986",
+      "title": "Echo Cave",
+      "url": "https://mirazizalizadegmailcom.itch.io/echo-cave",
+      "author": "Miraziz Alizade",
+      "author_url": "https://mirazizalizadegmailcom.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MzY5MTEwLnBuZw==/315x250%23c/zJfZcT.png",
+      "genre": "Survival",
+      "blurb": "See with sound. Try not to scream. A co-op horror comedy for 2 to 4 friends.",
+      "sale_url": "https://itch.io/s/252991/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5833878",
+      "title": "Primal Slideee Mayhem",
+      "url": "https://hobakbagames.itch.io/primalslideee-mayhem",
+      "author": "Hobakba Games",
+      "author_url": "https://hobakbagames.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1Mzc2MTQ2LnBuZw==/315x250%23c/OVS4CA.png",
+      "genre": "Racing",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/252903/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5810160",
+      "title": "Gus's Card Shop",
+      "url": "https://xzgur.itch.io/gus-card-shop",
+      "author": "xzgur",
+      "author_url": "https://xzgur.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NDE4MDQwLmdpZg==/315x250%23c/ZdCJVS.gif",
+      "genre": "Simulation",
+      "blurb": "A cozy TCG card shop simulator: open booster packs, run the shop, find the one card Gus never did.",
+      "sale_url": "https://itch.io/s/252680/guss-card-shop-launch-sale",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5823747",
       "title": "Chroma",
@@ -32,19 +110,6 @@
       "expires_raw": "2027-01-01T11:59:00Z"
     },
     {
-      "id": "5810608",
-      "title": "Tank Islands — Offline Edition",
-      "url": "https://prostyjarechy.itch.io/tank-islands-offline",
-      "author": "ProstyjaRechy",
-      "author_url": "https://prostyjarechy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
-      "genre": "Strategy",
-      "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
-      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5810609",
       "title": "Yolka Drive — Offline Edition",
       "url": "https://prostyjarechy.itch.io/yolka-drive-offline",
@@ -53,6 +118,19 @@
       "image": "https://img.itch.zone/aW1nLzM1MjIwNTY0LnBuZw==/315x250%23c/8FBI2u.png",
       "genre": "Racing",
       "blurb": "Carry a decorated Christmas tree through snowy traffic, even without an internet connection.",
+      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5810608",
+      "title": "Tank Islands — Offline Edition",
+      "url": "https://prostyjarechy.itch.io/tank-islands-offline",
+      "author": "ProstyjaRechy",
+      "author_url": "https://prostyjarechy.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
+      "genre": "Strategy",
+      "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
       "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
@@ -97,6 +175,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5795794",
+      "title": "SCRAPYARD - Junkyard Simulator",
+      "url": "https://insidios.itch.io/scrapyard-junkyard",
+      "author": "Insidios",
+      "author_url": "https://insidios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MTIyNjUzLmpwZw==/315x250%23c/8xS8%2FS.jpg",
+      "genre": "Simulation",
+      "blurb": "SCRAP,CAR,CARS,JUNKYARD,MECHANIC,",
+      "sale_url": "https://itch.io/s/252311/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5791578",
       "title": "The Hollow Between the Trees",
       "url": "https://mirazizalizadegmailcom.itch.io/the-hollow-between-the-trees",
@@ -105,7 +196,7 @@
       "image": "https://img.itch.zone/aW1nLzM1MDk0NDY4LnBuZw==/315x250%23c/OF66AD.png",
       "genre": "Adventure",
       "blurb": "Your little brother vanished into the forest. Take the flashlight and follow. Pixel-art horror.",
-      "sale_url": "https://itch.io/s/251856/winter-sale-2026",
+      "sale_url": "https://itch.io/s/252991/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -407,19 +498,6 @@
       "sale_url": "https://itch.io/s/248150/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5725313",
-      "title": "Thronehex",
-      "url": "https://kosonm.itch.io/thronehex",
-      "author": "KOSON ASSETS",
-      "author_url": "https://kosonm.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MTc1Mzc5LnBuZw==/315x250%23c/53gSuc.png",
-      "genre": "Strategy",
-      "blurb": "Turn-based kingdom strategy on hexagons, out of old Romanian fairy tales. Ride, build, besiege, take the throne.",
-      "sale_url": "https://itch.io/s/251064/a-new-years-gift-thronehex-is-free-until-january-7",
-      "expires": "2027-01-07T21:59:00.000Z",
-      "expires_raw": "2027-01-07T21:59:00Z"
     },
     {
       "id": "5723094",
@@ -773,19 +851,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5638419",
-      "title": "GROVELERS PIT",
-      "url": "https://ryemcagames.itch.io/grovelers-pit",
-      "author": "ryemcagames",
-      "author_url": "https://ryemcagames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MTk4NzgyLnBuZw==/315x250%23c/ds1Yrr.png",
-      "genre": "Shooter",
-      "blurb": "DELVE DEEP INTO THE MINES. PURGE THE SOULS OF THE DAMNED!",
-      "sale_url": "https://itch.io/s/244801/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5635826",
       "title": "Briarholt: The Old Watch",
       "url": "https://rexvaga.itch.io/briarholt-the-old-watch",
@@ -981,19 +1046,6 @@
       "expires_raw": "2027-01-01T19:52:00Z"
     },
     {
-      "id": "5610434",
-      "title": "Quiz Critters",
-      "url": "https://sofakaiju.itch.io/quiz-critters",
-      "author": "Sofa Kaiju",
-      "author_url": "https://sofakaiju.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MTcxNDc5LnBuZw==/315x250%23c/Vdy50D.png",
-      "genre": "Puzzle",
-      "blurb": "The Christmas family quiz for your TV. Your phone is the buzzer.",
-      "sale_url": "https://itch.io/s/251209/free-for-48-hours",
-      "expires": "2026-12-30T10:00:00.000Z",
-      "expires_raw": "2026-12-30T10:00:00Z"
-    },
-    {
       "id": "5611453",
       "title": "Los Angeles Street Clash",
       "url": "https://hamedbellafi87-netizen.itch.io/los-angeles-street-clash",
@@ -1172,19 +1224,6 @@
       "genre": "Simulation",
       "blurb": null,
       "sale_url": "https://itch.io/s/248531/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5519515",
-      "title": "Half Thawed [Early Access]",
-      "url": "https://quietfrost-games-studio.itch.io/half-thawed",
-      "author": "Chaitany Builds",
-      "author_url": "https://quietfrost-games-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNjY4ODk3LnBuZw==/315x250%23c/LbucLA.png",
-      "genre": "Survival",
-      "blurb": "Thaw the survivors. Burn the ones that aren't.",
-      "sale_url": "https://itch.io/s/232887/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1852,19 +1891,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5416313",
-      "title": "Logic cube",
-      "url": "https://kiwi-game333.itch.io/logic-cube",
-      "author": "Kiwi Game",
-      "author_url": "https://kiwi-game333.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNjI4MjEwLnBuZw==/315x250%23c/UxtkpI.png",
-      "genre": "Puzzle",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/246941/logic-cube",
-      "expires": "2026-12-30T09:00:00.000Z",
-      "expires_raw": "2026-12-30T09:00:00Z"
-    },
-    {
       "id": "5415156",
       "title": "Slaphouse",
       "url": "https://ningiyoo.itch.io/slaphouse",
@@ -2214,6 +2240,19 @@
       "sale_url": "https://itch.io/s/216986/christmas",
       "expires": "2026-12-31T23:09:00.000Z",
       "expires_raw": "2026-12-31T23:09:00Z"
+    },
+    {
+      "id": "5321088",
+      "title": "Night Shift Rules",
+      "url": "https://bluemoon0604.itch.io/night-shift-rules",
+      "author": "Blumun",
+      "author_url": "https://bluemoon0604.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxOTcyOTcwLmpwZw==/315x250%23c/i%2FDi4f.jpg",
+      "genre": null,
+      "blurb": "Work the night shift at a roadside motel in Vietnam, 2007.",
+      "sale_url": "https://itch.io/s/252949/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5318752",
@@ -2617,19 +2656,6 @@
       "sale_url": "https://itch.io/s/223211/ongoing-dreadworld-2026",
       "expires": null,
       "expires_raw": null
-    },
-    {
-      "id": "5206087",
-      "title": "Holdnaught v1.01",
-      "url": "https://fountainfortress.itch.io/holdnaught",
-      "author": "Fountain Fortress",
-      "author_url": "https://fountainfortress.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMTkwODk2LnBuZw==/315x250%23c/DzP1Sy.png",
-      "genre": "Action",
-      "blurb": "An ambitious first-person-bludgeoner and fast-paced survival arena",
-      "sale_url": "https://itch.io/s/220485/holdnaught-the-gift-of-suffering",
-      "expires": "2026-12-30T05:59:00.000Z",
-      "expires_raw": "2026-12-30T05:59:00Z"
     },
     {
       "id": "5199289",
@@ -3098,6 +3124,19 @@
       "sale_url": "https://itch.io/s/243919/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5054793",
+      "title": "A Walk In The Grass",
+      "url": "https://swisscheesestudios.itch.io/a-walk-in-the-grass",
+      "author": "SwissCheeseStudios",
+      "author_url": "https://swisscheesestudios.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMwMjY2MTg1LmpwZw==/315x250%23c/xEP4mr.jpg",
+      "genre": "Adventure",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/202113/100-free",
+      "expires": "2043-12-29T08:30:00.000Z",
+      "expires_raw": "2043-12-29T08:30:00Z"
     },
     {
       "id": "4958694",
@@ -3967,58 +4006,6 @@
       "genre": "Simulation",
       "blurb": "You entered the simulation. It didn’t let you leave.",
       "sale_url": "https://itch.io/s/233360/last-friday-winter-sale",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4558743",
-      "title": "Coin and Zombie",
-      "url": "https://play-at-work.itch.io/coin-and-zombie",
-      "author": "Play at work",
-      "author_url": "https://play-at-work.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI3MTY4OTczLmpwZw==/315x250%23c/i%2FhF4I.jpg",
-      "genre": "Action",
-      "blurb": "Sobreviva em um mundo dominado por zumbis enquanto coleta moedas e enfrenta perigos em Coin and Zombie!",
-      "sale_url": "https://itch.io/s/252652/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4554926",
-      "title": "3D FPS Kaboom Tactical: Secret of Mist",
-      "url": "https://architectofnexus.itch.io/kaboom-tactical",
-      "author": "Architect of nexus",
-      "author_url": "https://architectofnexus.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyMjA2NDQwLmpwZw==/315x250%23c/Nu0iDl.jpg",
-      "genre": "Shooter",
-      "blurb": "Offline 3D tactical FPS 60fps for low end devices. A sci-fi action shooter",
-      "sale_url": "https://itch.io/s/239048/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4551665",
-      "title": "Glass Game",
-      "url": "https://cometslush.itch.io/glass-game",
-      "author": "Slush",
-      "author_url": "https://cometslush.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4Mzg4MTU3LmpwZw==/315x250%23c/lJ%2FKqi.jpg",
-      "genre": "Puzzle",
-      "blurb": "An odd 3D suika like",
-      "sale_url": "https://itch.io/s/236972/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3704076",
-      "title": "Trash Collector",
-      "url": "https://wakiantech.itch.io/trash-collector",
-      "author": "WakianTech Studios",
-      "author_url": "https://wakiantech.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyMDQzODM0LnBuZw==/315x250%23c/11i7ZT.png",
-      "genre": "Simulation",
-      "blurb": "Physics-Based N64 Trash Simulator",
-      "sale_url": "https://itch.io/s/234751/wakiantechs-christmas-gift-to-you",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     }

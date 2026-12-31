@@ -1,10 +1,23 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-31T03:42:29.599Z",
+  "scraped_at": "2026-12-31T11:35:44.294Z",
   "pages_scraped": 200,
-  "total_found": 289,
+  "total_found": 288,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5855024",
+      "title": "OGG: Shoe Shop Days(PC)",
+      "url": "https://teddy-he.itch.io/ogg-shoe-shop-days-pc",
+      "author": "Teddy_He",
+      "author_url": "https://teddy-he.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NTE5MzY5LmpwZWc=/315x250%23c/Frp%2Bh3.jpeg",
+      "genre": "Simulation",
+      "blurb": "From a little neighbourhood shoe shop to a thriving retail business. Make every day count.",
+      "sale_url": "https://itch.io/s/253798/launch-celebration-100-off",
+      "expires": "2027-01-10T12:59:00.000Z",
+      "expires_raw": "2027-01-10T12:59:00Z"
+    },
     {
       "id": "5851304",
       "title": "Lightorium",
@@ -17,19 +30,6 @@
       "sale_url": "https://itch.io/s/253732/lightorium-is-free-for-48-hours-this-new-year",
       "expires": "2027-01-02T02:59:00.000Z",
       "expires_raw": "2027-01-02T02:59:00Z"
-    },
-    {
-      "id": "5851429",
-      "title": "MeadowDream",
-      "url": "https://hellbos.itch.io/meadow",
-      "author": "BossDev",
-      "author_url": "https://hellbos.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1NDkzNDIxLnBuZw==/315x250%23c/oSnBGm.png",
-      "genre": "Adventure",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/253644/beta-sale",
-      "expires": "2027-01-06T22:20:00.000Z",
-      "expires_raw": "2027-01-06T22:20:00Z"
     },
     {
       "id": "5847613",
@@ -69,6 +69,19 @@
       "sale_url": "https://itch.io/s/253320/bullet-harvest-alpha-free-to-keep",
       "expires": "2027-01-13T13:33:00.000Z",
       "expires_raw": "2027-01-13T13:33:00Z"
+    },
+    {
+      "id": "5770732",
+      "title": "DEAD MAN WALKING",
+      "url": "https://9mjo.itch.io/dead-man-walking",
+      "author": "9mjo",
+      "author_url": "https://9mjo.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NDIzNDM0LnBuZw==/315x250%23c/7Q%2BPFc.png",
+      "genre": "Interactive Fiction",
+      "blurb": "An ex-detective, a late-night store, a gun. Every choice stays with you.",
+      "sale_url": "https://itch.io/s/253821/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5837824",
@@ -123,6 +136,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5829516",
+      "title": "SOVIET ROADS: CHECKERS",
+      "url": "https://035d-games.itch.io/soviet-roads-checkers",
+      "author": "035D Games",
+      "author_url": "https://035d-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MzQ1MDYxLmpwZw==/315x250%23c/piSpby.jpg",
+      "genre": "Strategy",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/253793/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5810160",
       "title": "Gus's Card Shop",
       "url": "https://xzgur.itch.io/gus-card-shop",
@@ -157,9 +183,9 @@
       "image": "https://img.itch.zone/aW1nLzM1Mjk0MzY5LmpwZw==/315x250%23c/MGn%2Fvr.jpg",
       "genre": "Simulation",
       "blurb": "You made it into actuarial science. Congratulations. The hard part is only just beginning…",
-      "sale_url": "https://itch.io/s/252348/launch-celebration-100-off",
-      "expires": "2027-01-01T11:59:00.000Z",
-      "expires_raw": "2027-01-01T11:59:00Z"
+      "sale_url": "https://itch.io/s/253798/launch-celebration-100-off",
+      "expires": "2027-01-10T12:59:00.000Z",
+      "expires_raw": "2027-01-10T12:59:00Z"
     },
     {
       "id": "5761082",
@@ -466,7 +492,7 @@
       "url": "https://shi-django.itch.io/reolover",
       "author": "Django",
       "author_url": "https://shi-django.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NzEyMDAzLnBuZw==/315x250%23c/Zx5dgR.png",
+      "image": "https://img.itch.zone/aW1nLzM1NTQyMzQyLnBuZw==/315x250%23c/mbRJFg.png",
       "genre": "Shooter",
       "blurb": "Revolver Roulette",
       "sale_url": "https://itch.io/s/215662/revolver-roulette",
@@ -1424,11 +1450,11 @@
     },
     {
       "id": "5538950",
-      "title": "BrainDead Wrestling",
-      "url": "https://no-pulse-solutions.itch.io/braindead-wrestling",
+      "title": "No Pulse Wrestling",
+      "url": "https://no-pulse-solutions.itch.io/no-pulse-wrestling",
       "author": "No Pulse Creations",
       "author_url": "https://no-pulse-solutions.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzNDMzNTExLnBuZw==/315x250%23c/ggLap7.png",
+      "image": "https://img.itch.zone/aW1nLzM1NTI3Njk5LnBuZw==/315x250%23c/aGLfQj.png",
       "genre": "Sports",
       "blurb": "Physics-based pro wrestling. Floppy limbs, legal weapons, illegal amounts of blood. 300 wrestlers, 25 match types",
       "sale_url": "https://itch.io/s/240650/winter-sale-2026",
@@ -1660,7 +1686,7 @@
       "id": "5499032",
       "title": "Kim Runner",
       "url": "https://kingkimtz.itch.io/kim-runner",
-      "author": "Kingkimtz",
+      "author": "Kim8",
       "author_url": "https://kingkimtz.itch.io/",
       "image": "https://img.itch.zone/aW1nLzMzMTY4MzQwLmpwZw==/315x250%23c/4beCr%2F.jpg",
       "genre": "Action",
@@ -1818,7 +1844,7 @@
       "url": "https://shi-django.itch.io/13s-man",
       "author": "Django",
       "author_url": "https://shi-django.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0ODc1NTY5LnBuZw==/315x250%23c/8rQG6B.png",
+      "image": "https://img.itch.zone/aW1nLzM1NTQyMjg2LnBuZw==/315x250%23c/CVL1%2By.png",
       "genre": "Shooter",
       "blurb": "13 seconds. No clocks. Just guts.",
       "sale_url": "https://itch.io/s/247958/winter-sale-2026",
@@ -2029,7 +2055,7 @@
       "image": "https://img.itch.zone/aW1nLzMyNDI3NjU5LnBuZw==/315x250%23c/lNlP7i.png",
       "genre": "Simulation",
       "blurb": "A cozy pixel-art astronomy life sim. Run a real observatory, photograph galaxies and stargaze with friends.",
-      "sale_url": "https://itch.io/s/253390/winter-sale-2026",
+      "sale_url": "https://itch.io/s/253963/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -2801,19 +2827,6 @@
       "expires_raw": "2027-01-01T05:00:00Z"
     },
     {
-      "id": "5181858",
-      "title": "Attack of the Cyborg Unicorns 2 + XMAS Edition (ZX Spectrum Next & JavaScript)",
-      "url": "https://cyborgunicornau.itch.io/attack-of-the-cyborg-unicorns-2",
-      "author": "Cyborg Unicorn Pty Ltd",
-      "author_url": "https://cyborgunicornau.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMDMzNjkwLmpwZw==/315x250%23c/vY1VCG.jpg",
-      "genre": "Shooter",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/247868/attack-of-the-cyborg-unicorns-2-christmas-2026-edition",
-      "expires": "2026-12-31T11:03:00.000Z",
-      "expires_raw": "2026-12-31T11:03:00Z"
-    },
-    {
       "id": "5176678",
       "title": "WELCOME HOME.exe",
       "url": "https://rookiero.itch.io/welcome-home",
@@ -3360,19 +3373,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "4956215",
-      "title": "Legend of Kiara Dragon revival",
-      "url": "https://liyn-lyran.itch.io/legend-of-kiara-dragon-revival",
-      "author": "Lyran",
-      "author_url": "https://liyn-lyran.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMDQyNzcwLmpwZw==/315x250%23c/Cb4%2BZv.jpg",
-      "genre": "Role Playing",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/216269/68-off-all-itchio-game-fx-for-3-months",
-      "expires": "2026-12-31T05:12:00.000Z",
-      "expires_raw": "2026-12-31T05:12:00Z"
-    },
-    {
       "id": "4908171",
       "title": "Space Glacier 1+2",
       "url": "https://comix-studios.itch.io/space-glacier-1-2",
@@ -3482,25 +3482,12 @@
       "url": "https://shi-django.itch.io/card-roulette",
       "author": "Django",
       "author_url": "https://shi-django.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NzE1MzQ5LnBuZw==/315x250%23c/u0pSVv.png",
+      "image": "https://img.itch.zone/aW1nLzM1NTQyMjUyLnBuZw==/315x250%23c/Hk%2Bu1V.png",
       "genre": "Shooter",
       "blurb": "Trust Your Luck.",
       "sale_url": "https://itch.io/s/215657/card-revolver",
       "expires": "2027-01-03T16:00:00.000Z",
       "expires_raw": "2027-01-03T16:00:00Z"
-    },
-    {
-      "id": "4765346",
-      "title": "Lost In Transit",
-      "url": "https://boxer-gaming.itch.io/lost-in-transit",
-      "author": "Boxer Gaming",
-      "author_url": "https://boxer-gaming.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4OTQ2MzYwLnBuZw==/315x250%23c/ZjdSCf.png",
-      "genre": "Adventure",
-      "blurb": "The next package is waiting.",
-      "sale_url": "https://itch.io/s/216681/100-sale",
-      "expires": "2026-11-22T10:57:00.000Z",
-      "expires_raw": "2026-11-22T10:57:00Z"
     },
     {
       "id": "4845096",

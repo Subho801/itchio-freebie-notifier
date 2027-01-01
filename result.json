@@ -1,10 +1,36 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2027-01-01T06:38:40.784Z",
+  "scraped_at": "2027-01-01T15:22:44.272Z",
   "pages_scraped": 200,
-  "total_found": 276,
+  "total_found": 267,
   "stopped_reason": "max_pages_reached",
   "games": [
+    {
+      "id": "5873159",
+      "title": "Unperson",
+      "url": "https://ferxas.itch.io/unperson",
+      "author": "Ferxas",
+      "author_url": "https://ferxas.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NjQzMDI1LmdpZg==/315x250%23c/Ds%2BZQu.gif",
+      "genre": "Adventure",
+      "blurb": "Night shift at a brand new discount store. Colombia, 2010. Something in there is learning how to be you.",
+      "sale_url": "https://itch.io/s/254946/unperson-launch-week-free-to-keep",
+      "expires": "2027-01-08T05:00:00.000Z",
+      "expires_raw": "2027-01-08T05:00:00Z"
+    },
+    {
+      "id": "5864823",
+      "title": "Crookpenny’s: Wizard Shop Simulator",
+      "url": "https://kt-gaming.itch.io/crookpennys-wizard-shop-simulator",
+      "author": "K&T-Gaming",
+      "author_url": "https://kt-gaming.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NTg4NTI4LnBuZw==/315x250%23c/Z8KGrF.png",
+      "genre": "Simulation",
+      "blurb": "Run a cosy wizard shop. Stock the shelves, match the wands, mind the cat.",
+      "sale_url": "https://itch.io/s/254787/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
     {
       "id": "5862477",
       "title": "DEADBALL",
@@ -14,9 +40,9 @@
       "image": "https://img.itch.zone/aW1nLzM1NTY3ODc1LnBuZw==/315x250%23c/s6euOe.png",
       "genre": "Adventure",
       "blurb": "A man on the court wants you to hoop",
-      "sale_url": "https://itch.io/s/254229/deadball",
-      "expires": "2027-01-01T14:06:00.000Z",
-      "expires_raw": "2027-01-01T14:06:00Z"
+      "sale_url": "https://itch.io/s/255155/deadball",
+      "expires": "2027-01-03T14:19:00.000Z",
+      "expires_raw": "2027-01-03T14:19:00Z"
     },
     {
       "id": "5856457",
@@ -66,9 +92,9 @@
       "image": "https://img.itch.zone/aW1nLzM1NDkyMTEzLnBuZw==/315x250%23c/6ooOXA.png",
       "genre": "Simulation",
       "blurb": "Give the Lightors a home across 22 worlds. Grow a city, turn dark soil green and remember to build the shield.",
-      "sale_url": "https://itch.io/s/253732/lightorium-is-free-for-48-hours-this-new-year",
-      "expires": "2027-01-02T02:59:00.000Z",
-      "expires_raw": "2027-01-02T02:59:00Z"
+      "sale_url": "https://itch.io/s/253732/lightorium-is-free-for-72-hours-this-new-year",
+      "expires": "2027-01-04T02:59:00.000Z",
+      "expires_raw": "2027-01-04T02:59:00Z"
     },
     {
       "id": "5850575",
@@ -111,7 +137,7 @@
     },
     {
       "id": "5819404",
-      "title": "Bullet Harvest - Windows Playtest",
+      "title": "Bullet Harvest",
       "url": "https://adenlee.itch.io/bullet-harvest-windows-playtest",
       "author": "AdenLee",
       "author_url": "https://adenlee.itch.io/",
@@ -251,6 +277,19 @@
       "sale_url": "https://itch.io/s/252107/winter-sale-2026",
       "expires": "2027-01-30T18:00:00.000Z",
       "expires_raw": "2027-01-30T18:00:00Z"
+    },
+    {
+      "id": "5806438",
+      "title": "Shatterbench (Sandbox and Playground)",
+      "url": "https://t3cody.itch.io/shatterbench",
+      "author": "T3Cody",
+      "author_url": "https://t3cody.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NTg3MzkyLnBuZw==/315x250%23c/fce85l.png",
+      "genre": "Simulation",
+      "blurb": "A 2D sandbox where everything breaks: 94 weapons, 38 fighting monsters, fireworks, snow, 12 maps and real electricity.",
+      "sale_url": "https://itch.io/s/251820/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5761082",
@@ -703,7 +742,7 @@
       "image": "https://img.itch.zone/aW1nLzM0NjE5NjIzLnBuZw==/315x250%23c/HSQ%2Ft2.png",
       "genre": "Sports",
       "blurb": "1.0.1 is live: anime volleyball — spike, block and dive in 6v6 indoor, 2v2 beach and ranked online matches.",
-      "sale_url": "https://itch.io/s/249923/winter-sale-2026",
+      "sale_url": "https://itch.io/s/251919/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1696,19 +1735,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5499032",
-      "title": "Kim Runner",
-      "url": "https://kingkimtz.itch.io/kim-runner",
-      "author": "Kim8",
-      "author_url": "https://kingkimtz.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMTY4MzQwLmpwZw==/315x250%23c/4beCr%2F.jpg",
-      "genre": "Action",
-      "blurb": "Run, jump over obstacles, and collect gold coins",
-      "sale_url": "https://itch.io/s/239047/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5487581",
       "title": "Hit The Bullseye",
       "url": "https://rin-schneider.itch.io/hit-the-bullseye",
@@ -2307,19 +2333,6 @@
       "expires_raw": "2027-01-01T21:14:00Z"
     },
     {
-      "id": "4551771",
-      "title": "Backrooms Crawlers",
-      "url": "https://worsteventgames.itch.io/backrooms-crawlers",
-      "author": "Worst Event Games",
-      "author_url": "https://worsteventgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxODg5ODc4LnBuZw==/315x250%23c/WuiYsE.png",
-      "genre": "Role Playing",
-      "blurb": "An Incremental Dungeon Crawler",
-      "sale_url": "https://itch.io/s/216490/next-level-fund-raising",
-      "expires": "2026-11-21T08:07:00.000Z",
-      "expires_raw": "2026-11-21T08:07:00Z"
-    },
-    {
       "id": "5296528",
       "title": "Made Just For You",
       "url": "https://gooeyappendix.itch.io/made-just-for-you",
@@ -2487,19 +2500,6 @@
       "sale_url": "https://itch.io/s/243688/winter-sale-2026-heropro16",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5264792",
-      "title": "PlanomallyA7",
-      "url": "https://davdion.itch.io/planomallya7",
-      "author": "DavdioN",
-      "author_url": "https://davdion.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxNTc5MjU3LnBuZw==/315x250%23c/asoEHI.png",
-      "genre": "Adventure",
-      "blurb": "A first-person anomaly horror game set aboard a mysterious aircraft. where you have to find what is strange.",
-      "sale_url": "https://itch.io/s/254530/winter-sale-2026",
-      "expires": "2027-01-01T10:00:00.000Z",
-      "expires_raw": "2027-01-01T10:00:00Z"
     },
     {
       "id": "5256860",
@@ -3009,19 +3009,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5102250",
-      "title": "Cyberia Protocol : Tower Defense",
-      "url": "https://baris1.itch.io/cyberia-protocol",
-      "author": "Baris",
-      "author_url": "https://baris1.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwNjA1NjcwLnBuZw==/315x250%23c/CgNQtO.png",
-      "genre": "Strategy",
-      "blurb": "Build your defenses and protect the digital world from waves of viruses.",
-      "sale_url": "https://itch.io/s/248736/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5084250",
       "title": "Flight Coomander",
       "url": "https://techno-ghandi.itch.io/flight-coomander",
@@ -3347,19 +3334,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "4907017",
-      "title": "Bombastic Heroes",
-      "url": "https://shadwolf-studio.itch.io/bombastic-heroes",
-      "author": "Shadwolf Studio",
-      "author_url": "https://shadwolf-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5MzM2MDkwLnBuZw==/315x250%23c/ZIw2LI.png",
-      "genre": "Shooter",
-      "blurb": "A fast-paced, explosive arcade shooter! Dodge hazards, use powerful gadgets, and climb the leaderboards!",
-      "sale_url": "https://itch.io/s/201016/bombastic-heroes-sale",
-      "expires": "2027-01-01T10:12:00.000Z",
-      "expires_raw": "2027-01-01T10:12:00Z"
-    },
-    {
       "id": "4861800",
       "title": "Card Revolver",
       "url": "https://shi-django.itch.io/card-roulette",
@@ -3499,97 +3473,6 @@
       "genre": "Platformer",
       "blurb": "A bite-sized game about a soda can jumping to the Moon.",
       "sale_url": "https://itch.io/s/248977/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4712956",
-      "title": "Hotdog Killer [Full Game]",
-      "url": "https://imranaziz.itch.io/hotdogkiller",
-      "author": "imranaziz",
-      "author_url": "https://imranaziz.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NDU5MzMxLmpwZw==/315x250%23c/o1yq%2BW.jpg",
-      "genre": "Adventure",
-      "blurb": "Hotdog Killer – You run a late-night fast food stall, serving customers while a serial killer hides among them.",
-      "sale_url": "https://itch.io/s/235931/new-release-sale-100-off-on-2-games",
-      "expires": "2027-01-01T19:52:00.000Z",
-      "expires_raw": "2027-01-01T19:52:00Z"
-    },
-    {
-      "id": "4707656",
-      "title": "Final Route",
-      "url": "https://obsessiondev.itch.io/final-route",
-      "author": "obsession",
-      "author_url": "https://obsessiondev.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MDUzMDE2LnBuZw==/315x250%23c/2fbJZ6.png",
-      "genre": "Adventure",
-      "blurb": "A short game about an engineer forced to work the night shift in a terrible neighborhood",
-      "sale_url": "https://itch.io/s/241636/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4697083",
-      "title": "Rotten",
-      "url": "https://redwolfstudios-deg.itch.io/rotten",
-      "author": "Redwolf Studios.",
-      "author_url": "https://redwolfstudios-deg.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MTE1MTY0LnBuZw==/315x250%23c/8NTp7o.png",
-      "genre": "Adventure",
-      "blurb": "A short PSX game about a man and his dreadful secret that was meant to be buried",
-      "sale_url": "https://itch.io/s/233352/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4750147",
-      "title": "Voxelite",
-      "url": "https://waterworksgames.itch.io/voxelite",
-      "author": "Waterworksgames",
-      "author_url": "https://waterworksgames.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MzIxMTI2LmpwZw==/315x250%23c/zmfwQs.jpg",
-      "genre": "Simulation",
-      "blurb": "Break, Build repeat, solo or online.",
-      "sale_url": "https://itch.io/s/240084/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4733738",
-      "title": "Skeletos game",
-      "url": "https://vasilis-vtr.itch.io/skeletos",
-      "author": "Vasilis vtr",
-      "author_url": "https://vasilis-vtr.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MjIxMzM1LmpwZw==/315x250%23c/%2FBzs8V.jpg",
-      "genre": "Action",
-      "blurb": "a tale in the fantasy world with many risk and action ,third person action adventure",
-      "sale_url": "https://itch.io/s/243305/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4742569",
-      "title": "Labyrinth",
-      "url": "https://vasilis-vtr.itch.io/labyrinth1",
-      "author": "Vasilis vtr",
-      "author_url": "https://vasilis-vtr.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4Mjg0MjE3LmpwZw==/315x250%23c/BPn6PX.jpg",
-      "genre": "Adventure",
-      "blurb": "3d action adventure",
-      "sale_url": "https://itch.io/s/243305/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "3748143",
-      "title": "The Lost Apartment",
-      "url": "https://sdevscares.itch.io/the-lost-apartment",
-      "author": "SDevScares",
-      "author_url": "https://sdevscares.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzIyMzEyMTMwLnBuZw==/315x250%23c/Xum8mF.png",
-      "genre": "Adventure",
-      "blurb": "Photo-Realistic Bodycam Horror Game In An Apartment.",
-      "sale_url": "https://itch.io/s/232470/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     }

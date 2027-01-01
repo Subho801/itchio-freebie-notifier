@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2026-12-31T19:00:46.419Z",
+  "scraped_at": "2027-01-01T00:04:40.540Z",
   "pages_scraped": 200,
-  "total_found": 286,
+  "total_found": 280,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -279,19 +279,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5810609",
-      "title": "Yolka Drive — Offline Edition",
-      "url": "https://prostyjarechy.itch.io/yolka-drive-offline",
-      "author": "ProstyjaRechy",
-      "author_url": "https://prostyjarechy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MjIwNTY0LnBuZw==/315x250%23c/8FBI2u.png",
-      "genre": "Racing",
-      "blurb": "Carry a decorated Christmas tree through snowy traffic, even without an internet connection.",
-      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5810608",
       "title": "Tank Islands — Offline Edition",
       "url": "https://prostyjarechy.itch.io/tank-islands-offline",
@@ -300,6 +287,19 @@
       "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
       "genre": "Strategy",
       "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
+      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5810609",
+      "title": "Yolka Drive — Offline Edition",
+      "url": "https://prostyjarechy.itch.io/yolka-drive-offline",
+      "author": "ProstyjaRechy",
+      "author_url": "https://prostyjarechy.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MjIwNTY0LnBuZw==/315x250%23c/8FBI2u.png",
+      "genre": "Racing",
+      "blurb": "Carry a decorated Christmas tree through snowy traffic, even without an internet connection.",
       "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
@@ -420,6 +420,19 @@
       "sale_url": "https://itch.io/s/250649/city-gunner-free-early-access",
       "expires": "2027-01-10T18:00:00.000Z",
       "expires_raw": "2027-01-10T18:00:00Z"
+    },
+    {
+      "id": "5771423",
+      "title": "Ashes to Ounces",
+      "url": "https://icrimpsi.itch.io/ashes-to-ounces",
+      "author": "IcrimpsI",
+      "author_url": "https://icrimpsi.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0OTU2ODI5LnBuZw==/315x250%23c/SM7Jpv.png",
+      "genre": "Simulation",
+      "blurb": "Lose everything in a fire. Build an empire from one plant. Play alone or with a mate.",
+      "sale_url": "https://itch.io/s/254546/new-year-giveaway-ashes-to-ounces-free",
+      "expires": "2027-01-03T20:27:00.000Z",
+      "expires_raw": "2027-01-03T20:27:00Z"
     },
     {
       "id": "5772934",
@@ -1033,19 +1046,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5531918",
-      "title": "Wash the Pirate's Gold",
-      "url": "https://midnight-desktop.itch.io/wash-the-pirates-gold",
-      "author": "Midnight Desktop",
-      "author_url": "https://midnight-desktop.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMzg2OTgxLnBuZw==/315x250%23c/2eJNQo.png",
-      "genre": "Simulation",
-      "blurb": "Clean the gold. Build the empire. Don't ask too many questions.",
-      "sale_url": "https://itch.io/s/239759/was-the-pirates-gold-free",
-      "expires": "2026-12-31T20:53:00.000Z",
-      "expires_raw": "2026-12-31T20:53:00Z"
-    },
-    {
       "id": "5628195",
       "title": "The Last Red Lamp",
       "url": "https://rexvaga.itch.io/the-last-red-lamp",
@@ -1122,19 +1122,6 @@
       "sale_url": "https://itch.io/s/239048/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5621048",
-      "title": "The UNLIT LINE",
-      "url": "https://infinitypulse-studio.itch.io/the-unlit-line",
-      "author": "infinitypulse-studio",
-      "author_url": "https://infinitypulse-studio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTU0NTA2LnBuZw==/315x250%23c/wLfEC6.png",
-      "genre": null,
-      "blurb": "Explore forgotten tunnels. Solve the machinery. Survive the dark.",
-      "sale_url": "https://itch.io/s/252202/winter-sale-2026",
-      "expires": "2026-12-31T19:00:00.000Z",
-      "expires_raw": "2026-12-31T19:00:00Z"
     },
     {
       "id": "5620345",
@@ -1449,19 +1436,6 @@
       "expires_raw": "2027-01-08T18:00:00Z"
     },
     {
-      "id": "5553724",
-      "title": "Warden Hell - Bloodmoon DLC",
-      "url": "https://kosekoli00.itch.io/warden-hell-bloodmoon-dlc",
-      "author": "Kosekoli00",
-      "author_url": "https://kosekoli00.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTA3ODU5LnBuZw==/315x250%23c/1a4kkX.png",
-      "genre": null,
-      "blurb": "Three pets that fight at your side, and the crimson Bloodmoon set.",
-      "sale_url": "https://itch.io/s/238350/every-warden-hell-dlc-free-until-31-december",
-      "expires": "2026-12-31T22:59:00.000Z",
-      "expires_raw": "2026-12-31T22:59:00Z"
-    },
-    {
       "id": "5432323",
       "title": "Crank Shank",
       "url": "https://aqventus.itch.io/crankshank",
@@ -1473,32 +1447,6 @@
       "sale_url": "https://itch.io/s/241540/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5545729",
-      "title": "Warden Hell - Winter DLC",
-      "url": "https://kosekoli00.itch.io/warden-hell-winter-dlc",
-      "author": "Kosekoli00",
-      "author_url": "https://kosekoli00.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTA4MDM0LnBuZw==/315x250%23c/2%2BhJ7g.png",
-      "genre": null,
-      "blurb": "The Snow Owl and the whole winter set for Warden Hell. 2 EUR.",
-      "sale_url": "https://itch.io/s/238350/every-warden-hell-dlc-free-until-31-december",
-      "expires": "2026-12-31T22:59:00.000Z",
-      "expires_raw": "2026-12-31T22:59:00Z"
-    },
-    {
-      "id": "5545738",
-      "title": "Warden Hell - Deluxe DLC",
-      "url": "https://kosekoli00.itch.io/warden-hell-deluxe-dlc",
-      "author": "Kosekoli00",
-      "author_url": "https://kosekoli00.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzOTA3OTQ2LnBuZw==/315x250%23c/6DClqa.png",
-      "genre": null,
-      "blurb": "Online co-op for 2-4 players, Ultra graphics, photo mode and Ember the fox. 5 EUR.",
-      "sale_url": "https://itch.io/s/238350/every-warden-hell-dlc-free-until-31-december",
-      "expires": "2026-12-31T22:59:00.000Z",
-      "expires_raw": "2026-12-31T22:59:00Z"
     },
     {
       "id": "5543854",
@@ -1668,19 +1616,6 @@
       "sale_url": "https://itch.io/s/245346/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5511194",
-      "title": "Wizcaria Deadlocker",
-      "url": "https://mgdreamstudio.itch.io/wizcaria-deadlocker",
-      "author": "MGDREAMSTUDIO",
-      "author_url": "https://mgdreamstudio.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMjQ3NDU0LnBuZw==/315x250%23c/oeR44M.png",
-      "genre": "Action",
-      "blurb": "Wake up in a locked dungeon. Find the keys, cut through the monsters, open the sandy door.",
-      "sale_url": "https://itch.io/s/229418/k-kampanyas-snrl-sre-cretsiz",
-      "expires": "2026-12-31T20:59:00.000Z",
-      "expires_raw": "2026-12-31T20:59:00Z"
     },
     {
       "id": "5508215",
@@ -1964,9 +1899,9 @@
       "image": "https://img.itch.zone/aW1nLzMzMzE5ODMyLnBuZw==/315x250%23c/RAJOlg.png",
       "genre": "Puzzle",
       "blurb": "Hopefully the hardest 3d puzzle game you will ever play.",
-      "sale_url": "https://itch.io/s/231711/free-for-the-holidays",
-      "expires": "2026-12-31T20:11:00.000Z",
-      "expires_raw": "2026-12-31T20:11:00Z"
+      "sale_url": "https://itch.io/s/239778/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5422239",
@@ -2058,19 +1993,6 @@
       "sale_url": "https://itch.io/s/243507/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5401530",
-      "title": "TinyCraft V0.1",
-      "url": "https://redx9067.itch.io/tinycraft",
-      "author": "RedX9067",
-      "author_url": "https://redx9067.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMyNTMwNDU4LnBuZw==/315x250%23c/yoEPc%2F.png",
-      "genre": "Simulation",
-      "blurb": "Tinycraft is a compact block game specifically programmed with algorithms to heavily reduce the size.",
-      "sale_url": "https://itch.io/s/221542/tinycraft-launch-giveaway",
-      "expires": "2026-11-30T20:59:00.000Z",
-      "expires_raw": "2026-11-30T20:59:00Z"
     },
     {
       "id": "5383717",
@@ -2333,19 +2255,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5323420",
-      "title": "Dungeon Quest",
-      "url": "https://pro2500.itch.io/dungeon-quest",
-      "author": "pro2500",
-      "author_url": "https://pro2500.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxOTkxODk0LnBuZw==/315x250%23c/CxD1g1.png",
-      "genre": "Interactive Fiction",
-      "blurb": "The website for the tracker.",
-      "sale_url": "https://itch.io/s/216986/christmas",
-      "expires": "2026-12-31T23:09:00.000Z",
-      "expires_raw": "2026-12-31T23:09:00Z"
-    },
-    {
       "id": "5321088",
       "title": "Night Shift Rules",
       "url": "https://bluemoon0604.itch.io/night-shift-rules",
@@ -2565,6 +2474,19 @@
       "sale_url": "https://itch.io/s/243688/winter-sale-2026-heropro16",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5264792",
+      "title": "PlanomallyA7",
+      "url": "https://davdion.itch.io/planomallya7",
+      "author": "DavdioN",
+      "author_url": "https://davdion.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMxNTc5MjU3LnBuZw==/315x250%23c/asoEHI.png",
+      "genre": "Adventure",
+      "blurb": "A first-person anomaly horror game set aboard a mysterious aircraft. where you have to find what is strange.",
+      "sale_url": "https://itch.io/s/254530/winter-sale-2026",
+      "expires": "2027-01-01T10:00:00.000Z",
+      "expires_raw": "2027-01-01T10:00:00Z"
     },
     {
       "id": "5256860",

@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2027-01-01T00:04:40.540Z",
+  "scraped_at": "2027-01-01T06:38:40.784Z",
   "pages_scraped": 200,
-  "total_found": 280,
+  "total_found": 276,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -197,19 +197,6 @@
       "genre": "Racing",
       "blurb": null,
       "sale_url": "https://itch.io/s/252903/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5829516",
-      "title": "SOVIET ROADS: CHECKERS",
-      "url": "https://035d-games.itch.io/soviet-roads-checkers",
-      "author": "035D Games",
-      "author_url": "https://035d-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MzQ1MDYxLmpwZw==/315x250%23c/piSpby.jpg",
-      "genre": "Strategy",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/253793/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -565,6 +552,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5737616",
+      "title": "Reef Rush",
+      "url": "https://droid-dev-solutions.itch.io/reef-rush",
+      "author": "Droid Dev Solutions",
+      "author_url": "https://droid-dev-solutions.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NzIyMzkzLnBuZw==/315x250%23c/NQkF7s.png",
+      "genre": "Sports",
+      "blurb": "Explore eight islands, launch off giant waves and chain aerial tricks in a single-player 3D surf game.",
+      "sale_url": "https://itch.io/s/251022/sale",
+      "expires": "2027-01-31T04:01:00.000Z",
+      "expires_raw": "2027-01-31T04:01:00Z"
+    },
+    {
       "id": "5736236",
       "title": "Realistic Car Simulator",
       "url": "https://heropro16.itch.io/realistic-car-simulator",
@@ -667,6 +667,19 @@
       "sale_url": "https://itch.io/s/247979/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5731652",
+      "title": "Palm Bay Golf",
+      "url": "https://droid-dev-solutions.itch.io/palm-bay-golf",
+      "author": "Droid Dev Solutions",
+      "author_url": "https://droid-dev-solutions.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NjgwOTg4LnBuZw==/315x250%23c/F2jG%2FQ.png",
+      "genre": "Sports",
+      "blurb": "18 holes, 12 ways to play. Take on the coast solo or with up to three friends in your desktop browser.",
+      "sale_url": "https://itch.io/s/251022/sale",
+      "expires": "2027-01-31T04:01:00.000Z",
+      "expires_raw": "2027-01-31T04:01:00Z"
     },
     {
       "id": "5723751",
@@ -2581,7 +2594,7 @@
     },
     {
       "id": "5213126",
-      "title": "stack up tofupi!",
+      "title": "stack up, tofupi!",
       "url": "https://closuu.itch.io/stack-up-tofupi",
       "author": "qobble",
       "author_url": "https://closuu.itch.io/",
@@ -2643,19 +2656,6 @@
       "sale_url": "https://itch.io/s/245609/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5205595",
-      "title": "Leucanthemum Eyes: Reprise",
-      "url": "https://kuraishimi.itch.io/leucanthemum-eyes-reprise",
-      "author": "Kuraishimi",
-      "author_url": "https://kuraishimi.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMzMTU5MTAxLnBuZw==/315x250%23c/POj5vX.png",
-      "genre": "Adventure",
-      "blurb": "Escape from the sewer complex.",
-      "sale_url": "https://itch.io/s/223211/ongoing-dreadworld-2026",
-      "expires": null,
-      "expires_raw": null
     },
     {
       "id": "5199289",
@@ -2760,19 +2760,6 @@
       "sale_url": "https://itch.io/s/245346/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5180718",
-      "title": "Holler Horde",
-      "url": "https://plucky-bum.itch.io/holler-horde",
-      "author": "Plucky Bum",
-      "author_url": "https://plucky-bum.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMxMzI2NDMxLnBuZw==/315x250%23c/ArNJ%2BO.png",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/241959/christmas-new-years-2026",
-      "expires": "2027-01-01T05:00:00.000Z",
-      "expires_raw": "2027-01-01T05:00:00Z"
     },
     {
       "id": "5176678",
@@ -3282,19 +3269,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "4950434",
-      "title": "Raised Bed Romance",
-      "url": "https://kobanya.itch.io/raised-bed-romance",
-      "author": "Basil Wright",
-      "author_url": "https://kobanya.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5NjE2MzYzLmpwZw==/315x250%23c/U5tGT4.jpg",
-      "genre": "Role Playing",
-      "blurb": "Recover collections of their love and rekindle their romance!",
-      "sale_url": "https://itch.io/s/228589/kuumba-ttrpg-sale",
-      "expires": "2027-01-01T04:59:00.000Z",
-      "expires_raw": "2027-01-01T04:59:00Z"
-    },
-    {
       "id": "4908171",
       "title": "Space Glacier 1+2",
       "url": "https://comix-studios.itch.io/space-glacier-1-2",
@@ -3616,32 +3590,6 @@
       "genre": "Adventure",
       "blurb": "Photo-Realistic Bodycam Horror Game In An Apartment.",
       "sale_url": "https://itch.io/s/232470/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4734047",
-      "title": "the gas station shift",
-      "url": "https://alex-creator.itch.io/the-gas-station-shift67",
-      "author": "alex_creator",
-      "author_url": "https://alex-creator.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MjIxNTM0LmpwZw==/315x250%23c/rrX9hx.jpg",
-      "genre": "Survival",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/194840/summer-sale-2026",
-      "expires": "2027-01-06T18:10:00.000Z",
-      "expires_raw": "2027-01-06T18:10:00Z"
-    },
-    {
-      "id": "4733756",
-      "title": "labyrinth2 game",
-      "url": "https://vasilis-vtr.itch.io/labyrinth2game",
-      "author": "Vasilis vtr",
-      "author_url": "https://vasilis-vtr.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4MjIwODE3LmpwZw==/315x250%23c/qWZXod.jpg",
-      "genre": "Action",
-      "blurb": null,
-      "sale_url": "https://itch.io/s/243305/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     }

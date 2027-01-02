@@ -1,8 +1,8 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2027-01-02T09:14:12.985Z",
+  "scraped_at": "2027-01-02T16:22:06.851Z",
   "pages_scraped": 200,
-  "total_found": 256,
+  "total_found": 254,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
@@ -30,6 +30,19 @@
       "sale_url": "https://itch.io/s/255546/winter-sale-2026",
       "expires": "2027-01-16T18:00:00.000Z",
       "expires_raw": "2027-01-16T18:00:00Z"
+    },
+    {
+      "id": "5885954",
+      "title": "Bayatlama!",
+      "url": "https://novastartorm.itch.io/bayatlama",
+      "author": "Novastartorm",
+      "author_url": "https://novastartorm.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NzI5NzA3LnBuZw==/315x250%23c/%2FJ8ZFF.png",
+      "genre": "Action",
+      "blurb": "Clean the pantry before you go stale! A fast 3D survivors-like starring one very angry tangerine.",
+      "sale_url": "https://itch.io/s/256055/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
       "id": "5864823",
@@ -305,6 +318,19 @@
       "expires_raw": "2027-01-10T12:59:00Z"
     },
     {
+      "id": "5817444",
+      "title": "Mayday Mayday!",
+      "url": "https://dn2009.itch.io/mayday-mayday",
+      "author": "dn2009",
+      "author_url": "https://dn2009.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MjY5MjgyLnBuZw==/315x250%23c/cYupC3.png",
+      "genre": "Simulation",
+      "blurb": null,
+      "sale_url": "https://itch.io/s/255962/winter-sale-2026",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
       "id": "5812150",
       "title": "Desktop Miners",
       "url": "https://ionnow.itch.io/desktop-miners",
@@ -396,6 +422,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5798948",
+      "title": "THE NIGHT CLERK",
+      "url": "https://noobix-games.itch.io/the-night-clerk",
+      "author": "NOOBIX GAMES",
+      "author_url": "https://noobix-games.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MTQzNjk1LnBuZw==/315x250%23c/aFpeAa.png",
+      "genre": "Survival",
+      "blurb": "Your shift ends. The nightmare doesn't.",
+      "sale_url": "https://itch.io/s/251173/the-night-clerk-new-year-release-sale",
+      "expires": "2027-01-04T08:55:00.000Z",
+      "expires_raw": "2027-01-04T08:55:00Z"
+    },
+    {
       "id": "5798691",
       "title": "Pizza ready",
       "url": "https://helloooooo12.itch.io/pizzaready",
@@ -429,7 +468,7 @@
       "author_url": "https://insidios.itch.io/",
       "image": "https://img.itch.zone/aW1nLzM1NDM2OTY1LmpwZWc=/315x250%23c/0PK%2Fmx.jpeg",
       "genre": "Simulation",
-      "blurb": "SCRAP,CAR,CARS,JUNKYARD,MECHANIC,",
+      "blurb": "Relaxing game where u collecting scrap and automatize",
       "sale_url": "https://itch.io/s/252311/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
@@ -3267,71 +3306,6 @@
       "sale_url": "https://itch.io/s/202345/supa-freeby-for-the-win",
       "expires": "2027-01-11T23:01:00.000Z",
       "expires_raw": "2027-01-11T23:01:00Z"
-    },
-    {
-      "id": "4819954",
-      "title": "Master Levels for Igor the Penguin",
-      "url": "https://pinwin-software.itch.io/master-levels-for-igor-the-penguin",
-      "author": "Pinwin Software",
-      "author_url": "https://pinwin-software.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NzQwNjg4LnBuZw==/315x250%23c/5JvZlP.png",
-      "genre": "Platformer",
-      "blurb": "short 8-bit platformer game",
-      "sale_url": "https://itch.io/s/244816/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4779225",
-      "title": "Borrowed Face",
-      "url": "https://m1mo0.itch.io/borrowed-face",
-      "author": "M1mo0",
-      "author_url": "https://m1mo0.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4ODkyMjg0LnBuZw==/315x250%23c/386Pk3.png",
-      "genre": "Adventure",
-      "blurb": "Retrieve the files; It's that simple",
-      "sale_url": "https://itch.io/s/240459/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4805293",
-      "title": "Little Hands Heavy Things",
-      "url": "https://lunor-studios.itch.io/little-handsheavy-things",
-      "author": "Lunor Studios",
-      "author_url": "https://lunor-studios.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI5MTkwMjkwLnBuZw==/315x250%23c/L9jsYv.png",
-      "genre": "Adventure",
-      "blurb": "Some things are too heavy for little hands.",
-      "sale_url": "https://itch.io/s/242081/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4796654",
-      "title": "Under Review",
-      "url": "https://abidzzz.itch.io/under-review",
-      "author": "Abid",
-      "author_url": "https://abidzzz.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzI4NjA2OTA2LnBuZw==/315x250%23c/11cfgJ.png",
-      "genre": null,
-      "blurb": "A short narrative exploration game. Something was wrong with this subway line.",
-      "sale_url": "https://itch.io/s/232632/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "4792265",
-      "title": "A Backrooms Escape",
-      "url": "https://rabbit3d-studio-games.itch.io/a-backrooms-escape",
-      "author": "Rabbit3d Studios",
-      "author_url": "https://rabbit3d-studio-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzMwOTkwMTgyLnBuZw==/315x250%23c/mqaI4Z.png",
-      "genre": "Survival",
-      "blurb": "Survival , first-person,  psychological , backrooms",
-      "sale_url": "https://itch.io/s/234693/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
     }
   ]
 }

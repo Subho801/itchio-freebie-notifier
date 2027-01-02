@@ -1,22 +1,22 @@
 {
   "source": "https://itch.io/games/newest/on-sale",
-  "scraped_at": "2027-01-01T21:46:19.751Z",
+  "scraped_at": "2027-01-02T02:15:38.774Z",
   "pages_scraped": 200,
-  "total_found": 261,
+  "total_found": 264,
   "stopped_reason": "max_pages_reached",
   "games": [
     {
-      "id": "5873159",
-      "title": "Unperson",
-      "url": "https://ferxas.itch.io/unperson",
-      "author": "Ferxas",
-      "author_url": "https://ferxas.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1NjQzMDI1LmdpZg==/315x250%23c/Ds%2BZQu.gif",
-      "genre": "Adventure",
-      "blurb": "Night shift at a brand new discount store. Colombia, 2010. Something in there is learning how to be you.",
-      "sale_url": "https://itch.io/s/254946/unperson-launch-week-free-to-keep",
-      "expires": "2027-01-08T05:00:00.000Z",
-      "expires_raw": "2027-01-08T05:00:00Z"
+      "id": "5887892",
+      "title": "That Blocky Horse Game",
+      "url": "https://thatblockyhorsegame.itch.io/that-blocky-horse-game",
+      "author": "thatblockyhorsegame",
+      "author_url": "https://thatblockyhorsegame.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1NzQ3MDcxLnBuZw==/315x250%23c/nra0uK.png",
+      "genre": "Simulation",
+      "blurb": "A cozy voxel horse demo where you can tame and breed horses and ride them.",
+      "sale_url": "https://itch.io/s/255546/winter-sale-2026",
+      "expires": "2027-01-16T18:00:00.000Z",
+      "expires_raw": "2027-01-16T18:00:00Z"
     },
     {
       "id": "5864823",
@@ -279,19 +279,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5823747",
-      "title": "Chroma",
-      "url": "https://atelier-lumen.itch.io/chroma",
-      "author": "Atelier Lumen",
-      "author_url": "https://atelier-lumen.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MzEwMjQ1LnBuZw==/315x250%23c/OjNwhp.png",
-      "genre": "Action",
-      "blurb": "Jeu d'action/aventure 3D sur Android : explorez des îles colorées, combattez et affrontez un boss.",
-      "sale_url": "https://itch.io/s/252469/promotion-de-nol-chroma-gratuit",
-      "expires": "2027-01-01T22:59:00.000Z",
-      "expires_raw": "2027-01-01T22:59:00Z"
-    },
-    {
       "id": "5821266",
       "title": "Actuarially, What Have I Learned!(PC)",
       "url": "https://teddy-he.itch.io/actuarially-what-have-i-learnedpc",
@@ -344,19 +331,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5810609",
-      "title": "Yolka Drive — Offline Edition",
-      "url": "https://prostyjarechy.itch.io/yolka-drive-offline",
-      "author": "ProstyjaRechy",
-      "author_url": "https://prostyjarechy.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM1MjIwNTY0LnBuZw==/315x250%23c/8FBI2u.png",
-      "genre": "Racing",
-      "blurb": "Carry a decorated Christmas tree through snowy traffic, even without an internet connection.",
-      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
       "id": "5810608",
       "title": "Tank Islands — Offline Edition",
       "url": "https://prostyjarechy.itch.io/tank-islands-offline",
@@ -365,6 +339,19 @@
       "image": "https://img.itch.zone/aW1nLzM1MjIwNTU4LnBuZw==/315x250%23c/npFgQK.png",
       "genre": "Strategy",
       "blurb": "Play turn-based artillery offline against the computer or a friend on the same screen.",
+      "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
+      "expires": "2027-01-05T18:00:00.000Z",
+      "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5810609",
+      "title": "Yolka Drive — Offline Edition",
+      "url": "https://prostyjarechy.itch.io/yolka-drive-offline",
+      "author": "ProstyjaRechy",
+      "author_url": "https://prostyjarechy.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MjIwNTY0LnBuZw==/315x250%23c/8FBI2u.png",
+      "genre": "Racing",
+      "blurb": "Carry a decorated Christmas tree through snowy traffic, even without an internet connection.",
       "sale_url": "https://itch.io/s/251767/prostyjarechy-winter-sale-two-offline-games",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
@@ -407,6 +394,19 @@
       "sale_url": "https://itch.io/s/251532/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5796002",
+      "title": "ECO — A Caçada na Tempestade",
+      "url": "https://pixoryn-studio.itch.io/eco-a-cacada-na-tempestade",
+      "author": "Pixoryn Studio",
+      "author_url": "https://pixoryn-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MTIyNTMzLnBuZw==/315x250%23c/gqFyj4.png",
+      "genre": "Survival",
+      "blurb": "Seu rádio está desligado. A voz do seu companheiro vem da mata. O Lince sabe imitar quem você perdeu.",
+      "sale_url": "https://itch.io/s/255586/eco-grtis-por-15-dias",
+      "expires": "2027-01-17T00:00:00.000Z",
+      "expires_raw": "2027-01-17T00:00:00Z"
     },
     {
       "id": "5795794",
@@ -461,6 +461,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5781602",
+      "title": "Gold Avalanche",
+      "url": "https://luckycodesstudio.itch.io/gold-avalanche",
+      "author": "Lucky Codes Studio",
+      "author_url": "https://luckycodesstudio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM1MDI3MjA0LnBuZw==/315x250%23c/fuRIET.png",
+      "genre": "Action",
+      "blurb": "13 Worlds (186 Rooms), Smaug's Dragon Hoard, 83 Universal 3D Upgrades, Spiked Derby & Endless AI Autopilot!",
+      "sale_url": "https://itch.io/s/250385/gold-avalanche-holiday-202627-sale-100-off-free",
+      "expires": "2027-01-31T22:59:00.000Z",
+      "expires_raw": "2027-01-31T22:59:00Z"
+    },
+    {
       "id": "5776549",
       "title": "Chess Match: Checkmate Warfare",
       "url": "https://lethalknight.itch.io/chess-match",
@@ -472,19 +485,6 @@
       "sale_url": "https://itch.io/s/252837/sale-on-chess",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5748639",
-      "title": "City Gunner",
-      "url": "https://klovak.itch.io/city-gunner",
-      "author": "Klovak",
-      "author_url": "https://klovak.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0OTA2OTUzLnBuZw==/315x250%23c/zHyILW.png",
-      "genre": "Shooter",
-      "blurb": "Drift hard, shoot straight, and don't run out of gas.",
-      "sale_url": "https://itch.io/s/250649/city-gunner-free-early-access",
-      "expires": "2027-01-10T18:00:00.000Z",
-      "expires_raw": "2027-01-10T18:00:00Z"
     },
     {
       "id": "5771423",
@@ -511,6 +511,19 @@
       "sale_url": "https://itch.io/s/250585/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5772811",
+      "title": "They Look Back",
+      "url": "https://pixoryn-studio.itch.io/they-look-back",
+      "author": "Pixoryn Studio",
+      "author_url": "https://pixoryn-studio.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0OTY2MTcxLmpwZw==/315x250%23c/sUVQqo.jpg",
+      "genre": "Adventure",
+      "blurb": "Sete noites, uma filmadora VHS e algo entre as árvores. Investigue OVNIs em São Thomé das Letras, em 1997.",
+      "sale_url": "https://itch.io/s/255618/they-look-back-15-days-free",
+      "expires": "2027-01-17T02:59:00.000Z",
+      "expires_raw": "2027-01-17T02:59:00Z"
     },
     {
       "id": "5760959",
@@ -864,6 +877,19 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
+      "id": "5695396",
+      "title": "Chinese Checkers",
+      "url": "https://artelancelot.itch.io/chinese-checkers",
+      "author": "Arte Lancelot",
+      "author_url": "https://artelancelot.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0NDQ4NTEyLmpwZw==/315x250%23c/zSEhdc.jpg",
+      "genre": null,
+      "blurb": "The traditional game of Chinese Checkers in online, offline, and vs. PC versions",
+      "sale_url": "https://itch.io/s/245650/chinese-checkers-launch-offer",
+      "expires": "2027-01-31T21:38:00.000Z",
+      "expires_raw": "2027-01-31T21:38:00Z"
+    },
+    {
       "id": "5693491",
       "title": "Million Mushrooms",
       "url": "https://oncedev-studio.itch.io/million-mushrooms",
@@ -1150,19 +1176,6 @@
       "expires_raw": "2027-01-05T18:00:00Z"
     },
     {
-      "id": "5627897",
-      "title": "Endless Awakening",
-      "url": "https://freek-productions.itch.io/endless-awakening",
-      "author": "Freek Productions",
-      "author_url": "https://freek-productions.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0NDI2NTE3LmpwZw==/315x250%23c/61lziH.jpg",
-      "genre": null,
-      "blurb": "Lucid dreaming psychological horror game",
-      "sale_url": "https://itch.io/s/241649/holiday-sale",
-      "expires": "2027-01-02T00:30:00.000Z",
-      "expires_raw": "2027-01-02T00:30:00Z"
-    },
-    {
       "id": "5627765",
       "title": "Glass by the Gross",
       "url": "https://rexvaga.itch.io/glass-by-the-gross",
@@ -1267,6 +1280,32 @@
       "expires_raw": "2027-01-02T04:59:00Z"
     },
     {
+      "id": "5613882",
+      "title": "Warden Hell - Dunewalker DLC",
+      "url": "https://kosekoli00.itch.io/warden-hell-dunewalker-dlc",
+      "author": "Kosekoli00",
+      "author_url": "https://kosekoli00.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTEzNDE3LnBuZw==/315x250%23c/0Iq8B2.png",
+      "genre": null,
+      "blurb": "Dusk the Sand Camel, the Scarab Armour and the Nomad camp - FREE until 31 January.",
+      "sale_url": "https://itch.io/s/235883/dunewalker-dlc-free-until-31-january",
+      "expires": "2027-01-31T22:59:00.000Z",
+      "expires_raw": "2027-01-31T22:59:00Z"
+    },
+    {
+      "id": "5610434",
+      "title": "Quiz Critters",
+      "url": "https://sofakaiju.itch.io/quiz-critters",
+      "author": "Sofa Kaiju",
+      "author_url": "https://sofakaiju.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzM0MTcxNDc5LnBuZw==/315x250%23c/Vdy50D.png",
+      "genre": "Puzzle",
+      "blurb": "The Christmas family quiz for your TV. Your phone is the buzzer.",
+      "sale_url": "https://itch.io/s/251210/free-until-the-end-of-january",
+      "expires": "2027-01-31T23:59:00.000Z",
+      "expires_raw": "2027-01-31T23:59:00Z"
+    },
+    {
       "id": "5611453",
       "title": "Los Angeles Street Clash",
       "url": "https://hamedbellafi87-netizen.itch.io/los-angeles-street-clash",
@@ -1315,19 +1354,6 @@
       "genre": "Shooter",
       "blurb": "A first-person extraction shooter: grab Glint, fight mercenaries and monsters, and escape the mudflow.",
       "sale_url": "https://itch.io/s/244605/winter-sale-2026",
-      "expires": "2027-01-05T18:00:00.000Z",
-      "expires_raw": "2027-01-05T18:00:00Z"
-    },
-    {
-      "id": "5502094",
-      "title": "MELISA",
-      "url": "https://redcap-games.itch.io/melisa",
-      "author": "Red Cap Games",
-      "author_url": "https://redcap-games.itch.io/",
-      "image": "https://img.itch.zone/aW1nLzM0MTQ2NjY3LnBuZw==/315x250%23c/IpGjZf.png",
-      "genre": "Adventure",
-      "blurb": "It's just a wax figure. Right? | Free Demo",
-      "sale_url": "https://itch.io/s/241728/help-bring-melisa-to-life-support-a-solo-developer",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
     },
@@ -1785,6 +1811,19 @@
       "sale_url": "https://itch.io/s/241214/winter-sale-2026",
       "expires": "2027-01-05T18:00:00.000Z",
       "expires_raw": "2027-01-05T18:00:00Z"
+    },
+    {
+      "id": "5476544",
+      "title": "Warden Hell - Dark Fantasy Co-op RPG",
+      "url": "https://kosekoli00.itch.io/warden-hell",
+      "author": "Kosekoli00",
+      "author_url": "https://kosekoli00.itch.io/",
+      "image": "https://img.itch.zone/aW1nLzMzOTA4MDg1LnBuZw==/315x250%23c/iVILeI.png",
+      "genre": "Role Playing",
+      "blurb": "Free dark-fantasy dice RPG. Huge open world, a 14-chapter story and online co-op for up to 4.",
+      "sale_url": "https://itch.io/s/242402/warden-hell-free-winter-deal-until-31-january",
+      "expires": "2027-01-31T22:59:00.000Z",
+      "expires_raw": "2027-01-31T22:59:00Z"
     },
     {
       "id": "5469878",
